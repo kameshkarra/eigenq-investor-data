@@ -1,13 +1,50 @@
 {
   "schemaVersion": 1,
   "items": [
-    {"ticker": "BKNG", "why": "Buying with GLW and CHRW proceeds", "added": "2026-12-17"},
-    {"ticker": "LEN", "why": "Housing; Berkshire stake", "added": "2026-12-17"},
-    {"ticker": "ZTS", "why": "Sold early Dec 2026; 30-day wash-sale window", "added": "2026-12-17"},
-    {"ticker": "BSX", "why": "De-rated quality medtech", "added": "2026-12-17"},
-    {"ticker": "OC", "why": "Housing materials", "added": "2026-12-17"},
-    {"ticker": "HD", "why": "Housing and home improvement", "added": "2026-12-17"},
-    {"ticker": "ZS", "why": "Sold from HSA Oct 2026", "added": "2026-12-17"},
-    {"ticker": "DBMF", "why": "Managed futures diversifier", "added": "2026-12-17"}
+    {
+      "ticker": "BKNG",
+      "why": "Buying with GLW and CHRW proceeds",
+      "added": "2026-12-17"
+    },
+    {
+      "ticker": "LEN",
+      "why": "Housing; Berkshire stake",
+      "added": "2026-12-17"
+    },
+    {
+      "ticker": "ZTS",
+      "why": "Sold early Dec 2026; 30-day wash-sale window",
+      "added": "2026-12-17"
+    },
+    {
+      "ticker": "BSX",
+      "why": "De-rated quality medtech",
+      "added": "2026-12-17"
+    },
+    {
+      "ticker": "OC",
+      "why": "Housing materials",
+      "added": "2026-12-17"
+    },
+    {
+      "ticker": "HD",
+      "why": "Housing and home improvement",
+      "added": "2026-12-17"
+    },
+    {
+      "ticker": "ZS",
+      "why": "Sold from HSA Oct 2026",
+      "added": "2026-12-17"
+    },
+    {
+      "ticker": "DBMF",
+      "why": "Managed futures diversifier",
+      "added": "2026-12-17"
+    },
+    {
+      "ticker": "TEL",
+      "why": "",
+      "added": "2026-12-18"
+    }
   ]
 }

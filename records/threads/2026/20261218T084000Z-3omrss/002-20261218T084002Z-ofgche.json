@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "id": "20261218T084002Z-ofgche",
+ "type": "thread.turn",
+ "at": "2026-12-18T08:40:02Z",
+ "by": "kameshkarra",
+ "subject": {
+  "thread": "20261218T084000Z-3omrss",
+  "ticker": ""
+ },
+ "supersedes": null,
+ "body": {
+  "turn": 2,
+  "question": "So we wait for price to fall or buy at fair price?",
+  "to": "",
+  "attachments": [],
+  "answer": "I can't tell you to buy or wait. I can show you what each choice assumes. I'm using the TEL report dated 2026-12-18. You have no TEL thesis in your notes yet.\n\n**Warren**: Paying fair value for a good business can work over a long horizon, but it earns you roughly the business's own return. It doesn't add a cushion. At $212 against $218, you're counting on the 7% growth in your base case. The report itself calls this a good business at a fair price. Ask whether you'd happily own it for ten years if the stock never beat the market. If not, price is doing too much of the work.\n\n**Charlie**: Waiting has a cost, and so does buying. The usual mistake is deciding to wait and then chasing the stock when it rises. The opposite mistake is buying a so-so bargain because you're bored. You already own 26 holdings, so nothing forces you to act here. A stock being merely fair is a poor reason to add a 27th.\n\n**Ed**: Waiting isn't free. If the stock drifts up with earnings, you give up the return you could have had. Your buy zone of $153–164 is about 23–28% below today's price. That would need a recession-sized drop, and it may never come. Estimate how often it happens. A price near your bear case ($162) is a rare event, and it may take years. Compare \"buy now at roughly 8–10% a year expected\" with \"wait, with a probability p of buying much cheaper.\" Then size the position so that the bear case doesn't hurt you.\n\n**Thaler**: This looks like a false binary. You can set rules in advance, such as a staged purchase at several price levels or a wait with an end date. Also check whether your 25–30% zone is a real standard. If you'd break it for any stock you like, it isn't a rule. If you stick to it, accept that you'll miss many good companies. Notice the pull of the BKNG proceeds from GLW and CHRW. Cash waiting for a home can make a fair price feel acceptable.\n\n**Panel takeaway**\n- Three options exist: buy now at fair value, wait for your zone, or scale in. Each has a cost. You pay with lower margin of safety, missed returns, or complexity.\n- Write down what would change your mind. The report's own triggers are book-to-bill under 1.0, margins below about 20%, and cash conversion falling. Decide the price and the evidence you need before you look at the quote.\n- Add the recession case and the 10-K checks from earlier first. They may change the $218, and therefore which of these choices makes sense.\n\nThis is for thinking it through, not personal financial advice.",
+  "steps": [],
+  "deep": false,
+  "source": "sessions/2026/2026-12-18-general-0840.md"
+ }
+}

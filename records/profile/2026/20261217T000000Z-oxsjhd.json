@@ -1,0 +1,13 @@
+{
+ "v": 1,
+ "id": "20261217T000000Z-oxsjhd",
+ "type": "profile.save",
+ "at": "2026-12-17T00:00:00Z",
+ "by": "kameshkarra",
+ "subject": {},
+ "supersedes": null,
+ "body": {
+  "text": "# My context\nGoals: preserve and grow wealth \nHorizon: 10 years\nRisk stance: value investing with decent margin of safety\n",
+  "source": "profile/context.md"
+ }
+}

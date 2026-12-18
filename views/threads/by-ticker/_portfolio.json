@@ -1,0 +1,24 @@
+{
+ "v": 1,
+ "basis": "20261218T084000Z-3omrss",
+ "threads": [
+  {
+   "id": "20261218T084000Z-3omrss",
+   "ticker": "",
+   "title": "Use these resources to validate the data used for last report generated and marg",
+   "started": "2026-12-18",
+   "updated": "2026-12-18",
+   "turns": 2,
+   "summary": ""
+  },
+  {
+   "id": "20261218T083800Z-kxxgco",
+   "ticker": "",
+   "title": "Use these resources to validate the data used for last report generated and marg",
+   "started": "2026-12-18",
+   "updated": "2026-12-18",
+   "turns": 1,
+   "summary": ""
+  }
+ ]
+}

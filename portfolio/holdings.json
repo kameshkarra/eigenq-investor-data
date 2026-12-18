@@ -1,4 +1,21 @@
 {
   "schemaVersion": 1,
-  "holdings": []
+  "holdings": [
+    {"ticker": "BSX", "shares": "", "cost": "", "note": "Check account (sold from HSA Oct 2026)"},
+    {"ticker": "ZTS", "shares": "", "cost": "", "note": ""},
+    {"ticker": "SAFRY", "shares": "", "cost": "", "note": "Chase IRA"},
+    {"ticker": "CEG", "shares": "", "cost": "", "note": "Bought Oct 2026"},
+    {"ticker": "ENB", "shares": "", "cost": "", "note": "HSA, check: HSA moved to Treasuries Oct 2026"},
+    {"ticker": "GOOGL", "shares": "", "cost": "", "note": "Tortoise IRA"},
+    {"ticker": "ASML", "shares": "", "cost": "", "note": "Tortoise IRA"},
+    {"ticker": "CNQ", "shares": "", "cost": "", "note": "Tortoise IRA"},
+    {"ticker": "XOM", "shares": "", "cost": "", "note": "Tortoise IRA"},
+    {"ticker": "COP", "shares": "", "cost": "", "note": "Tortoise IRA"},
+    {"ticker": "OXY", "shares": "", "cost": "", "note": "Tortoise IRA"},
+    {"ticker": "KO", "shares": "", "cost": "", "note": "Tortoise IRA"},
+    {"ticker": "VRSN", "shares": "", "cost": "", "note": "Tortoise IRA"},
+    {"ticker": "TXN", "shares": "", "cost": "", "note": "Tortoise IRA"},
+    {"ticker": "GLDM", "shares": "", "cost": "", "note": "Gold IRA"},
+    {"ticker": "IAU", "shares": "", "cost": "", "note": "Gold IRA"}
+  ]
 }

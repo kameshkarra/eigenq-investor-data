@@ -1,7 +1,7 @@
 {
  "v": 1,
- "basis": "20261217T000000Z-gdoqay",
- "updated": "2026-12-18T20:31:36.440Z",
+ "basis": "20261218T233323Z-qhykc5",
+ "updated": "2026-12-18T23:33:28.801Z",
  "holdings": [
   {
    "ticker": "BRK.B",
@@ -215,6 +215,11 @@
    "ticker": "JEF",
    "why": "",
    "added": "2026-12-18"
+  },
+  {
+   "why": "",
+   "added": "2026-12-18",
+   "ticker": "ALLY"
   }
  ]
 }

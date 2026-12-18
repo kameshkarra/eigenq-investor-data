@@ -2,5 +2,9 @@
   "schemaVersion": 1,
   "app": "eigenq-investor",
   "createdAt": "2026-12-17",
-  "displayName": "kameshkarra"
+  "displayName": "kameshkarra",
+  "storage": 2,
+  "encryption": "none",
+  "migratedAt": "2026-12-18T20:31:56.681Z",
+  "legacy": "v1 files kept as an archive; the app no longer writes them"
 }

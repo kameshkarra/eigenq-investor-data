@@ -1,7 +1,16 @@
 {
  "v": 1,
- "basis": "20261218T084000Z-3omrss",
+ "basis": "20261218T203456Z-bqfq7r",
  "threads": [
+  {
+   "id": "20261218T203456Z-bqfq7r",
+   "ticker": "",
+   "title": "Where is my portfolio most fragile?",
+   "started": "2026-12-18",
+   "updated": "2026-12-18",
+   "turns": 1,
+   "summary": ""
+  },
   {
    "id": "20261218T084000Z-3omrss",
    "ticker": "",

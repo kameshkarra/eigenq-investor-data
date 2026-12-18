@@ -1,7 +1,16 @@
 {
  "v": 1,
- "basis": "20261218T203456Z-bqfq7r",
+ "basis": "20261218T221650Z-dv63kd",
  "threads": [
+  {
+   "id": "20261218T221650Z-dv63kd",
+   "ticker": "",
+   "title": "Should I be picking stocks at all?",
+   "started": "2026-12-18",
+   "updated": "2026-12-18",
+   "turns": 1,
+   "summary": ""
+  },
   {
    "id": "20261218T203456Z-bqfq7r",
    "ticker": "",

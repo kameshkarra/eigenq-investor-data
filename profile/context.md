@@ -1,5 +1,4 @@
 # My context
-
-Goals:
-Horizon:
-Risk stance:
+Goals: preserve and grow wealth 
+Horizon: 10 years
+Risk stance: value investing with decent margin of safety

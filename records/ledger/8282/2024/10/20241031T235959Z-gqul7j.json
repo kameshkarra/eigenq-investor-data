@@ -1,0 +1,63 @@
+{
+      "v": 1,
+      "id": "20241031T235959Z-gqul7j",
+      "type": "ledger.month",
+      "at": "2024-10-31T23:59:59Z",
+      "by": "statement-import",
+      "subject": {
+            "account": "8282"
+      },
+      "supersedes": null,
+      "body": {
+            "account": "8282",
+            "accountName": "Self-Directed (individual, TOD)",
+            "periodStart": "2024-09-30",
+            "periodEnd": "2024-10-31",
+            "statementPeriod": "October 01 - October 31, 2024",
+            "sources": [
+                  {
+                        "kind": "statement",
+                        "date": "2024-10-31",
+                        "sha256": "0bc8a185e057aa88d63e5cd170bb4a2d00ce972c4aa19905361a5c1d326b5830"
+                  }
+            ],
+            "trades": [],
+            "transfers": [],
+            "endOfPeriod": {
+                  "totalValue": 1093.84,
+                  "cash": 744.41,
+                  "holdings": [
+                        {
+                              "ticker": "JPM",
+                              "description": "JPMORGAN CHASE & CO",
+                              "shares": 1.57459,
+                              "price": 221.92,
+                              "value": 349.43,
+                              "cost": 305.4,
+                              "avgCost": false,
+                              "lotsListed": true,
+                              "lots": [
+                                    {
+                                          "acquired": "2024-05-01",
+                                          "shares": 1.56624,
+                                          "cost": 303.6,
+                                          "term": "ST"
+                                    },
+                                    {
+                                          "acquired": "2024-08-01",
+                                          "shares": 0.00835,
+                                          "cost": 1.8,
+                                          "term": "ST"
+                                    }
+                              ]
+                        }
+                  ]
+            },
+            "reconciliation": {
+                  "tiesToTotal": true,
+                  "breaks": [],
+                  "notes": [],
+                  "method": "previous statement lots + this period's activity vs this statement's lots"
+            }
+      }
+}

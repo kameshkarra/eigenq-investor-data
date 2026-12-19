@@ -1,46 +1,46 @@
 {
       "v": 1,
-      "basis": "20240930T235959Z-vfyg6q",
-      "asOf": "2024-09",
+      "basis": "20241031T235959Z-msrqhl",
+      "asOf": "2024-10",
       "accounts": [
             {
                   "account": "8282",
                   "name": "Self-Directed (individual, TOD)",
-                  "asOf": "2024-09-30",
-                  "record": "20240930T235959Z-vfyg6q",
+                  "asOf": "2024-10-31",
+                  "record": "20241031T235959Z-gqul7j",
                   "source": "ledger.month",
-                  "totalValue": 1076.42,
-                  "cash": 744.4,
+                  "totalValue": 1093.84,
+                  "cash": 744.41,
                   "positions": 1
             },
             {
                   "account": "9687",
                   "name": "IRA",
-                  "asOf": "2024-09-30",
-                  "record": "20240930T235959Z-h2zx2s",
+                  "asOf": "2024-10-31",
+                  "record": "20241031T235959Z-msrqhl",
                   "source": "ledger.month",
-                  "totalValue": 12558.26,
-                  "cash": 2398.29,
+                  "totalValue": 12466.47,
+                  "cash": 2398.34,
                   "positions": 3
             }
       ],
       "combined": [
             {
                   "ticker": "FXAIX",
-                  "description": "P FIDELITY SALEM STR TR",
-                  "shares": 33.803,
-                  "value": 6785.28,
-                  "cost": 5386.22,
+                  "description": "FIDELITY SALEM STR TR",
+                  "shares": 34.159,
+                  "value": 6773.05,
+                  "cost": 5457.92,
                   "accounts": [
                         "9687"
                   ]
             },
             {
                   "ticker": "FXNAX",
-                  "description": "P FIDELITY SALEM STR TR",
-                  "shares": 264.357,
-                  "value": 2812.76,
-                  "cost": 2766.39,
+                  "description": "FIDELITY SALEM STR TR",
+                  "shares": 264.821,
+                  "value": 2738.25,
+                  "cost": 2771.35,
                   "accounts": [
                         "9687"
                   ]
@@ -49,7 +49,7 @@
                   "ticker": "SWPPX",
                   "description": "SCHWAB S&P 500 FUND",
                   "shares": 6.299,
-                  "value": 561.93,
+                  "value": 556.83,
                   "cost": 430.5,
                   "accounts": [
                         "9687"
@@ -59,12 +59,12 @@
                   "ticker": "JPM",
                   "description": "JPMORGAN CHASE & CO",
                   "shares": 1.57459,
-                  "value": 332.02,
+                  "value": 349.43,
                   "cost": 305.4,
                   "accounts": [
                         "8282"
                   ]
             }
       ],
-      "totalValue": 13634.68
+      "totalValue": 13560.31
 }

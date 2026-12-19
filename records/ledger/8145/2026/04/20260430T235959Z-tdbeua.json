@@ -1,0 +1,90 @@
+{
+  "v": 1,
+  "id": "20260430T235959Z-tdbeua",
+  "type": "ledger.month",
+  "at": "2026-04-30T23:59:59Z",
+  "by": "statement-import",
+  "subject": {
+    "account": "8145"
+  },
+  "supersedes": null,
+  "body": {
+    "account": "8145",
+    "accountName": "Fidelity HSA",
+    "custodian": "Fidelity",
+    "periodStart": "2026-03-31",
+    "periodEnd": "2026-04-30",
+    "statementPeriod": [
+      "2026-04-01",
+      "2026-04-30"
+    ],
+    "sources": [
+      {
+        "kind": "statement",
+        "date": "2026-04-30",
+        "sha256": "63e7c70c014f580e812f846c3563677036736c2ab9aee145b34113d7cac22fe0",
+        "note": "combined statement for both Fidelity accounts"
+      }
+    ],
+    "trades": [],
+    "endOfPeriod": {
+      "totalValue": 7772.72,
+      "cash": 429.47,
+      "holdings": [
+        {
+          "ticker": "FDRXX",
+          "description": "FIDELITY GOVERNMENT CASH",
+          "maturity": null,
+          "shares": 429.47,
+          "price": 1.0,
+          "value": 429.47,
+          "cost": null
+        },
+        {
+          "ticker": "KO",
+          "description": "COCA-COLA CO (KO)",
+          "maturity": null,
+          "shares": 10.0,
+          "price": 78.76,
+          "value": 787.6,
+          "cost": 678.24
+        },
+        {
+          "ticker": "ENB",
+          "description": "ENBRIDGE INC COM ISIN",
+          "maturity": null,
+          "shares": 15.0,
+          "price": 55.42,
+          "value": 831.3,
+          "cost": 729.95
+        },
+        {
+          "ticker": "MSFT",
+          "description": "MICROSOFT CORP (MSFT)",
+          "maturity": null,
+          "shares": 10.0,
+          "price": 407.78,
+          "value": 4077.8,
+          "cost": 4162.58
+        },
+        {
+          "ticker": "RELX",
+          "description": "RELX PLC SPON ADS EACH REPR 1",
+          "maturity": null,
+          "shares": 45.0,
+          "price": 36.59,
+          "value": 1646.55,
+          "cost": 1612.95
+        }
+      ]
+    },
+    "reconciliation": {
+      "tiesToTotal": true,
+      "breaks": [],
+      "notes": [
+        "trade detail stays in the confirms; holdings tie to the statement total each period"
+      ],
+      "method": "holdings sum vs statement account value"
+    }
+  }
+}

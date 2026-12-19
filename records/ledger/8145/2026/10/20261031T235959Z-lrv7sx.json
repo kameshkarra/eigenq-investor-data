@@ -1,0 +1,64 @@
+{
+      "v": 1,
+      "id": "20261031T235959Z-lrv7sx",
+      "type": "ledger.month",
+      "at": "2026-10-31T23:59:59Z",
+      "by": "statement-import",
+      "subject": {
+            "account": "8145"
+      },
+      "supersedes": null,
+      "body": {
+            "account": "8145",
+            "accountName": "Fidelity HSA",
+            "custodian": "Fidelity",
+            "periodStart": "2026-09-30",
+            "periodEnd": "2026-10-31",
+            "statementPeriod": [
+                  "2026-10-01",
+                  "2026-10-31"
+            ],
+            "sources": [
+                  {
+                        "kind": "statement",
+                        "date": "2026-10-31",
+                        "sha256": "d9f2b65e7239479cc32073213915165480bdefbfe839fc76920bb0e1569fed91",
+                        "note": "combined statement for both Fidelity accounts"
+                  },
+                  {
+                        "kind": "confirm",
+                        "date": "2026-10-26",
+                        "sha256": "e8406fc0ef1e1e89efdb7c100c5b6c0f9a68f3d7cdfac2c7013bfe0d0a154ddb"
+                  },
+                  {
+                        "kind": "confirm",
+                        "date": "2026-10-27",
+                        "sha256": "f581de7ab85ba77ae776cd09f955e37b4f70c667dee1e95c554e2338614e24d9"
+                  }
+            ],
+            "trades": [],
+            "endOfPeriod": {
+                  "totalValue": 14303.86,
+                  "cash": 14303.86,
+                  "holdings": [
+                        {
+                              "ticker": "FDRXX",
+                              "description": "FIDELITY GOVERNMENT CASH",
+                              "maturity": null,
+                              "shares": 14303.86,
+                              "price": 1.0,
+                              "value": 14303.86,
+                              "cost": 494.81
+                        }
+                  ]
+            },
+            "reconciliation": {
+                  "tiesToTotal": true,
+                  "breaks": [],
+                  "notes": [
+                        "trade detail stays in the confirms; holdings tie to the statement total each period"
+                  ],
+                  "method": "holdings sum vs statement account value"
+            }
+      }
+}

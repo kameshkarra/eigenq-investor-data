@@ -1,0 +1,72 @@
+{
+    "v": 1,
+    "id": "20261130T235959Z-6pvo7p",
+    "type": "ledger.month",
+    "at": "2026-11-30T23:59:59Z",
+    "by": "statement-import",
+    "subject": {
+        "account": "8145"
+    },
+    "supersedes": null,
+    "body": {
+        "account": "8145",
+        "accountName": "Fidelity HSA",
+        "custodian": "Fidelity",
+        "periodStart": "2026-10-31",
+        "periodEnd": "2026-11-30",
+        "statementPeriod": [
+            "2026-11-01",
+            "2026-11-30"
+        ],
+        "sources": [
+            {
+                "kind": "statement",
+                "date": "2026-11-30",
+                "sha256": "b01c511b871ab7d4460e229ddf7bf04ddb8720f24675b0eb86d4b1b5f04f46e2",
+                "note": "combined statement for both Fidelity accounts"
+            }
+        ],
+        "trades": [],
+        "endOfPeriod": {
+            "totalValue": 14318.56,
+            "cash": 342.85,
+            "holdings": [
+                {
+                    "ticker": "FDRXX",
+                    "description": "FIDELITY GOVERNMENT CASH",
+                    "maturity": null,
+                    "shares": 342.85,
+                    "price": 1.0,
+                    "value": 342.85,
+                    "cost": null
+                },
+                {
+                    "ticker": "UST-91282CRU7",
+                    "description": "UNITED STATES TREAS NTS 10/31/28",
+                    "maturity": "2028-10-31",
+                    "shares": 7000.0,
+                    "price": 99.762,
+                    "value": 6983.34,
+                    "cost": 6989.02
+                },
+                {
+                    "ticker": "UST-91282CRT0",
+                    "description": "UNITED STATES TREAS NTS 10/31/31",
+                    "maturity": "2031-10-31",
+                    "shares": 7000.0,
+                    "price": 99.891,
+                    "value": 6992.37,
+                    "cost": 6970.77
+                }
+            ]
+        },
+        "reconciliation": {
+            "tiesToTotal": true,
+            "breaks": [],
+            "notes": [
+                "trade detail stays in the confirms; holdings tie to the statement total each period"
+            ],
+            "method": "holdings sum vs statement account value"
+        }
+    }
+}

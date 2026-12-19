@@ -1,0 +1,72 @@
+{
+    "v": 1,
+    "id": "20251031T235959Z-xjz5rt",
+    "type": "ledger.month",
+    "at": "2025-10-31T23:59:59Z",
+    "by": "statement-import",
+    "subject": {
+        "account": "8145"
+    },
+    "supersedes": null,
+    "body": {
+        "account": "8145",
+        "accountName": "Fidelity HSA",
+        "custodian": "Fidelity",
+        "periodStart": "2025-09-30",
+        "periodEnd": "2025-10-31",
+        "statementPeriod": [
+            "2025-10-01",
+            "2025-10-31"
+        ],
+        "sources": [
+            {
+                "kind": "statement",
+                "date": "2025-10-31",
+                "sha256": "f4aaadfb8fab265867ef5dede6c535addd75c86a7d01d2bf4fc76bea3947e94c",
+                "note": "combined statement for both Fidelity accounts"
+            }
+        ],
+        "trades": [],
+        "endOfPeriod": {
+            "totalValue": 1535.98,
+            "cash": 147.68,
+            "holdings": [
+                {
+                    "ticker": "FDRXX",
+                    "description": "FIDELITY GOVERNMENT CASH",
+                    "maturity": null,
+                    "shares": 147.68,
+                    "price": 1.0,
+                    "value": 147.68,
+                    "cost": null
+                },
+                {
+                    "ticker": "KO",
+                    "description": "COCA-COLA CO (KO)",
+                    "maturity": null,
+                    "shares": 10.0,
+                    "price": 68.9,
+                    "value": 689.0,
+                    "cost": 678.24
+                },
+                {
+                    "ticker": "ENB",
+                    "description": "ENBRIDGE INC COM ISIN",
+                    "maturity": null,
+                    "shares": 15.0,
+                    "price": 46.62,
+                    "value": 699.3,
+                    "cost": 729.95
+                }
+            ]
+        },
+        "reconciliation": {
+            "tiesToTotal": true,
+            "breaks": [],
+            "notes": [
+                "trade detail stays in the confirms; holdings tie to the statement total each period"
+            ],
+            "method": "holdings sum vs statement account value"
+        }
+    }
+}

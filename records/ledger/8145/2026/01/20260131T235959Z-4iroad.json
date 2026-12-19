@@ -1,0 +1,100 @@
+{
+  "v": 1,
+  "id": "20260131T235959Z-4iroad",
+  "type": "ledger.month",
+  "at": "2026-01-31T23:59:59Z",
+  "by": "statement-import",
+  "subject": {
+    "account": "8145"
+  },
+  "supersedes": null,
+  "body": {
+    "account": "8145",
+    "accountName": "Fidelity HSA",
+    "custodian": "Fidelity",
+    "periodStart": "2025-12-31",
+    "periodEnd": "2026-01-31",
+    "statementPeriod": [
+      "2026-01-01",
+      "2026-01-31"
+    ],
+    "sources": [
+      {
+        "kind": "statement",
+        "date": "2026-01-31",
+        "sha256": "25f8513b86b449eb7888904f3ce9212056ba0343a8da1bb22c02a9941ea3dec4",
+        "note": "combined statement for both Fidelity accounts"
+      },
+      {
+        "kind": "confirm",
+        "date": "2026-01-21",
+        "sha256": "ee3d7314403638fb23378cb72b6f1b70dda444f4f98817e1f0a4b2e93f8c4daf"
+      },
+      {
+        "kind": "confirm",
+        "date": "2026-01-29",
+        "sha256": "3d5a95ace3cec0a547543ed1fbb65205bfa1d0ded343f4c20f06db7436222d50"
+      }
+    ],
+    "trades": [],
+    "endOfPeriod": {
+      "totalValue": 5559.49,
+      "cash": 1032.34,
+      "holdings": [
+        {
+          "ticker": "FDRXX",
+          "description": "FIDELITY GOVERNMENT CASH",
+          "maturity": null,
+          "shares": 1032.34,
+          "price": 1.0,
+          "value": 1032.34,
+          "cost": null
+        },
+        {
+          "ticker": "KO",
+          "description": "COCA-COLA CO (KO)",
+          "maturity": null,
+          "shares": 10.0,
+          "price": 74.81,
+          "value": 748.1,
+          "cost": 678.24
+        },
+        {
+          "ticker": "ENB",
+          "description": "ENBRIDGE INC COM ISIN",
+          "maturity": null,
+          "shares": 15.0,
+          "price": 48.84,
+          "value": 732.6,
+          "cost": 729.95
+        },
+        {
+          "ticker": "MSFT",
+          "description": "MICROSOFT CORP (MSFT)",
+          "maturity": null,
+          "shares": 5.0,
+          "price": 430.29,
+          "value": 2151.45,
+          "cost": 2121.35
+        },
+        {
+          "ticker": "RELX",
+          "description": "RELX PLC SPON ADS EACH REPR 1",
+          "maturity": null,
+          "shares": 25.0,
+          "price": 35.8,
+          "value": 895.0,
+          "cost": 1009.75
+        }
+      ]
+    },
+    "reconciliation": {
+      "tiesToTotal": true,
+      "breaks": [],
+      "notes": [
+        "trade detail stays in the confirms; holdings tie to the statement total each period"
+      ],
+      "method": "holdings sum vs statement account value"
+    }
+  }
+}

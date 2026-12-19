@@ -1,0 +1,113 @@
+{
+  "v": 1,
+  "id": "20260731T235959Z-7baco7",
+  "type": "ledger.month",
+  "at": "2026-07-31T23:59:59Z",
+  "by": "statement-import",
+  "subject": {
+    "account": "8145"
+  },
+  "supersedes": null,
+  "body": {
+    "account": "8145",
+    "accountName": "Fidelity HSA",
+    "custodian": "Fidelity",
+    "periodStart": "2026-06-30",
+    "periodEnd": "2026-07-31",
+    "statementPeriod": [
+      "2026-07-01",
+      "2026-07-31"
+    ],
+    "sources": [
+      {
+        "kind": "statement",
+        "date": "2026-07-31",
+        "sha256": "5d1ae207898dd5d5922b127538ffc35ba4941af02f5a7b913dbaef3f52d41cd4",
+        "note": "combined statement for both Fidelity accounts"
+      },
+      {
+        "kind": "confirm",
+        "date": "2026-07-08",
+        "sha256": "2cb7b05045b9ff1e5401c65061e57eb8c4ede03f55d690737e3108466a5fa582"
+      }
+    ],
+    "trades": [],
+    "endOfPeriod": {
+      "totalValue": 11749.52,
+      "cash": 509.3,
+      "holdings": [
+        {
+          "ticker": "FDRXX",
+          "description": "FIDELITY GOVERNMENT CASH",
+          "maturity": null,
+          "shares": 509.3,
+          "price": 1.0,
+          "value": 509.3,
+          "cost": null
+        },
+        {
+          "ticker": "BSX",
+          "description": "BOSTON SCIENTIFIC CORP(BSX)",
+          "maturity": null,
+          "shares": 14.0,
+          "price": 46.73,
+          "value": 654.22,
+          "cost": 687.82
+        },
+        {
+          "ticker": "KO",
+          "description": "COCA-COLA CO (KO)",
+          "maturity": null,
+          "shares": 10.0,
+          "price": 87.59,
+          "value": 875.9,
+          "cost": 678.24
+        },
+        {
+          "ticker": "MSFT",
+          "description": "MICROSOFT CORP (MSFT)",
+          "maturity": null,
+          "shares": 10.0,
+          "price": 464.72,
+          "value": 4647.2,
+          "cost": 4162.58
+        },
+        {
+          "ticker": "RELX",
+          "description": "RELX PLC SPON ADS EACH REPR 1",
+          "maturity": null,
+          "shares": 45.0,
+          "price": 35.42,
+          "value": 1593.9,
+          "cost": 1612.95
+        },
+        {
+          "ticker": "ZS",
+          "description": "ZSCALER INC COM (ZS)",
+          "maturity": null,
+          "shares": 20.0,
+          "price": 151.2,
+          "value": 3024.0,
+          "cost": 2447.4
+        },
+        {
+          "ticker": "PUT (XND) NASDAQ 100 MICRO",
+          "description": "PUT (XND) NASDAQ 100 MICRO",
+          "maturity": null,
+          "shares": 1.0,
+          "price": 4.45,
+          "value": 445.0,
+          "cost": 400.66
+        }
+      ]
+    },
+    "reconciliation": {
+      "tiesToTotal": true,
+      "breaks": [],
+      "notes": [
+        "trade detail stays in the confirms; holdings tie to the statement total each period"
+      ],
+      "method": "holdings sum vs statement account value"
+    }
+  }
+}

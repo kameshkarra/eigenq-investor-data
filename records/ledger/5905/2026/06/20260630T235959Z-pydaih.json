@@ -1,0 +1,54 @@
+{
+        "v": 1,
+        "id": "20260630T235959Z-pydaih",
+        "type": "ledger.month",
+        "at": "2026-06-30T23:59:59Z",
+        "by": "statement-import",
+        "subject": {
+                "account": "5905"
+        },
+        "supersedes": null,
+        "body": {
+                "account": "5905",
+                "accountName": "Fidelity Individual (TOD)",
+                "custodian": "Fidelity",
+                "periodStart": "2026-05-31",
+                "periodEnd": "2026-06-30",
+                "statementPeriod": [
+                        "2026-06-01",
+                        "2026-06-30"
+                ],
+                "sources": [
+                        {
+                                "kind": "statement",
+                                "date": "2026-06-30",
+                                "sha256": "ac7b7cdfb34d9c9a6b7bbad96506de47e878e2e2a5398a989897c542edfb2a38",
+                                "note": "combined statement for both Fidelity accounts"
+                        }
+                ],
+                "trades": [],
+                "endOfPeriod": {
+                        "totalValue": 22.15,
+                        "cash": 22.15,
+                        "holdings": [
+                                {
+                                        "ticker": "SPAXX",
+                                        "description": "FIDELITY GOVERNMENT MONEY",
+                                        "maturity": null,
+                                        "shares": 22.15,
+                                        "price": 1.0,
+                                        "value": 22.15,
+                                        "cost": 0.8
+                                }
+                        ]
+                },
+                "reconciliation": {
+                        "tiesToTotal": true,
+                        "breaks": [],
+                        "notes": [
+                                "trade detail stays in the confirms; holdings tie to the statement total each period"
+                        ],
+                        "method": "holdings sum vs statement account value"
+                }
+        }
+}

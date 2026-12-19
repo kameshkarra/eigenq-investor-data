@@ -1,0 +1,108 @@
+{
+  "v": 1,
+  "id": "20260630T235959Z-edgs5w",
+  "type": "ledger.month",
+  "at": "2026-06-30T23:59:59Z",
+  "by": "statement-import",
+  "subject": {
+    "account": "8145"
+  },
+  "supersedes": null,
+  "body": {
+    "account": "8145",
+    "accountName": "Fidelity HSA",
+    "custodian": "Fidelity",
+    "periodStart": "2026-05-31",
+    "periodEnd": "2026-06-30",
+    "statementPeriod": [
+      "2026-06-01",
+      "2026-06-30"
+    ],
+    "sources": [
+      {
+        "kind": "statement",
+        "date": "2026-06-30",
+        "sha256": "ac7b7cdfb34d9c9a6b7bbad96506de47e878e2e2a5398a989897c542edfb2a38",
+        "note": "combined statement for both Fidelity accounts"
+      }
+    ],
+    "trades": [],
+    "endOfPeriod": {
+      "totalValue": 10279.81,
+      "cash": 78.09,
+      "holdings": [
+        {
+          "ticker": "FDRXX",
+          "description": "FIDELITY GOVERNMENT CASH",
+          "maturity": null,
+          "shares": 78.09,
+          "price": 1.0,
+          "value": 78.09,
+          "cost": null
+        },
+        {
+          "ticker": "BSX",
+          "description": "BOSTON SCIENTIFIC CORP(BSX)",
+          "maturity": null,
+          "shares": 14.0,
+          "price": 42.68,
+          "value": 597.52,
+          "cost": 687.82
+        },
+        {
+          "ticker": "KO",
+          "description": "COCA-COLA CO (KO)",
+          "maturity": null,
+          "shares": 10.0,
+          "price": 81.27,
+          "value": 812.7,
+          "cost": 678.24
+        },
+        {
+          "ticker": "ENB",
+          "description": "ENBRIDGE INC COM ISIN",
+          "maturity": null,
+          "shares": 15.0,
+          "price": 54.21,
+          "value": 813.15,
+          "cost": 729.95
+        },
+        {
+          "ticker": "MSFT",
+          "description": "MICROSOFT CORP (MSFT)",
+          "maturity": null,
+          "shares": 10.0,
+          "price": 373.02,
+          "value": 3730.2,
+          "cost": 4162.58
+        },
+        {
+          "ticker": "RELX",
+          "description": "RELX PLC SPON ADS EACH REPR 1",
+          "maturity": null,
+          "shares": 45.0,
+          "price": 31.67,
+          "value": 1425.15,
+          "cost": 1612.95
+        },
+        {
+          "ticker": "ZS",
+          "description": "ZSCALER INC COM (ZS)",
+          "maturity": null,
+          "shares": 20.0,
+          "price": 141.15,
+          "value": 2823.0,
+          "cost": 2447.4
+        }
+      ]
+    },
+    "reconciliation": {
+      "tiesToTotal": true,
+      "breaks": [],
+      "notes": [
+        "trade detail stays in the confirms; holdings tie to the statement total each period"
+      ],
+      "method": "holdings sum vs statement account value"
+    }
+  }
+}

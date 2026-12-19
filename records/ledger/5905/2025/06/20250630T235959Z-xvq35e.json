@@ -1,0 +1,82 @@
+{
+  "v": 1,
+  "id": "20250630T235959Z-xvq35e",
+  "type": "ledger.month",
+  "at": "2025-06-30T23:59:59Z",
+  "by": "statement-import",
+  "subject": {
+    "account": "5905"
+  },
+  "supersedes": null,
+  "body": {
+    "account": "5905",
+    "accountName": "Fidelity Individual (TOD)",
+    "custodian": "Fidelity",
+    "periodStart": null,
+    "periodEnd": "2025-06-30",
+    "statementPeriod": [
+      "2025-06-23",
+      "2025-06-30"
+    ],
+    "sources": [
+      {
+        "kind": "statement",
+        "date": "2025-06-30",
+        "sha256": "bee9972fe4138bb4c07dab31040ea5d8e250e59827559338c23668dbcc2904ee",
+        "note": "combined statement for both Fidelity accounts"
+      },
+      {
+        "kind": "confirm",
+        "date": "2025-06-25",
+        "sha256": "12886388f923aa1485204d6bd59622eee922cad9b8fef7d2385ce29644b78d20"
+      },
+      {
+        "kind": "confirm",
+        "date": "2025-06-26",
+        "sha256": "979986d49ca3152ef6e9363274e24873108b05b343b36a1b6db1fc77db0eed47"
+      }
+    ],
+    "trades": [],
+    "endOfPeriod": {
+      "totalValue": 3844.57,
+      "cash": 2533.57,
+      "holdings": [
+        {
+          "ticker": "SPAXX",
+          "description": "FIDELITY GOVERNMENT MONEY",
+          "maturity": null,
+          "shares": 2533.57,
+          "price": 1.0,
+          "value": 2533.57,
+          "cost": null
+        },
+        {
+          "ticker": "PUT (XSP) CBOE MINI SPX INDEX",
+          "description": "PUT (XSP) CBOE MINI SPX INDEX",
+          "maturity": null,
+          "shares": 1.0,
+          "price": 3.8,
+          "value": 380.0,
+          "cost": 485.68
+        },
+        {
+          "ticker": "PUT (XSP) CBOE MINI SPX INDEX",
+          "description": "PUT (XSP) CBOE MINI SPX INDEX",
+          "maturity": null,
+          "shares": 1.0,
+          "price": 9.31,
+          "value": 931.0,
+          "cost": 982.68
+        }
+      ]
+    },
+    "reconciliation": {
+      "tiesToTotal": true,
+      "breaks": [],
+      "notes": [
+        "trade detail stays in the confirms; holdings tie to the statement total each period"
+      ],
+      "method": "holdings sum vs statement account value"
+    }
+  }
+}

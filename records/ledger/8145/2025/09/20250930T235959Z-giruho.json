@@ -1,0 +1,77 @@
+{
+    "v": 1,
+    "id": "20250930T235959Z-giruho",
+    "type": "ledger.month",
+    "at": "2025-09-30T23:59:59Z",
+    "by": "statement-import",
+    "subject": {
+        "account": "8145"
+    },
+    "supersedes": null,
+    "body": {
+        "account": "8145",
+        "accountName": "Fidelity HSA",
+        "custodian": "Fidelity",
+        "periodStart": null,
+        "periodEnd": "2025-09-30",
+        "statementPeriod": [
+            "2025-07-01",
+            "2025-09-30"
+        ],
+        "sources": [
+            {
+                "kind": "statement",
+                "date": "2025-09-30",
+                "sha256": "788d130e1d19976e47aa8402cf87218e79dfd335f971533939d77e680c637a07",
+                "note": "combined statement for both Fidelity accounts"
+            },
+            {
+                "kind": "confirm",
+                "date": "2025-09-11",
+                "sha256": "593efaa5ad32db90607ae68b837b331b152dc4b2b6e715b7798faf03c1a8d7ae"
+            }
+        ],
+        "trades": [],
+        "endOfPeriod": {
+            "totalValue": 1562.2,
+            "cash": 142.1,
+            "holdings": [
+                {
+                    "ticker": "FDRXX",
+                    "description": "FIDELITY GOVERNMENT CASH",
+                    "maturity": null,
+                    "shares": 142.1,
+                    "price": 1.0,
+                    "value": 142.1,
+                    "cost": null
+                },
+                {
+                    "ticker": "KO",
+                    "description": "COCA-COLA CO (KO)",
+                    "maturity": null,
+                    "shares": 10.0,
+                    "price": 66.32,
+                    "value": 663.2,
+                    "cost": 678.24
+                },
+                {
+                    "ticker": "ENB",
+                    "description": "ENBRIDGE INC COM ISIN",
+                    "maturity": null,
+                    "shares": 15.0,
+                    "price": 50.46,
+                    "value": 756.9,
+                    "cost": 729.95
+                }
+            ]
+        },
+        "reconciliation": {
+            "tiesToTotal": true,
+            "breaks": [],
+            "notes": [
+                "trade detail stays in the confirms; holdings tie to the statement total each period"
+            ],
+            "method": "holdings sum vs statement account value"
+        }
+    }
+}

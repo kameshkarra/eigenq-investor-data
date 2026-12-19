@@ -1,0 +1,99 @@
+{
+  "v": 1,
+  "id": "20260930T235959Z-hg2jel",
+  "type": "ledger.month",
+  "at": "2026-09-30T23:59:59Z",
+  "by": "statement-import",
+  "subject": {
+    "account": "8145"
+  },
+  "supersedes": null,
+  "body": {
+    "account": "8145",
+    "accountName": "Fidelity HSA",
+    "custodian": "Fidelity",
+    "periodStart": "2026-07-31",
+    "periodEnd": "2026-09-30",
+    "statementPeriod": [
+      "2026-08-01",
+      "2026-09-30"
+    ],
+    "sources": [
+      {
+        "kind": "statement",
+        "date": "2026-09-30",
+        "sha256": "4f11d9a6b7ee1a5df406c5fe917aec8fffc302819361fbf34ade15f460cab40a",
+        "note": "combined statement for both Fidelity accounts"
+      }
+    ],
+    "trades": [],
+    "endOfPeriod": {
+      "totalValue": 12616.46,
+      "cash": 534.06,
+      "holdings": [
+        {
+          "ticker": "FDRXX",
+          "description": "FIDELITY GOVERNMENT CASH",
+          "maturity": null,
+          "shares": 534.06,
+          "price": 1.0,
+          "value": 534.06,
+          "cost": null
+        },
+        {
+          "ticker": "BSX",
+          "description": "BOSTON SCIENTIFIC CORP(BSX)",
+          "maturity": null,
+          "shares": 14.0,
+          "price": 43.65,
+          "value": 611.1,
+          "cost": 687.82
+        },
+        {
+          "ticker": "KO",
+          "description": "COCA-COLA CO (KO)",
+          "maturity": null,
+          "shares": 10.0,
+          "price": 86.08,
+          "value": 860.8,
+          "cost": 678.24
+        },
+        {
+          "ticker": "MSFT",
+          "description": "MICROSOFT CORP (MSFT)",
+          "maturity": null,
+          "shares": 10.0,
+          "price": 512.9,
+          "value": 5129.0,
+          "cost": 4162.58
+        },
+        {
+          "ticker": "RELX",
+          "description": "RELX PLC SPON ADS EACH REPR 1",
+          "maturity": null,
+          "shares": 45.0,
+          "price": 33.18,
+          "value": 1493.1,
+          "cost": 1612.95
+        },
+        {
+          "ticker": "ZS",
+          "description": "ZSCALER INC COM (ZS)",
+          "maturity": null,
+          "shares": 20.0,
+          "price": 199.42,
+          "value": 3988.4,
+          "cost": 2447.4
+        }
+      ]
+    },
+    "reconciliation": {
+      "tiesToTotal": true,
+      "breaks": [],
+      "notes": [
+        "trade detail stays in the confirms; holdings tie to the statement total each period"
+      ],
+      "method": "holdings sum vs statement account value"
+    }
+  }
+}

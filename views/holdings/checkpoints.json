@@ -1,6 +1,6 @@
 {
     "v": 1,
-    "basis": "20220729T235959Z-apla55",
+    "basis": "20220831T235959Z-be7ulj",
     "accounts": {
         "8282": [
             {
@@ -47,6 +47,14 @@
                 "periodEnd": "2022-07-29",
                 "record": "20220729T235959Z-apla55",
                 "totalValue": 5857.67,
+                "positions": 0,
+                "tiesToTotal": true,
+                "breaks": 0
+            },
+            {
+                "periodEnd": "2022-08-31",
+                "record": "20220831T235959Z-be7ulj",
+                "totalValue": 5857.72,
                 "positions": 0,
                 "tiesToTotal": true,
                 "breaks": 0

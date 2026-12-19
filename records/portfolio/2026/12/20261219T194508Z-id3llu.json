@@ -1,0 +1,15 @@
+{
+ "v": 1,
+ "id": "20261219T194508Z-id3llu",
+ "type": "portfolio.watch.set",
+ "at": "2026-12-19T19:45:08Z",
+ "by": "kameshkarra",
+ "subject": {
+  "ticker": "TRMD"
+ },
+ "supersedes": null,
+ "body": {
+  "why": "",
+  "added": "2026-12-19"
+ }
+}

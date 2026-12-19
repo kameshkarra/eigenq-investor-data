@@ -1,6 +1,6 @@
 {
  "v": 1,
- "basis": "20221031T235959Z-qpymsh",
+ "basis": "20221130T235959Z-tverde",
  "accounts": {
   "8282": [
    {
@@ -71,6 +71,14 @@
     "periodEnd": "2022-10-31",
     "record": "20221031T235959Z-qpymsh",
     "totalValue": 5357.82,
+    "positions": 0,
+    "tiesToTotal": true,
+    "breaks": 0
+   },
+   {
+    "periodEnd": "2022-11-30",
+    "record": "20221130T235959Z-tverde",
+    "totalValue": 5357.86,
     "positions": 0,
     "tiesToTotal": true,
     "breaks": 0

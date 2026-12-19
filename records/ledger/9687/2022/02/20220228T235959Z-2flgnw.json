@@ -1,0 +1,101 @@
+{
+ "v": 1,
+ "id": "20220228T235959Z-2flgnw",
+ "type": "ledger.month",
+ "at": "2022-02-28T23:59:59Z",
+ "by": "statement-import",
+ "subject": {
+  "account": "9687"
+ },
+ "supersedes": null,
+ "body": {
+  "account": "9687",
+  "accountName": "IRA",
+  "periodStart": "2022-01-31",
+  "periodEnd": "2022-02-28",
+  "statementPeriod": "February 01 - February 28, 2022",
+  "sources": [
+   {
+    "kind": "statement",
+    "date": "2022-02-28",
+    "sha256": "3b0610cfc522362c249ad0d537d55ae34f802205d789e0735fc79ef5dc95f51b"
+   }
+  ],
+  "trades": [
+   {
+    "trade": "2022-02-04",
+    "settle": "2022-02-07",
+    "type": "buy",
+    "ticker": "VTIVX",
+    "description": "VANGUARD CHESTER FDS",
+    "shares": 10.717,
+    "price": 27.06,
+    "amount": -290.0,
+    "cost": null,
+    "gain": null,
+    "method": null
+   }
+  ],
+  "transfers": [],
+  "endOfPeriod": {
+   "totalValue": 9367.88,
+   "cash": 0.0,
+   "holdings": [
+    {
+     "ticker": "VTIVX",
+     "description": "VANGUARD CHESTER FDS",
+     "shares": 354.173,
+     "price": 26.45,
+     "value": 9367.88,
+     "cost": 9389.99,
+     "avgCost": true,
+     "lotsListed": true,
+     "lots": [
+      {
+       "acquired": "2022-01-24",
+       "shares": 37.327,
+       "cost": 989.63,
+       "term": "ST"
+      },
+      {
+       "acquired": "2022-01-25",
+       "shares": 116.761,
+       "cost": 3095.62,
+       "term": "ST"
+      },
+      {
+       "acquired": "2022-01-26",
+       "shares": 15.123,
+       "cost": 400.95,
+       "term": "ST"
+      },
+      {
+       "acquired": "2022-01-27",
+       "shares": 117.96,
+       "cost": 3127.41,
+       "term": "ST"
+      },
+      {
+       "acquired": "2022-01-28",
+       "shares": 56.285,
+       "cost": 1492.25,
+       "term": "ST"
+      },
+      {
+       "acquired": "2022-02-04",
+       "shares": 10.717,
+       "cost": 284.13,
+       "term": "ST"
+      }
+     ]
+    }
+   ]
+  },
+  "reconciliation": {
+   "tiesToTotal": true,
+   "breaks": [],
+   "notes": [],
+   "method": "previous statement lots + this period's activity vs this statement's lots"
+  }
+ }
+}

@@ -1,0 +1,71 @@
+{
+    "v": 1,
+    "id": "20260529T235959Z-rq2wdx",
+    "type": "ledger.month",
+    "at": "2026-05-29T23:59:59Z",
+    "by": "statement-import",
+    "subject": {
+        "account": "8282"
+    },
+    "supersedes": null,
+    "body": {
+        "account": "8282",
+        "accountName": "Self-Directed (individual, TOD)",
+        "periodStart": "2026-04-30",
+        "periodEnd": "2026-05-29",
+        "statementPeriod": "May 01 - May 29, 2026",
+        "sources": [
+            {
+                "kind": "statement",
+                "date": "2026-05-29",
+                "sha256": "f3d46f6455371d71f9850fca8e920c2b1e6e2a48b9d123e8c5ca346da85fd154"
+            }
+        ],
+        "trades": [
+            {
+                "trade": "2026-04-30",
+                "settle": "2026-05-04",
+                "type": "reinvest",
+                "ticker": "JPM",
+                "description": "JPMORGAN CHASE & CO",
+                "shares": 0.16962,
+                "price": null,
+                "amount": -52.5,
+                "cost": null,
+                "gain": null,
+                "method": null
+            }
+        ],
+        "transfers": [],
+        "endOfPeriod": {
+            "totalValue": 79.66,
+            "cash": 28.89,
+            "holdings": [
+                {
+                    "ticker": "JPM",
+                    "description": "JPMORGAN CHASE & CO",
+                    "shares": 0.16962,
+                    "price": 299.31,
+                    "value": 50.77,
+                    "cost": 52.5,
+                    "avgCost": false,
+                    "lotsListed": true,
+                    "lots": [
+                        {
+                            "acquired": "2026-05-04",
+                            "shares": 0.16962,
+                            "cost": 52.5,
+                            "term": "ST"
+                        }
+                    ]
+                }
+            ]
+        },
+        "reconciliation": {
+            "tiesToTotal": true,
+            "breaks": [],
+            "notes": [],
+            "method": "previous statement lots + this period's activity vs this statement's lots"
+        }
+    }
+}

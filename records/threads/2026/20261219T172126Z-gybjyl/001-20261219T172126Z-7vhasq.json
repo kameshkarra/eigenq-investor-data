@@ -1,0 +1,34 @@
+{
+ "v": 1,
+ "id": "20261219T172126Z-7vhasq",
+ "type": "thread.turn",
+ "at": "2026-12-19T17:21:26Z",
+ "by": "kameshkarra",
+ "subject": {
+  "thread": "20261219T172126Z-gybjyl",
+  "ticker": ""
+ },
+ "supersedes": null,
+ "body": {
+  "turn": 1,
+  "question": "We just generated report for MSFT. Can you review the report and see if you want to change anything in that analysis. Compared to attached metrics report’s numbers look far",
+  "to": "",
+  "attachments": [
+   "image.png"
+  ],
+  "answer": "**Data check** (Ed)\n- **Price:** $452.15, the Dec 18 close (4:00 PM ET). Finnhub and Tiingo agree, and Yahoo and StockInvest.us on the web confirm it. Morningstar's $452.74 is a later print from a single exchange, not the close. It's fresh.\n- **Latest filing:** the 10-Q for the quarter ended Sep 30, 2026, filed Oct 28.\n- **Figures:** 9 are verified by two sources, 15 come straight from SEC filings, and none conflict. Three checks failed (FY26 operating income +21%, net income +31%, cash from operations +34%). Depreciation and amortization was missing.\n- **Your screenshot against our data:** they match. Market cap is $3.36T on both. P/E: $452.15 ÷ $19.15 = 23.6, as Morningstar shows. Price/sales: $3.36T ÷ $346.44B = 9.7. Price/book: $3.36T ÷ $470.51B = 7.14. **The raw numbers aren't far apart. The valuation method is.**\n- **New from the web (unverified):** FY26 depreciation and amortization was $38.53B. My estimate for the latest 12 months is $42.1B (FY26 plus the latest quarter minus the year-ago quarter). FY26 also had about $24.6B of data-center spending through finance leases that isn't in the capex line, and there are about $71B of finance-lease liabilities not counted as debt. FY26 net income includes a $6.5B pre-tax gain on OpenAI (about $5.0B after tax).\n- How much capex counts as maintenance moves the value by far more than 10%, and the depreciation figure is unverified. **The conclusion is provisional. Morningstar's report arrived today, so no vote today under your rule.**\n\n**Warren**\nI keep the verdict: wonderful business, wrong price. But the report gets there for the wrong reason. It subtracts all $136B of capex as if Microsoft had to spend it just to stand still. That's not owner earnings as I mean it. Owner earnings deduct only the spending needed to keep the business where it is.\n\nAs a stand-in for that, use depreciation and amortization. That gives about $195.9B − $42.1B − $12.6B = $141B, or **about $18.95 a share (est.)**, not $6.37. Run through the same DCF, the cases scale to roughly **$280 / $467 / $678, weighted about $473 (est.)**. That's a 4% margin of safety against the 40% we require for high uncertainty. It fails our test, just not by 184%. Morningstar's $600 still only gives a 24.6% discount, and our rule needs 40% at high uncertainty (≤ $360). Every honest lens says wait.\n\n**Ed**\nWarren's number is a ceiling, not a base case. You can't treat growth capex as free and then also assume 10–15% growth.\n\nHere's a version where the growth has to be paid for. After-tax operating profit is about $163.2B × 0.82 ≈ $134B (est., assuming an 18% tax rate). Growing 10% a year at a 25% return on new capital means reinvesting 40% of that, which leaves about $80B, or $10.80 a share. On the report's base-case multiple, that's **about $270–330 (est.)**.\n\nSuggested edits to the draft:\n1. Show three lenses for owner earnings: all capex, depreciation as maintenance, and reinvestment-consistent.\n2. Record the depreciation figure and the finance leases, and add the lease liabilities to debt.\n3. Explain the failed checks. Operating income +21% is organic growth (Azure +41%, foreign exchange +2%). Net income +31% includes the OpenAI gain; it's +22% without it. The +34% in cash from operations is still unexplained.\n4. Fix the buy zone. $111–119 uses 25–30%, but high uncertainty needs 40%.\n5. Move the owner-earnings tenet from Fail to Mixed.\n\n**Charlie**\nInvert the error. The report's mistake wasn't optimism. It was false precision dressed up as conservatism. Paying $45B a quarter, leases included, for data centers is not free, and pretending it all goes away flatters the business too. The truth sits between $159 and $473, and probably nearer the low-$300s. One more thing: Microsoft's fortunes are tied to OpenAI in ways the 10-Q won't fully show. Put that in the risks.\n\n**Howard**\nWhat does the price assume? At $452, the market is paying for something like the base case on Warren's generous lens: about 10% growth for a decade on owner earnings where the growth costs nothing extra. Microsoft has grown that fast before, so this isn't euphoria. But the price assumes the AI spending earns good returns, and that's the unproven part. The stock is 19% off its $559 high. Volume ran 2.4× normal on Dec 18, which was quarterly options expiry, so don't read sentiment into it. I see no clear edge either way.\n\n**Thaler**\nWatch the anchor. A four-star rating and a red \"24% discount\" arrived this morning, and our own report suddenly looks \"wrong.\" Maybe it is, partly, but compare it with facts, not with Morningstar. Two more points. Your 2 shares are about $904, roughly 2% of the satellite. Microsoft is AI-linked, your AI bucket is over its cap, and there's no written plan for it. Grow or go says decide. Your 401(k) large-cap growth fund likely already holds plenty of Microsoft. Do you need a separate satellite position at all?\n\n**Panel takeaway**\n- The screenshot's metrics match our data. The gap is that the draft subtracts all capex. Fixed, the value comes out at roughly $270–470 (est., provisional), and the verdict stays \"wonderful business, wrong price.\"\n- Even Morningstar's $600 doesn't clear your 40% rule for high uncertainty. No adds in any case, because of the AI cap.\n- Question for you: should we rewrite the draft with the three lenses, and then, on another day, write a plan for your 2 shares: grow, hold, or go?",
+  "steps": [
+   "Reading your MSFT draft",
+   "Reading the MSFT report",
+   "Getting the latest MSFT price",
+   "Getting verified figures for MSFT",
+   "Looking through past conversations",
+   "Reading your notes on MSFT",
+   "Searching the web: Microsoft MSFT closing share price December 18 2026",
+   "Searching the web: Microsoft depreciation and amortization fiscal 2026 and Q1 f",
+   "Searching the web: Microsoft fiscal 2026 net income growth drivers OpenAI gain ",
+   "Reading your decisions"
+  ],
+  "deep": true
+ }
+}

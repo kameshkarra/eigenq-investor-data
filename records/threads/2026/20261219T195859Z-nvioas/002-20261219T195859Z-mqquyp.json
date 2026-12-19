@@ -1,0 +1,52 @@
+{
+ "v": 1,
+ "id": "20261219T195859Z-mqquyp",
+ "type": "thread.turn",
+ "at": "2026-12-19T19:58:59Z",
+ "by": "kameshkarra",
+ "subject": {
+  "thread": "20261219T195859Z-nvioas",
+  "ticker": "TRMD"
+ },
+ "supersedes": null,
+ "body": {
+  "turn": 2,
+  "question": "Review my unshared draft report on TRMD as a board: check the numbers add up, whether the price is current, recompute the margin of safety from the bear, base and bull values, compare with our last shared report if there is one, and say whether it meets the bar and what would change your mind. If the report has errors or its analysis should change, call propose_report_revision with the complete corrected report (base \"draft\") and the list of changes, so I can use it.",
+  "to": "",
+  "attachments": [],
+  "answer": "**Data check**\n- **Price:** $37.03 was the close on Fri Dec 18 at 4:00 PM ET. Two of our data providers (Tiingo and Twelve Data) agree, and 6ix.com labels the same figure as the Dec 18 close. It's the latest close, so it's current. The draft's priceDate of Dec 19 was wrong and is fixed in the revision.\n- **Filings:** The latest filing is the 20-F filed Feb 26, 2026, covering FY2025. Q3 2026 figures come from the Nov 5 release (web, unverified).\n- **Figures:** None are checked against a second source. 15 come straight from the SEC filing. 3 checks failed: FY2025 operating income fell 46%, net income 53% and operating cash flow 40%. Those drops fit 2025's lower rates: Q3 2025 profit was $77.6M against $199.1M in Q3 2026 (web).\n- **Missing:** stock-based pay, depreciation, dividends paid, debt, and how much of capex is maintenance versus growth. That last one moves value by more than 10%, so **this review is provisional**.\n- **Arithmetic:** I re-ran the cash-flow model and got $22.2, $32.1 and $46.5, a weighted $33.2. Free cash flow of $1.88 a share, P/E of 13.0, ROE of 13% and NAV of about $40 a share all check out. **Margin of safety = (33.2 − 37.03) ÷ 33.2 = −11.5%.**\n- **Errors found:**\n  - The buy zone of $23–25 used a 25–30% discount. Your rule asks 30%+ for cyclicals, and this is a high-uncertainty name, so it needs at least 40%. That puts the zone at about $17–20.\n  - The \"$5.0B\" fleet value includes ships still being built. Ships on the water are $4,333M.\n  - The loan-to-value conflict resolves: the company's 25.9% includes the $650M of newbuild commitments. Net debt alone is about 14%.\n  - The margin tenet should be Unknown, not Fail, because the 65.9% figure was a data mismatch.\n- **No shared TRMD report exists**, so there's nothing to compare against.\n\n**Warren**\nIt doesn't meet the bar. TORM is a decent operator in a commodity business: ships are interchangeable and rates are set by the market. A company without a moat has to be bought cheap, and it isn't cheap here: we'd pay $37 for about $33 of value. \"Near my value\" understated the gap. The revision says what it is: about 12% overpaid, when we need 40% the other way. I like that they pay out most of their cash, but they've committed $650M to new ships at high prices. That's the decision I'd watch. It's also outside your stated circle of competence.\n\n**Charlie**\nIt doesn't meet the bar. Turn it around: how do shipowners go broke? By ordering ships at the top. Every year looks like a record year to those who forget the old ones. The price needs about 7% a year growth for ten years, starting from what's already the best stretch of the cycle. Pass.\n\n**Ed**\nIt doesn't meet the bar, and I'd size it at zero. From the 2025 base, the downside to the bear case is $15 a share (−41%) and the upside to the bull case is $9.50 (+25%), at 25/75 odds. That's a negative edge, and you shouldn't stake anything on a negative edge. The NAV cross-check (est.) says the same: a 30% fall in ship values takes NAV to about $25–27. Even with full data, I wouldn't move the zone above about $20. Before any re-run I need two things: maintenance versus growth capex, and earnings from before 2022 out of the older 20-Fs.\n\n**Howard**\nIt doesn't meet the bar today. Second-level thinking: at 0.92 times NAV the market already expects rates to fall a bit, which is fair. But the high rates come from politics: sanctions, rerouted ships, Middle East supply. Politics can reverse in one news cycle. Risk here means a permanent loss from buying at the top of the cycle. The asymmetry favours waiting. Shipping stocks reach half of NAV in bad years, and that's where your $17–20 zone sits.\n\n**Thaler**\nI dissent on a different point: why is this on your list at all? The 9M 2026 profit of $660M against $199M a year earlier is a vivid number, and vivid numbers pull attention. You already own COP, OXY and ENB, so TRMD would be another oil-cycle bet. At 2–3% it would also face your own grow-or-go rule. Check it against your three hurdles. Your Treasuries pay with certainty. Does TRMD beat them at $37? It doesn't.\n\n**Board vote** (provisional)\n- Motion: the draft at $37.03 meets the bar.\n- Votes:\n  - **W:** Doesn't. No moat, and the price is above value.\n  - **C:** Doesn't. It's peak-cycle extrapolation.\n  - **E:** Doesn't. Negative edge, and data is missing.\n  - **H:** Doesn't. Wrong point in the cycle, and the risk is lopsided against us.\n  - **T:** Doesn't. It fails the hurdles and adds to the oil cluster.\n- **Result: 0 of 5. It doesn't meet the bar.** Watch zone about $17–20, size 2–3% if ever.\n- **What would change our minds:**\n  - The price falls to about $20 or less.\n  - The capex split and pre-2022 earnings lift owner earnings meaningfully.\n  - Rates hold after the disruptions ease, with the industry orderbook under about 10% of the fleet.\n- **What would break the thesis:**\n  - Fleet day rates fall to 2025 levels while the $650M is still owed.\n  - Loan-to-value including commitments rises above about 35%, or the company issues shares.\n  - Free cash flow after capex stays flat even in a strong market.\n- **KPIs:** day rates by ship class; net debt and loan-to-value; NAV per share; the industry orderbook; free cash flow after maintenance capex and dividend per share.\n- **Review:** Q4 and FY2026 results (around early March 2027).\n\n**Panel takeaway**\n- The draft's numbers add up and its $37.03 price is current. The errors were the buy zone (too shallow for a cyclical), the price date, the fleet value and one tenet. A corrected version is in the revision I've proposed; you can use it as your draft and share it as a new version.\n- The margin of safety is −11.5% against the 40% required. The value cases are unchanged; only the zone moves, from $23–25 to about $17–20.\n- Lesson to remember: *for a cyclical, price the cycle, not the current quarter.* A record year is when the buy zone should feel furthest away.\n\nThis is education and challenge, not personal financial advice.",
+  "steps": [
+   "Getting the latest TRMD price",
+   "Getting verified figures for TRMD",
+   "Reading your TRMD draft",
+   "Listing TRMD reports",
+   "Searching the web: TORM plc TRMD latest share price close December 18 2026",
+   "Searching the web: TORM Q3 2026 results: net profit Q3 2026, 9M 2026 vs 9M 2025",
+   "Drafting a revised TRMD report"
+  ],
+  "deep": true,
+  "revisions": [
+   {
+    "ticker": "TRMD",
+    "base": "draft",
+    "revises": "",
+    "changes": [
+     "priceDate corrected from 2026-12-19 to 2026-12-18: $37.03 is the Dec 18 close (Twelve Data and Tiingo agree; 6ix.com also labels it the Dec 18 close).",
+     "Buy zone changed from $23-25 (25-30% discount) to about $17-20 (40-50% discount). The owner's rule asks 30%+ for cyclicals, and this name has high uncertainty (no moat, cyclical, capex mix unknown), so the standard requires at least 40%.",
+     "Verdict reworded. At $37.03 the price is about 12% above the $33.2 weighted value (margin of safety -11.5%), so 'near' understated the gap. The name doesn't meet the bar.",
+     "Added a reverse DCF: $37.03 needs about 7% a year growth in free cash flow for 10 years from FY2025's $1.88, at the peak of the cycle.",
+     "Added a NAV cross-check (est.): about $40 a share now; about $25-27 if vessel values fall 30%. This follows the lesson to price the cycle.",
+     "Fleet value clarified: $4,333M for ships on the water and $5.036B including newbuilds (web, unverified). The draft used $5.0B as if it were the fleet on the water.",
+     "Loan-to-value conflict reconciled: the company's 25.9% (tanker segment) includes the $650M of newbuild commitments, since ($697M + $650M) / $5.036B is about 27%. Net debt alone over $5.036B is about 14%. The 20% slide figure is set aside.",
+     "Share count noted: quote sites give about 102.7-102.9M shares (web, unverified) against 101.3M in the 20-F. That changes per-share figures by about 1.5%.",
+     "Tenet 9 (margins) changed from Fail to Unknown: the 65.9% failed only because of mismatched data, not business evidence. Tally is now 1 Pass, 6 Mixed, 2 Fail, 3 Unknown.",
+     "'Q2 2026 was the peak' changed to 'the highest quarter so far': a peak can only be known in hindsight.",
+     "Owner earnings flagged: FY2025 capex of $308.5M mixes newbuild growth with maintenance, so $1.88 is not a clean mid-cycle figure. Pre-2022 earnings need to be pulled from older 20-Fs.",
+     "Removed the duplicate SEC source and added TORM's Q3 2026 report and announcement."
+    ],
+    "value": 33,
+    "used": false
+   }
+  ]
+ }
+}

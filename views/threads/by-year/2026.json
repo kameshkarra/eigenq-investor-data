@@ -1,7 +1,16 @@
 {
  "v": 1,
- "basis": "20261219T201939Z-gysz25",
+ "basis": "20261219T203543Z-mwyweh",
  "threads": [
+  {
+   "id": "20261219T203543Z-mwyweh",
+   "ticker": "RIG",
+   "title": "I just generated a new report on RIG (my unshared draft). Review it as a board: ",
+   "started": "2026-12-19",
+   "updated": "2026-12-19",
+   "turns": 1,
+   "summary": ""
+  },
   {
    "id": "20261219T201939Z-gysz25",
    "ticker": "SNDK",

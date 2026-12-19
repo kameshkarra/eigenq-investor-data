@@ -1,0 +1,81 @@
+{
+    "v": 1,
+    "id": "20260630T235959Z-bhg3so",
+    "type": "ledger.month",
+    "at": "2026-06-30T23:59:59Z",
+    "by": "statement-import",
+    "subject": {
+        "account": "9687"
+    },
+    "supersedes": null,
+    "body": {
+        "account": "9687",
+        "accountName": "IRA",
+        "periodStart": "2026-05-29",
+        "periodEnd": "2026-06-30",
+        "statementPeriod": "May 30 - June 30, 2026",
+        "sources": [
+            {
+                "kind": "statement",
+                "date": "2026-06-30",
+                "sha256": "6272e49bf52f420a4ff44baf200eb71a25c26fad2b347eb83fdb18161d1bdcb0"
+            }
+        ],
+        "trades": [],
+        "transfers": [],
+        "endOfPeriod": {
+            "totalValue": 3658.4,
+            "cash": 24.22,
+            "holdings": [
+                {
+                    "ticker": "GLDM",
+                    "description": "WORLD GOLD TRUST",
+                    "shares": 29.40515,
+                    "price": 79.42,
+                    "value": 2335.36,
+                    "cost": 1644.98,
+                    "avgCost": false,
+                    "lotsListed": true,
+                    "lots": [
+                        {
+                            "acquired": "2025-01-27",
+                            "shares": 9.40515,
+                            "cost": 512.58,
+                            "term": "LT"
+                        },
+                        {
+                            "acquired": "2025-02-06",
+                            "shares": 20.0,
+                            "cost": 1132.4,
+                            "term": "LT"
+                        }
+                    ]
+                },
+                {
+                    "ticker": "IAU",
+                    "description": "ISHARES GOLD TRUST",
+                    "shares": 17.20057,
+                    "price": 75.51,
+                    "value": 1298.82,
+                    "cost": 927.63,
+                    "avgCost": false,
+                    "lotsListed": true,
+                    "lots": [
+                        {
+                            "acquired": "2025-02-06",
+                            "shares": 17.20057,
+                            "cost": 927.63,
+                            "term": "LT"
+                        }
+                    ]
+                }
+            ]
+        },
+        "reconciliation": {
+            "tiesToTotal": true,
+            "breaks": [],
+            "notes": [],
+            "method": "previous statement lots + this period's activity vs this statement's lots"
+        }
+    }
+}

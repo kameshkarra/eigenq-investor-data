@@ -1,0 +1,57 @@
+{
+      "v": 1,
+      "id": "20260630T235959Z-vhhc4n",
+      "type": "ledger.month",
+      "at": "2026-06-30T23:59:59Z",
+      "by": "statement-import",
+      "subject": {
+            "account": "8282"
+      },
+      "supersedes": null,
+      "body": {
+            "account": "8282",
+            "accountName": "Self-Directed (individual, TOD)",
+            "periodStart": "2026-05-29",
+            "periodEnd": "2026-06-30",
+            "statementPeriod": "May 30 - June 30, 2026",
+            "sources": [
+                  {
+                        "kind": "statement",
+                        "date": "2026-06-30",
+                        "sha256": "b97fbc7a0fb633361e467fff887dc3501b01bb8911eb7688055f0d3236246753"
+                  }
+            ],
+            "trades": [],
+            "transfers": [],
+            "endOfPeriod": {
+                  "totalValue": 84.41,
+                  "cash": 28.89,
+                  "holdings": [
+                        {
+                              "ticker": "JPM",
+                              "description": "JPMORGAN CHASE & CO",
+                              "shares": 0.16962,
+                              "price": 327.33,
+                              "value": 55.52,
+                              "cost": 52.5,
+                              "avgCost": false,
+                              "lotsListed": true,
+                              "lots": [
+                                    {
+                                          "acquired": "2026-05-04",
+                                          "shares": 0.16962,
+                                          "cost": 52.5,
+                                          "term": "ST"
+                                    }
+                              ]
+                        }
+                  ]
+            },
+            "reconciliation": {
+                  "tiesToTotal": true,
+                  "breaks": [],
+                  "notes": [],
+                  "method": "previous statement lots + this period's activity vs this statement's lots"
+            }
+      }
+}

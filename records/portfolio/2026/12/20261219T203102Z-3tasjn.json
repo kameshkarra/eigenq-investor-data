@@ -1,0 +1,15 @@
+{
+ "v": 1,
+ "id": "20261219T203102Z-3tasjn",
+ "type": "portfolio.watch.set",
+ "at": "2026-12-19T20:31:02Z",
+ "by": "kameshkarra",
+ "subject": {
+  "ticker": "RIG"
+ },
+ "supersedes": null,
+ "body": {
+  "why": "",
+  "added": "2026-12-19"
+ }
+}

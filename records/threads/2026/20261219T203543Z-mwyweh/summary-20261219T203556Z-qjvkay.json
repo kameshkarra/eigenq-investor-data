@@ -1,0 +1,15 @@
+{
+ "v": 1,
+ "id": "20261219T203556Z-qjvkay",
+ "type": "thread.summary",
+ "at": "2026-12-19T20:35:56Z",
+ "by": "kameshkarra",
+ "subject": {
+  "thread": "20261219T203543Z-mwyweh",
+  "ticker": "RIG"
+ },
+ "supersedes": null,
+ "body": {
+  "summary": "The owner asked the board to check the RIG draft's numbers, current price, and margin of safety, and to say whether it meets the bar. At the Dec 18 close of $4.87, the weighted value is $6.83 (28.6% margin of safety, not the draft's stated 29% above price), but after the unverified Valaris merger (about 1.058B new shares, closed Dec 1) and a maintenance-capex adjustment, the value falls to about $2.70, with a ceiling of $3.40–4.10, so the board voted 0 of 5 that RIG does not meet the bar for a 2–3% starter (provisional). Open question: whether Transocean beats adding to OXY or ENB, which shoul"
+ }
+}

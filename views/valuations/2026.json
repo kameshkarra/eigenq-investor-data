@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "days": [
+  {
+   "date": "2026-12-18",
+   "kind": "close",
+   "total": 343804.81,
+   "byAccount": {
+    "Self-Directed …8282": 52.07,
+    "Stock Plan …9663": 45934.87,
+    "Tortoise IRA …9424": 38805.52,
+    "IRA …9687": 3298.94,
+    "Fidelity HSA …8145": 13975.71,
+    "Empower 401(k) …3850": 241737.7
+   },
+   "behind": 0,
+   "record": "20261218T235959Z-amz4bf",
+   "at": "2026-12-19T08:52:07.673Z"
+  }
+ ],
+ "basis": "20261218T235959Z-amz4bf",
+ "updated": "2026-12-19T08:52:07.673Z"
+}

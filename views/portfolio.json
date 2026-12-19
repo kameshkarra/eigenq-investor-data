@@ -1,7 +1,7 @@
 {
  "v": 1,
- "basis": "20261219T194508Z-id3llu",
- "updated": "2026-12-19T19:45:13.143Z",
+ "basis": "20261219T201603Z-k2anr5",
+ "updated": "2026-12-19T20:16:08.060Z",
  "holdings": [
   {
    "ticker": "JPM",
@@ -792,6 +792,11 @@
    "why": "",
    "added": "2026-12-19",
    "ticker": "TRMD"
+  },
+  {
+   "why": "",
+   "added": "2026-12-19",
+   "ticker": "SNDK"
   }
  ]
 }

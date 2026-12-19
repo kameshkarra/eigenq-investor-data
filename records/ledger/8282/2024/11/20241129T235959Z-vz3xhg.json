@@ -1,0 +1,83 @@
+{
+    "v": 1,
+    "id": "20241129T235959Z-vz3xhg",
+    "type": "ledger.month",
+    "at": "2024-11-29T23:59:59Z",
+    "by": "statement-import",
+    "subject": {
+        "account": "8282"
+    },
+    "supersedes": null,
+    "body": {
+        "account": "8282",
+        "accountName": "Self-Directed (individual, TOD)",
+        "periodStart": "2024-10-31",
+        "periodEnd": "2024-11-29",
+        "statementPeriod": "November 01 - November 29, 2024",
+        "sources": [
+            {
+                "kind": "statement",
+                "date": "2024-11-29",
+                "sha256": "a632af4716f5d16689909bca0735cdb60ffe2e053b72b21c1c0dc3742a974488"
+            }
+        ],
+        "trades": [
+            {
+                "trade": "2024-10-31",
+                "settle": "2024-11-01",
+                "type": "reinvest",
+                "ticker": "JPM",
+                "description": "JPMORGAN CHASE & CO",
+                "shares": 0.00876,
+                "price": null,
+                "amount": -1.97,
+                "cost": null,
+                "gain": null,
+                "method": null
+            }
+        ],
+        "transfers": [],
+        "endOfPeriod": {
+            "totalValue": 1139.81,
+            "cash": 744.42,
+            "holdings": [
+                {
+                    "ticker": "JPM",
+                    "description": "JPMORGAN CHASE & CO",
+                    "shares": 1.58335,
+                    "price": 249.72,
+                    "value": 395.39,
+                    "cost": 307.37,
+                    "avgCost": false,
+                    "lotsListed": true,
+                    "lots": [
+                        {
+                            "acquired": "2024-05-01",
+                            "shares": 1.56624,
+                            "cost": 303.6,
+                            "term": "ST"
+                        },
+                        {
+                            "acquired": "2024-08-01",
+                            "shares": 0.00835,
+                            "cost": 1.8,
+                            "term": "ST"
+                        },
+                        {
+                            "acquired": "2024-11-01",
+                            "shares": 0.00876,
+                            "cost": 1.97,
+                            "term": "ST"
+                        }
+                    ]
+                }
+            ]
+        },
+        "reconciliation": {
+            "tiesToTotal": true,
+            "breaks": [],
+            "notes": [],
+            "method": "previous statement lots + this period's activity vs this statement's lots"
+        }
+    }
+}

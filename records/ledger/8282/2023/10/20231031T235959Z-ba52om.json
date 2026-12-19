@@ -1,0 +1,83 @@
+{
+    "v": 1,
+    "id": "20231031T235959Z-ba52om",
+    "type": "ledger.month",
+    "at": "2023-10-31T23:59:59Z",
+    "by": "statement-import",
+    "subject": {
+        "account": "8282"
+    },
+    "supersedes": null,
+    "body": {
+        "account": "8282",
+        "accountName": "Self-Directed (individual, TOD)",
+        "periodStart": "2023-09-29",
+        "periodEnd": "2023-10-31",
+        "statementPeriod": "September 30 - October 31, 2023",
+        "sources": [
+            {
+                "kind": "statement",
+                "date": "2023-10-31",
+                "sha256": "038881b0f540445d66271a124d3c7aa641137043d12f6dda317a86559c358c2e"
+            },
+            {
+                "kind": "confirm",
+                "date": "2023-10-30",
+                "sha256": "8e239a4c7bc403399eb1087cddbc60b1b947ec99ed42329abda494101c813044"
+            }
+        ],
+        "trades": [
+            {
+                "trade": "2023-10-02",
+                "settle": "2023-10-02",
+                "type": "reinvest",
+                "ticker": "SWSBX",
+                "description": "SCHWAB INVTS",
+                "shares": 0.088,
+                "price": null,
+                "amount": -0.82,
+                "cost": null,
+                "gain": null,
+                "method": null
+            },
+            {
+                "trade": "2023-10-30",
+                "settle": "2023-10-31",
+                "type": "sell",
+                "ticker": "SWSBX",
+                "description": "SCHWAB INVTS",
+                "shares": -29.335,
+                "price": 9.31,
+                "amount": 273.11,
+                "cost": 278.01,
+                "gain": -4.9,
+                "method": "FIFO"
+            },
+            {
+                "trade": "2023-10-30",
+                "settle": "2023-10-31",
+                "type": "sell",
+                "ticker": "SWPPX",
+                "description": "SCHWAB S&P 500 FUND",
+                "shares": -28.212,
+                "price": 64.6,
+                "amount": 1822.5,
+                "cost": 1757.99,
+                "gain": 64.51,
+                "method": "FIFO"
+            }
+        ],
+        "transfers": [],
+        "endOfPeriod": {
+            "totalValue": null,
+            "cash": 0.0,
+            "holdings": []
+        },
+        "reconciliation": {
+            "tiesToTotal": true,
+            "breaks": [],
+            "notes": [],
+            "method": "previous statement lots + this period's activity vs this statement's lots"
+        }
+    }
+}

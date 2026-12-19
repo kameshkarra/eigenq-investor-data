@@ -1,0 +1,66 @@
+{
+      "v": 1,
+      "id": "20201231T235959Z-kblerm",
+      "type": "ledger.month",
+      "at": "2020-12-31T23:59:59Z",
+      "by": "statement-import",
+      "subject": {
+            "account": "3850"
+      },
+      "supersedes": null,
+      "body": {
+            "account": "3850",
+            "accountName": "Empower 401(k)",
+            "custodian": "Empower",
+            "plan": "JPMorgan Chase 401(k) Savings Plan",
+            "periodStart": "2020-09-30",
+            "periodEnd": "2020-12-31",
+            "statementPeriod": [
+                  "2020-01-01",
+                  "2020-12-31"
+            ],
+            "sources": [
+                  {
+                        "kind": "statement",
+                        "date": "2020-12-31",
+                        "sha256": "e945d3a4f7702e794c39e6b2fb3f6aa4024b705fc0a62dd27c0b6ac01e2d848b"
+                  }
+            ],
+            "funds": [
+                  {
+                        "fund": "Target Date 2040 Fund",
+                        "begin": 1762.74,
+                        "dep": 13322.9,
+                        "chg": 2245.46,
+                        "trf": null,
+                        "wd": null,
+                        "end": 17331.1,
+                        "units": 752.665
+                  }
+            ],
+            "loanBalance": null,
+            "endOfPeriod": {
+                  "totalValue": 17331.1,
+                  "cash": null,
+                  "holdings": [
+                        {
+                              "ticker": "Target Date 2040 Fund",
+                              "description": "Target Date 2040 Fund",
+                              "shares": 752.665,
+                              "price": 23.0263,
+                              "value": 17331.1,
+                              "cost": null
+                        }
+                  ]
+            },
+            "reconciliation": {
+                  "tiesToTotal": true,
+                  "breaks": [],
+                  "notes": [
+                        "each fund: begin + deposits + change + transfers + withdrawals = end",
+                        "December statements cover the full year"
+                  ],
+                  "method": "fund rows vs account balance; begin vs prior statement"
+            }
+      }
+}

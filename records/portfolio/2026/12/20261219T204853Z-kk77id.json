@@ -1,0 +1,15 @@
+{
+ "v": 1,
+ "id": "20261219T204853Z-kk77id",
+ "type": "portfolio.watch.set",
+ "at": "2026-12-19T20:48:53Z",
+ "by": "kameshkarra",
+ "subject": {
+  "ticker": "COP"
+ },
+ "supersedes": null,
+ "body": {
+  "why": "",
+  "added": "2026-12-19"
+ }
+}

@@ -1,27 +1,27 @@
 {
     "v": 1,
-    "basis": "20230531T235959Z-xsucvi",
-    "asOf": "2023-05",
+    "basis": "20230630T235959Z-wwjsmu",
+    "asOf": "2023-06",
     "accounts": [
         {
             "account": "8282",
             "name": "Self-Directed (individual, TOD)",
-            "asOf": "2023-05-31",
-            "record": "20230531T235959Z-xsucvi",
+            "asOf": "2023-06-30",
+            "record": "20230630T235959Z-qg3h57",
             "source": "ledger.month",
-            "totalValue": 35423.64,
+            "totalValue": 38042.97,
             "cash": 0.0,
             "positions": 3
         },
         {
             "account": "9687",
             "name": "IRA",
-            "asOf": "2023-05-31",
-            "record": "20230531T235959Z-ts3ack",
+            "asOf": "2023-06-30",
+            "record": "20230630T235959Z-wwjsmu",
             "source": "ledger.month",
-            "totalValue": 4556.5,
+            "totalValue": 5322.32,
             "cash": 0.0,
-            "positions": 2
+            "positions": 3
         }
     ],
     "combined": [
@@ -29,7 +29,7 @@
             "ticker": "JPM",
             "description": "JPMORGAN CHASE & CO",
             "shares": 246.71803,
-            "value": 33482.1,
+            "value": 35882.67,
             "cost": 34335.53,
             "accounts": [
                 "8282"
@@ -38,9 +38,9 @@
         {
             "ticker": "FXAIX",
             "description": "FIDELITY SALEM STR TR",
-            "shares": 20.718,
-            "value": 3012.6,
-            "cost": 2894.08,
+            "shares": 22.562,
+            "value": 3497.34,
+            "cost": 3175.08,
             "accounts": [
                 "9687"
             ]
@@ -48,19 +48,20 @@
         {
             "ticker": "SWPPX",
             "description": "SCHWAB S&P 500 FUND",
-            "shares": 28.212,
-            "value": 1817.42,
-            "cost": 1758.01,
+            "shares": 30.338,
+            "value": 2083.31,
+            "cost": 1900.01,
             "accounts": [
-                "8282"
+                "8282",
+                "9687"
             ]
         },
         {
             "ticker": "FXNAX",
             "description": "FIDELITY SALEM STR TR",
-            "shares": 149.603,
-            "value": 1543.9,
-            "cost": 1553.39,
+            "shares": 163.644,
+            "value": 1678.99,
+            "cost": 1697.89,
             "accounts": [
                 "9687"
             ]
@@ -68,13 +69,13 @@
         {
             "ticker": "SWSBX",
             "description": "SCHWAB INVTS",
-            "shares": 13.093,
-            "value": 124.12,
-            "cost": 125.04,
+            "shares": 23.721,
+            "value": 222.98,
+            "cost": 225.28,
             "accounts": [
                 "8282"
             ]
         }
     ],
-    "totalValue": 39980.14
+    "totalValue": 43365.29
 }

@@ -1,0 +1,128 @@
+{
+ "v": 1,
+ "id": "20230228T235959Z-wnyc3h",
+ "type": "ledger.month",
+ "at": "2023-02-28T23:59:59Z",
+ "by": "statement-import",
+ "subject": {
+  "account": "9687"
+ },
+ "supersedes": null,
+ "body": {
+  "account": "9687",
+  "accountName": "IRA",
+  "periodStart": "2022-03-31",
+  "periodEnd": "2023-02-28",
+  "statementPeriod": "December 31 - February 28, 2023",
+  "sources": [
+   {
+    "kind": "statement",
+    "date": "2023-02-28",
+    "sha256": "31322350ae16f111af2ec42f04aa6593b15f6db8be1b284bf17099b18eb59c3f"
+   }
+  ],
+  "trades": [
+   {
+    "trade": "2023-02-21",
+    "settle": "2023-02-22",
+    "type": "buy",
+    "ticker": "FXAIX",
+    "description": "FIDELITY SALEM STR TR",
+    "shares": 1.015,
+    "price": 138.93,
+    "amount": -141.0,
+    "cost": null,
+    "gain": null,
+    "method": null
+   },
+   {
+    "trade": "2023-02-21",
+    "settle": "2023-02-22",
+    "type": "buy",
+    "ticker": "FXAIX",
+    "description": "FIDELITY SALEM STR TR",
+    "shares": 7.198,
+    "price": 138.93,
+    "amount": -1000.0,
+    "cost": null,
+    "gain": null,
+    "method": null
+   },
+   {
+    "trade": "2023-02-22",
+    "settle": "2023-02-23",
+    "type": "buy",
+    "ticker": "FXAIX",
+    "description": "FIDELITY SALEM STR TR",
+    "shares": 7.209,
+    "price": 138.71,
+    "amount": -1000.0,
+    "cost": null,
+    "gain": null,
+    "method": null
+   },
+   {
+    "trade": "2023-02-23",
+    "settle": "2023-02-24",
+    "type": "buy",
+    "ticker": "FXAIX",
+    "description": "FIDELITY SALEM STR TR",
+    "shares": 2.295,
+    "price": 139.46,
+    "amount": -320.0,
+    "cost": null,
+    "gain": null,
+    "method": null
+   }
+  ],
+  "transfers": [],
+  "endOfPeriod": {
+   "totalValue": 2586.48,
+   "cash": 141.0,
+   "holdings": [
+    {
+     "ticker": "FXAIX",
+     "description": "FIDELITY SALEM STR TR",
+     "shares": 17.717,
+     "price": 138.03,
+     "value": 2445.48,
+     "cost": 2461.0,
+     "avgCost": true,
+     "lotsListed": true,
+     "lots": [
+      {
+       "acquired": "2023-02-21",
+       "shares": 7.198,
+       "cost": 999.85,
+       "term": "ST"
+      },
+      {
+       "acquired": "2023-02-21",
+       "shares": 1.015,
+       "cost": 140.99,
+       "term": "ST"
+      },
+      {
+       "acquired": "2023-02-22",
+       "shares": 7.209,
+       "cost": 1001.37,
+       "term": "ST"
+      },
+      {
+       "acquired": "2023-02-23",
+       "shares": 2.295,
+       "cost": 318.79,
+       "term": "ST"
+      }
+     ]
+    }
+   ]
+  },
+  "reconciliation": {
+   "tiesToTotal": true,
+   "breaks": [],
+   "notes": [],
+   "method": "previous statement lots + this period's activity vs this statement's lots"
+  }
+ }
+}

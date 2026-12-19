@@ -1,0 +1,71 @@
+{
+    "v": 1,
+    "id": "20220131T235959Z-2zwjco",
+    "type": "ledger.month",
+    "at": "2022-01-31T23:59:59Z",
+    "by": "statement-import",
+    "subject": {
+        "account": "8282"
+    },
+    "supersedes": null,
+    "body": {
+        "account": "8282",
+        "accountName": "Self-Directed (individual, TOD)",
+        "periodStart": null,
+        "periodEnd": "2022-01-31",
+        "statementPeriod": "January 01 - January 31, 2022",
+        "sources": [
+            {
+                "kind": "statement",
+                "date": "2022-01-31",
+                "sha256": "2f6589d1545115f3dd613e79e2e0ee9fc796f7294deeb9a10b2a3c053d08655d"
+            }
+        ],
+        "trades": [],
+        "transfers": [
+            {
+                "date": "2022-01-14",
+                "type": "received",
+                "ticker": "JPM",
+                "description": "JPMORGAN CHASE & CO",
+                "shares": 119.0,
+                "value": 18788.91,
+                "counterparty": "0902",
+                "note": "RSU"
+            }
+        ],
+        "endOfPeriod": {
+            "totalValue": 17683.4,
+            "cash": 0.0,
+            "holdings": [
+                {
+                    "ticker": "JPM",
+                    "description": "JPMORGAN CHASE & CO",
+                    "shares": 119.0,
+                    "price": 148.6,
+                    "value": 17683.4,
+                    "cost": 20093.15,
+                    "avgCost": false,
+                    "lotsListed": true,
+                    "lots": [
+                        {
+                            "acquired": "2022-01-13",
+                            "shares": 119.0,
+                            "cost": 20093.15,
+                            "term": "ST"
+                        }
+                    ]
+                }
+            ]
+        },
+        "reconciliation": {
+            "tiesToTotal": true,
+            "breaks": [],
+            "notes": [
+                "2022-01-14 received 119 JPM from acct ..0902 (RSU)",
+                "lots before this statement are taken from it as the opening checkpoint"
+            ],
+            "method": "previous statement lots + this period's activity vs this statement's lots"
+        }
+    }
+}

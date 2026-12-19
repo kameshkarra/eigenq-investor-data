@@ -1,6 +1,6 @@
 {
     "v": 1,
-    "basis": "20220831T235959Z-be7ulj",
+    "basis": "20220930T235959Z-ph4ssy",
     "accounts": {
         "8282": [
             {
@@ -55,6 +55,14 @@
                 "periodEnd": "2022-08-31",
                 "record": "20220831T235959Z-be7ulj",
                 "totalValue": 5857.72,
+                "positions": 0,
+                "tiesToTotal": true,
+                "breaks": 0
+            },
+            {
+                "periodEnd": "2022-09-30",
+                "record": "20220930T235959Z-ph4ssy",
+                "totalValue": 5357.77,
                 "positions": 0,
                 "tiesToTotal": true,
                 "breaks": 0

@@ -1,0 +1,87 @@
+{
+    "v": 1,
+    "id": "20261217T235959Z-ujzdc7",
+    "type": "ledger.checkpoint",
+    "at": "2026-12-17T23:59:59Z",
+    "by": "broker-export",
+    "subject": {
+        "account": "5974"
+    },
+    "supersedes": null,
+    "body": {
+        "account": "5974",
+        "accountName": "Hare (individual, TOD)",
+        "asOf": "2026-12-17",
+        "periodStart": "2026-11-30",
+        "sources": [
+            {
+                "kind": "broker export",
+                "name": "taxlots.csv",
+                "asOf": "2026-12-17",
+                "sha256": "10bdb73cc74cae636908a29c919b34d542d8661bc56031aa24b596c44668d8aa"
+            },
+            {
+                "kind": "broker export",
+                "name": "positions.csv",
+                "asOf": "2026-12-18",
+                "sha256": "e800c27abb183d626ca12de82977912529fe1097282acab251bba106567b75ac"
+            }
+        ],
+        "confirmsApplied": [
+            "2026-12-01 BUY 0.01971 ZTS (dividend reinvested)",
+            "2026-12-10 BUY 0.01192 IBM (dividend reinvested)"
+        ],
+        "endOfPeriod": {
+            "totalValue": 6.85,
+            "cash": 1.96,
+            "holdings": [
+                {
+                    "ticker": "IBM",
+                    "description": "INTERNATIONAL BUSINESS MACHINES CORP",
+                    "shares": 0.01192,
+                    "price": 277.82,
+                    "value": 3.31,
+                    "cost": 3.4,
+                    "avgCost": false,
+                    "lotsListed": true,
+                    "lots": [
+                        {
+                            "acquired": "2026-12-10",
+                            "shares": 0.01192,
+                            "cost": 3.4,
+                            "term": "ST",
+                            "costNotValidated": false
+                        }
+                    ]
+                },
+                {
+                    "ticker": "ZTS",
+                    "description": "ZOETIS INC CL A",
+                    "shares": 0.01971,
+                    "price": 80.38,
+                    "value": 1.58,
+                    "cost": 1.6,
+                    "avgCost": false,
+                    "lotsListed": true,
+                    "lots": [
+                        {
+                            "acquired": "2026-12-01",
+                            "shares": 0.01971,
+                            "cost": 1.6,
+                            "term": "ST",
+                            "costNotValidated": false
+                        }
+                    ]
+                }
+            ]
+        },
+        "reconciliation": {
+            "breaks": [],
+            "notes": [
+                "cash between the statement and the export is not tied to the cent (dividends and interest have no confirms)"
+            ],
+            "method": "last statement lots + later confirms vs broker tax-lot export"
+        },
+        "replaceWhen": "the December 2026 statement arrives"
+    }
+}

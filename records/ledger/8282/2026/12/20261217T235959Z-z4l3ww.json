@@ -1,0 +1,79 @@
+{
+    "v": 1,
+    "id": "20261217T235959Z-z4l3ww",
+    "type": "ledger.checkpoint",
+    "at": "2026-12-17T23:59:59Z",
+    "by": "broker-export",
+    "subject": {
+        "account": "8282"
+    },
+    "supersedes": null,
+    "body": {
+        "account": "8282",
+        "accountName": "Self-Directed (individual, TOD)",
+        "asOf": "2026-12-17",
+        "periodStart": "2026-11-30",
+        "sources": [
+            {
+                "kind": "broker export",
+                "name": "taxlots.csv",
+                "asOf": "2026-12-17",
+                "sha256": "10bdb73cc74cae636908a29c919b34d542d8661bc56031aa24b596c44668d8aa"
+            },
+            {
+                "kind": "broker export",
+                "name": "positions.csv",
+                "asOf": "2026-12-18",
+                "sha256": "e800c27abb183d626ca12de82977912529fe1097282acab251bba106567b75ac"
+            }
+        ],
+        "confirmsApplied": [],
+        "endOfPeriod": {
+            "totalValue": 80.98,
+            "cash": 28.89,
+            "holdings": [
+                {
+                    "ticker": "JPM",
+                    "description": "JPMORGAN CHASE & CO",
+                    "shares": 0.17115,
+                    "price": 304.33,
+                    "value": 52.09,
+                    "cost": 53.03,
+                    "avgCost": false,
+                    "lotsListed": true,
+                    "lots": [
+                        {
+                            "acquired": "2026-05-04",
+                            "shares": 0.16962,
+                            "cost": 52.5,
+                            "term": "ST",
+                            "costNotValidated": false
+                        },
+                        {
+                            "acquired": "2026-08-03",
+                            "shares": 0.00071,
+                            "cost": 0.25,
+                            "term": "ST",
+                            "costNotValidated": false
+                        },
+                        {
+                            "acquired": "2026-11-05",
+                            "shares": 0.00082,
+                            "cost": 0.28,
+                            "term": "ST",
+                            "costNotValidated": false
+                        }
+                    ]
+                }
+            ]
+        },
+        "reconciliation": {
+            "breaks": [],
+            "notes": [
+                "cash between the statement and the export is not tied to the cent (dividends and interest have no confirms)"
+            ],
+            "method": "last statement lots + later confirms vs broker tax-lot export"
+        },
+        "replaceWhen": "the December 2026 statement arrives"
+    }
+}

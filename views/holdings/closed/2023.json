@@ -1,0 +1,63 @@
+{
+      "v": 1,
+      "basis": "20261217T235959Z-z4l3ww",
+      "year": "2023",
+      "sales": [
+            {
+                  "account": "8282",
+                  "trade": "2023-07-10",
+                  "ticker": "JPM",
+                  "shares": -70.0,
+                  "proceeds": 10137.66,
+                  "cost": 9740.15,
+                  "gain": 397.51,
+                  "method": "FIFO",
+                  "record": "20230731T235959Z-x5io7h"
+            },
+            {
+                  "account": "8282",
+                  "trade": "2023-09-05",
+                  "ticker": "JPM",
+                  "shares": -0.2715,
+                  "proceeds": 39.95,
+                  "cost": 43.12,
+                  "gain": -3.17,
+                  "method": "FIFO",
+                  "record": "20230929T235959Z-hehnwr"
+            },
+            {
+                  "account": "8282",
+                  "trade": "2023-09-05",
+                  "ticker": "JPM",
+                  "shares": -178.0,
+                  "proceeds": 26194.27,
+                  "cost": 24798.98,
+                  "gain": 1395.29,
+                  "method": "FIFO",
+                  "record": "20230929T235959Z-hehnwr"
+            },
+            {
+                  "account": "8282",
+                  "trade": "2023-10-30",
+                  "ticker": "SWSBX",
+                  "shares": -29.335,
+                  "proceeds": 273.11,
+                  "cost": 278.01,
+                  "gain": -4.9,
+                  "method": "FIFO",
+                  "record": "20231031T235959Z-ba52om"
+            },
+            {
+                  "account": "8282",
+                  "trade": "2023-10-30",
+                  "ticker": "SWPPX",
+                  "shares": -28.212,
+                  "proceeds": 1822.5,
+                  "cost": 1757.99,
+                  "gain": 64.51,
+                  "method": "FIFO",
+                  "record": "20231031T235959Z-ba52om"
+            }
+      ],
+      "gain": 1849.24
+}

@@ -1,0 +1,69 @@
+{
+    "v": 1,
+    "id": "20260930T235959Z-shn5qj",
+    "type": "ledger.month",
+    "at": "2026-09-30T23:59:59Z",
+    "by": "statement-import",
+    "subject": {
+        "account": "9663"
+    },
+    "supersedes": null,
+    "body": {
+        "account": "9663",
+        "accountName": "Stock Plan",
+        "periodStart": "2026-08-31",
+        "periodEnd": "2026-09-30",
+        "statementPeriod": "September 01 - September 30, 2026",
+        "sources": [
+            {
+                "kind": "statement",
+                "date": "2026-09-30",
+                "sha256": "aae9a8922784395482dae0edea2198ad9ab003f04bc44e2215e08a383a431cc0"
+            }
+        ],
+        "trades": [],
+        "transfers": [],
+        "endOfPeriod": {
+            "totalValue": 49710.84,
+            "cash": 0.0,
+            "holdings": [
+                {
+                    "ticker": "JPM",
+                    "description": "JPMORGAN CHASE & CO",
+                    "shares": 150.26097,
+                    "price": 330.83,
+                    "value": 49710.84,
+                    "cost": 46116.25,
+                    "avgCost": false,
+                    "lotsListed": true,
+                    "lots": [
+                        {
+                            "acquired": "2026-02-05",
+                            "shares": 149.0,
+                            "cost": 45669.25,
+                            "term": "ST"
+                        },
+                        {
+                            "acquired": "2026-08-04",
+                            "shares": 1.0,
+                            "cost": 352.09,
+                            "term": "ST"
+                        },
+                        {
+                            "acquired": "2026-08-14",
+                            "shares": 0.26097,
+                            "cost": 94.91,
+                            "term": "ST"
+                        }
+                    ]
+                }
+            ]
+        },
+        "reconciliation": {
+            "tiesToTotal": true,
+            "breaks": [],
+            "notes": [],
+            "method": "previous statement lots + this period's activity vs this statement's lots"
+        }
+    }
+}

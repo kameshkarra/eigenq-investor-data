@@ -35,3 +35,6 @@ updated: 2026-12-18
 
 ## Still missing (the board should ask when relevant)
 - Investing horizon in years, goals in numbers, risk tolerance, and the largest drawdown I've lived through.
+
+## Added from conversations
+- JPM: Dec 19, 2026: The JPM holding (151.15845 sh, reference price $307.08) is unvested employer stock. Owner asked that it be excluded from satellite analysis and portfolio guardrail weights until it vests. Vesting schedule and tranche sizes still to be supplied. (Dec 19)

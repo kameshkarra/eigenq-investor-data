@@ -1,0 +1,19 @@
+{
+ "v": 1,
+ "id": "20261219T082152Z-cdmq4z",
+ "type": "memory.entry",
+ "at": "2026-12-19T08:21:52Z",
+ "by": "kameshkarra",
+ "subject": {
+  "kind": "plan",
+  "ticker": "JPM"
+ },
+ "supersedes": null,
+ "body": {
+  "kind": "plan",
+  "ticker": "JPM",
+  "title": "",
+  "text": "Dec 19, 2026: Owner plans to diversify JPM shares as they vest. The sale method, timing per tranche and destination of proceeds are not yet written. To be drafted before the first vest date, subject to employer pre-clearance and trading windows.",
+  "thread": "20261219T081429Z-fdvq4g"
+ }
+}

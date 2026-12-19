@@ -1,6 +1,6 @@
 {
  "v": 1,
- "basis": "20261217T000000Z-qhynoh",
+ "basis": "20261219T082152Z-cdmq4z",
  "docs": {
   "rules": "20261217T000000Z-6zxv3p",
   "decisions": "20261217T000000Z-2n4lkt",
@@ -8,5 +8,18 @@
   "lessons": "20261217T000000Z-qhynoh",
   "background": "20261217T000000Z-lbrptg"
  },
- "entries": []
+ "entries": [
+  {
+   "id": "20261219T082152Z-rtnsow",
+   "kind": "background",
+   "ticker": "JPM",
+   "title": ""
+  },
+  {
+   "id": "20261219T082152Z-cdmq4z",
+   "kind": "plan",
+   "ticker": "JPM",
+   "title": ""
+  }
+ ]
 }

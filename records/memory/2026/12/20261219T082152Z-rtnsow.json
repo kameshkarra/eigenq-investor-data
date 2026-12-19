@@ -1,0 +1,19 @@
+{
+ "v": 1,
+ "id": "20261219T082152Z-rtnsow",
+ "type": "memory.entry",
+ "at": "2026-12-19T08:21:52Z",
+ "by": "kameshkarra",
+ "subject": {
+  "kind": "background",
+  "ticker": "JPM"
+ },
+ "supersedes": null,
+ "body": {
+  "kind": "background",
+  "ticker": "JPM",
+  "title": "",
+  "text": "Dec 19, 2026: The JPM holding (151.15845 sh, reference price $307.08) is unvested employer stock. Owner asked that it be excluded from satellite analysis and portfolio guardrail weights until it vests. Vesting schedule and tranche sizes still to be supplied.",
+  "thread": "20261219T081429Z-fdvq4g"
+ }
+}

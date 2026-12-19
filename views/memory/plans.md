@@ -52,3 +52,6 @@ Values use the standard DCF (10% discount, 3% terminal growth, 25/50/25 bear/bas
 
 ## Research queue
 - Owned, not yet valued: KO, GOOGL, ENB. From the 13F: Moody's, American Express. Ideas: Elevance, Netflix, Copart, Otis, Tyler Technologies.
+
+## Added from conversations
+- JPM: Dec 19, 2026: Owner plans to diversify JPM shares as they vest. The sale method, timing per tranche and destination of proceeds are not yet written. To be drafted before the first vest date, subject to employer pre-clearance and trading windows. (Dec 19)

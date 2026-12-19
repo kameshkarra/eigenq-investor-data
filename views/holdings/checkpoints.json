@@ -1,6 +1,6 @@
 {
  "v": 1,
- "basis": "20221230T235959Z-lphisy",
+ "basis": "20230131T235959Z-mlqbs6",
  "accounts": {
   "8282": [
    {
@@ -88,6 +88,14 @@
     "record": "20221230T235959Z-lphisy",
     "totalValue": 5357.9,
     "positions": 0,
+    "tiesToTotal": true,
+    "breaks": 0
+   },
+   {
+    "periodEnd": "2023-01-31",
+    "record": "20230131T235959Z-mlqbs6",
+    "totalValue": 39750.37,
+    "positions": 2,
     "tiesToTotal": true,
     "breaks": 0
    }

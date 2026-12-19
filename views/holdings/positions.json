@@ -1,1 +1,50 @@
-{"v":1,"basis":"20221230T235959Z-lphisy","asOf":"2022-12","accounts":[{"account":"8282","name":"Self-Directed (individual, TOD)","asOf":"2022-12-30","record":"20221230T235959Z-lphisy","source":"ledger.month","totalValue":5357.9,"cash":5357.9,"positions":0},{"account":"9687","name":"IRA","asOf":"2022-03-31","record":"20220331T235959Z-b6nesz","source":"ledger.month","totalValue":null,"cash":0.0,"positions":0}],"combined":[],"totalValue":5357.9}
+{
+            "v": 1,
+            "basis": "20230131T235959Z-mlqbs6",
+            "asOf": "2023-01",
+            "accounts": [
+                        {
+                                    "account": "8282",
+                                    "name": "Self-Directed (individual, TOD)",
+                                    "asOf": "2023-01-31",
+                                    "record": "20230131T235959Z-mlqbs6",
+                                    "source": "ledger.month",
+                                    "totalValue": 39750.37,
+                                    "cash": 5357.94,
+                                    "positions": 2
+                        },
+                        {
+                                    "account": "9687",
+                                    "name": "IRA",
+                                    "asOf": "2022-03-31",
+                                    "record": "20220331T235959Z-b6nesz",
+                                    "source": "ledger.month",
+                                    "totalValue": null,
+                                    "cash": 0.0,
+                                    "positions": 0
+                        }
+            ],
+            "combined": [
+                        {
+                                    "ticker": "JPM",
+                                    "description": "JPMORGAN CHASE & CO",
+                                    "shares": 245.0,
+                                    "value": 34290.2,
+                                    "cost": 34090.53,
+                                    "accounts": [
+                                                "8282"
+                                    ]
+                        },
+                        {
+                                    "ticker": "SWPPX",
+                                    "description": "SCHWAB S&P 500 FUND",
+                                    "shares": 1.637,
+                                    "value": 102.23,
+                                    "cost": 99.99,
+                                    "accounts": [
+                                                "8282"
+                                    ]
+                        }
+            ],
+            "totalValue": 39750.37
+}

@@ -1,0 +1,87 @@
+{
+    "v": 1,
+    "id": "20240131T235959Z-hqvfql",
+    "type": "ledger.month",
+    "at": "2024-01-31T23:59:59Z",
+    "by": "statement-import",
+    "subject": {
+        "account": "8282"
+    },
+    "supersedes": null,
+    "body": {
+        "account": "8282",
+        "accountName": "Self-Directed (individual, TOD)",
+        "periodStart": "2023-12-29",
+        "periodEnd": "2024-01-31",
+        "statementPeriod": "December 30 - January 31, 2024",
+        "sources": [
+            {
+                "kind": "statement",
+                "date": "2024-01-31",
+                "sha256": "60b134890e37f696bef5928fb76b7cefd0b5a06eacaa7a0391251737c1bf2478"
+            }
+        ],
+        "trades": [],
+        "transfers": [
+            {
+                "date": "2024-01-16",
+                "type": "received",
+                "ticker": "JPM",
+                "description": "JPMORGAN CHASE & CO",
+                "shares": 113.0,
+                "value": 18982.87,
+                "counterparty": "0902",
+                "note": "RSU"
+            },
+            {
+                "date": "2024-01-16",
+                "type": "received",
+                "ticker": "JPM",
+                "description": "JPMORGAN CHASE & CO",
+                "shares": 151.0,
+                "value": 25366.49,
+                "counterparty": "0902",
+                "note": "RSU"
+            }
+        ],
+        "endOfPeriod": {
+            "totalValue": 46031.82,
+            "cash": 0.78,
+            "holdings": [
+                {
+                    "ticker": "JPM",
+                    "description": "JPMORGAN CHASE & CO",
+                    "shares": 264.0,
+                    "price": 174.36,
+                    "value": 46031.04,
+                    "cost": 45567.73,
+                    "avgCost": false,
+                    "lotsListed": true,
+                    "lots": [
+                        {
+                            "acquired": "2024-01-13",
+                            "shares": 151.0,
+                            "cost": 26063.36,
+                            "term": "ST"
+                        },
+                        {
+                            "acquired": "2024-01-13",
+                            "shares": 113.0,
+                            "cost": 19504.37,
+                            "term": "ST"
+                        }
+                    ]
+                }
+            ]
+        },
+        "reconciliation": {
+            "tiesToTotal": true,
+            "breaks": [],
+            "notes": [
+                "2024-01-16 received 113 JPM from acct ..0902 (RSU)",
+                "2024-01-16 received 151 JPM from acct ..0902 (RSU)"
+            ],
+            "method": "previous statement lots + this period's activity vs this statement's lots"
+        }
+    }
+}

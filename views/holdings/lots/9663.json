@@ -1,0 +1,48 @@
+{
+        "v": 1,
+        "basis": "20261217T235959Z-g2avst",
+        "account": "9663",
+        "asOf": "2026-12-17",
+        "holdings": [
+                {
+                        "ticker": "JPM",
+                        "description": "JPMORGAN CHASE & CO",
+                        "shares": 150.9873,
+                        "price": 304.33,
+                        "value": 45949.97,
+                        "cost": 46364.18,
+                        "avgCost": false,
+                        "lotsListed": true,
+                        "lots": [
+                                {
+                                        "acquired": "2026-02-05",
+                                        "shares": 149.0,
+                                        "cost": 45669.25,
+                                        "term": "ST",
+                                        "costNotValidated": false
+                                },
+                                {
+                                        "acquired": "2026-08-04",
+                                        "shares": 1.0,
+                                        "cost": 352.09,
+                                        "term": "ST",
+                                        "costNotValidated": false
+                                },
+                                {
+                                        "acquired": "2026-08-14",
+                                        "shares": 0.26097,
+                                        "cost": 94.91,
+                                        "term": "ST",
+                                        "costNotValidated": false
+                                },
+                                {
+                                        "acquired": "2026-11-05",
+                                        "shares": 0.72633,
+                                        "cost": 247.93,
+                                        "term": "ST",
+                                        "costNotValidated": false
+                                }
+                        ]
+                }
+        ]
+}

@@ -1,0 +1,46 @@
+{
+          "v": 1,
+          "basis": "20261217T235959Z-ujzdc7",
+          "account": "5974",
+          "asOf": "2026-12-17",
+          "holdings": [
+                    {
+                              "ticker": "IBM",
+                              "description": "INTERNATIONAL BUSINESS MACHINES CORP",
+                              "shares": 0.01192,
+                              "price": 277.82,
+                              "value": 3.31,
+                              "cost": 3.4,
+                              "avgCost": false,
+                              "lotsListed": true,
+                              "lots": [
+                                        {
+                                                  "acquired": "2026-12-10",
+                                                  "shares": 0.01192,
+                                                  "cost": 3.4,
+                                                  "term": "ST",
+                                                  "costNotValidated": false
+                                        }
+                              ]
+                    },
+                    {
+                              "ticker": "ZTS",
+                              "description": "ZOETIS INC CL A",
+                              "shares": 0.01971,
+                              "price": 80.38,
+                              "value": 1.58,
+                              "cost": 1.6,
+                              "avgCost": false,
+                              "lotsListed": true,
+                              "lots": [
+                                        {
+                                                  "acquired": "2026-12-01",
+                                                  "shares": 0.01971,
+                                                  "cost": 1.6,
+                                                  "term": "ST",
+                                                  "costNotValidated": false
+                                        }
+                              ]
+                    }
+          ]
+}

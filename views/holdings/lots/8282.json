@@ -1,0 +1,41 @@
+{
+            "v": 1,
+            "basis": "20261217T235959Z-z4l3ww",
+            "account": "8282",
+            "asOf": "2026-12-17",
+            "holdings": [
+                        {
+                                    "ticker": "JPM",
+                                    "description": "JPMORGAN CHASE & CO",
+                                    "shares": 0.17115,
+                                    "price": 304.33,
+                                    "value": 52.09,
+                                    "cost": 53.03,
+                                    "avgCost": false,
+                                    "lotsListed": true,
+                                    "lots": [
+                                                {
+                                                            "acquired": "2026-05-04",
+                                                            "shares": 0.16962,
+                                                            "cost": 52.5,
+                                                            "term": "ST",
+                                                            "costNotValidated": false
+                                                },
+                                                {
+                                                            "acquired": "2026-08-03",
+                                                            "shares": 0.00071,
+                                                            "cost": 0.25,
+                                                            "term": "ST",
+                                                            "costNotValidated": false
+                                                },
+                                                {
+                                                            "acquired": "2026-11-05",
+                                                            "shares": 0.00082,
+                                                            "cost": 0.28,
+                                                            "term": "ST",
+                                                            "costNotValidated": false
+                                                }
+                                    ]
+                        }
+            ]
+}

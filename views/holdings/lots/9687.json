@@ -1,0 +1,53 @@
+{
+        "v": 1,
+        "basis": "20261217T235959Z-bxiq4p",
+        "account": "9687",
+        "asOf": "2026-12-17",
+        "holdings": [
+                {
+                        "ticker": "GLDM",
+                        "description": "WORLD GOLD TRUST SPDR GOLD MINISHARES",
+                        "shares": 29.40515,
+                        "price": 72.12,
+                        "value": 2120.7,
+                        "cost": 1644.98,
+                        "avgCost": false,
+                        "lotsListed": true,
+                        "lots": [
+                                {
+                                        "acquired": "2025-01-27",
+                                        "shares": 9.40515,
+                                        "cost": 512.58,
+                                        "term": "LT",
+                                        "costNotValidated": false
+                                },
+                                {
+                                        "acquired": "2025-02-06",
+                                        "shares": 20.0,
+                                        "cost": 1132.4,
+                                        "term": "LT",
+                                        "costNotValidated": false
+                                }
+                        ]
+                },
+                {
+                        "ticker": "IAU",
+                        "description": "ISHARES GOLD TRUST SHARES OF THE ISHARES GOLD TRUST",
+                        "shares": 17.20057,
+                        "price": 68.505,
+                        "value": 1178.33,
+                        "cost": 927.63,
+                        "avgCost": false,
+                        "lotsListed": true,
+                        "lots": [
+                                {
+                                        "acquired": "2025-02-06",
+                                        "shares": 17.20057,
+                                        "cost": 927.63,
+                                        "term": "LT",
+                                        "costNotValidated": false
+                                }
+                        ]
+                }
+        ]
+}

@@ -1,6 +1,6 @@
 {
       "v": 1,
-      "basis": "20220429T235959Z-pc5twe",
+      "basis": "20220531T235959Z-2jfxby",
       "accounts": {
             "8282": [
                   {
@@ -23,6 +23,14 @@
                         "periodEnd": "2022-04-29",
                         "record": "20220429T235959Z-pc5twe",
                         "totalValue": 7857.47,
+                        "positions": 0,
+                        "tiesToTotal": true,
+                        "breaks": 0
+                  },
+                  {
+                        "periodEnd": "2022-05-31",
+                        "record": "20220531T235959Z-2jfxby",
+                        "totalValue": 7857.54,
                         "positions": 0,
                         "tiesToTotal": true,
                         "breaks": 0

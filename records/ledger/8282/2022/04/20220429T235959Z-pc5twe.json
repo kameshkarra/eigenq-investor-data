@@ -1,0 +1,57 @@
+{
+      "v": 1,
+      "id": "20220429T235959Z-pc5twe",
+      "type": "ledger.month",
+      "at": "2022-04-29T23:59:59Z",
+      "by": "statement-import",
+      "subject": {
+            "account": "8282"
+      },
+      "supersedes": null,
+      "body": {
+            "account": "8282",
+            "accountName": "Self-Directed (individual, TOD)",
+            "periodStart": "2022-03-31",
+            "periodEnd": "2022-04-29",
+            "statementPeriod": "April 01 - April 29, 2022",
+            "sources": [
+                  {
+                        "kind": "statement",
+                        "date": "2022-04-29",
+                        "sha256": "d57f81d5db617f4181715c54e93b9b9acbe2b1af61e124a1a2fd034a4b0e474a"
+                  },
+                  {
+                        "kind": "confirm",
+                        "date": "2022-04-04",
+                        "sha256": "03eeffd9402925914c1300feda8f823ba633a86655597427e107db01f73d0967"
+                  }
+            ],
+            "trades": [
+                  {
+                        "trade": "2022-04-04",
+                        "settle": "2022-04-06",
+                        "type": "sell",
+                        "ticker": "JPM",
+                        "description": "JPMORGAN CHASE & CO",
+                        "shares": -119.0,
+                        "price": 134.24,
+                        "amount": 15974.47,
+                        "cost": 20093.15,
+                        "gain": -4118.68,
+                        "method": "FIFO"
+                  }
+            ],
+            "transfers": [],
+            "endOfPeriod": {
+                  "totalValue": 7857.47,
+                  "cash": 7857.47,
+                  "holdings": []
+            },
+            "reconciliation": {
+                  "tiesToTotal": true,
+                  "breaks": [],
+                  "notes": [],
+                  "method": "previous statement lots + this period's activity vs this statement's lots"
+            }
+      }
+}

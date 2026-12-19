@@ -1,7 +1,7 @@
 {
  "v": 1,
- "basis": "20261219T050050Z-h7djbu",
- "updated": "2026-12-19T05:00:50.000Z",
+ "basis": "20261219T051414Z-bdz47w",
+ "updated": "2026-12-19T05:14:14.000Z",
  "holdings": [
   {
    "ticker": "JPM",
@@ -21,7 +21,11 @@
     }
    ],
    "costTotal": 46417.21,
-   "source": "JPMorgan, Dec 17 2026 checkpoint"
+   "source": "JPMorgan, Dec 17 2026 checkpoint",
+   "name": "JPMorgan Chase",
+   "price": 304.33,
+   "priceDate": "2026-12-17",
+   "priceSource": "JPMorgan positions"
   },
   {
    "ticker": "BRK.B",
@@ -36,7 +40,11 @@
     }
    ],
    "costTotal": 4581.38,
-   "source": "JPMorgan, Dec 17 2026 checkpoint"
+   "source": "JPMorgan, Dec 17 2026 checkpoint",
+   "name": "Berkshire Hathaway",
+   "price": 576.7,
+   "priceDate": "2026-12-17",
+   "priceSource": "JPMorgan positions"
   },
   {
    "ticker": "GOOGL",
@@ -51,7 +59,11 @@
     }
    ],
    "costTotal": 3736.35,
-   "source": "JPMorgan, Dec 17 2026 checkpoint"
+   "source": "JPMorgan, Dec 17 2026 checkpoint",
+   "name": "Alphabet",
+   "price": 282.49,
+   "priceDate": "2026-12-17",
+   "priceSource": "JPMorgan positions"
   },
   {
    "ticker": "HEI.A",
@@ -66,7 +78,11 @@
     }
    ],
    "costTotal": 2742.36,
-   "source": "JPMorgan, Dec 17 2026 checkpoint"
+   "source": "JPMorgan, Dec 17 2026 checkpoint",
+   "name": "HEICO",
+   "price": 257.51,
+   "priceDate": "2026-12-17",
+   "priceSource": "JPMorgan positions"
   },
   {
    "ticker": "VRSN",
@@ -81,7 +97,11 @@
     }
    ],
    "costTotal": 1783.88,
-   "source": "JPMorgan, Dec 17 2026 checkpoint"
+   "source": "JPMorgan, Dec 17 2026 checkpoint",
+   "name": "VeriSign",
+   "price": 330.67,
+   "priceDate": "2026-12-17",
+   "priceSource": "JPMorgan positions"
   },
   {
    "ticker": "ASML",
@@ -96,7 +116,11 @@
     }
    ],
    "costTotal": 1287.11,
-   "source": "JPMorgan, Dec 17 2026 checkpoint"
+   "source": "JPMorgan, Dec 17 2026 checkpoint",
+   "name": "ASML",
+   "price": 1434.43,
+   "priceDate": "2026-12-17",
+   "priceSource": "JPMorgan positions"
   },
   {
    "ticker": "CB",
@@ -111,7 +135,11 @@
     }
    ],
    "costTotal": 1704.56,
-   "source": "JPMorgan, Dec 17 2026 checkpoint"
+   "source": "JPMorgan, Dec 17 2026 checkpoint",
+   "name": "Chubb",
+   "price": 354.71,
+   "priceDate": "2026-12-17",
+   "priceSource": "JPMorgan positions"
   },
   {
    "ticker": "GLDM",
@@ -126,7 +154,11 @@
     }
    ],
    "costTotal": 1644.98,
-   "source": "JPMorgan, Dec 17 2026 checkpoint"
+   "source": "JPMorgan, Dec 17 2026 checkpoint",
+   "name": "SPDR Gold MiniShares",
+   "price": 72.12,
+   "priceDate": "2026-12-17",
+   "priceSource": "JPMorgan positions"
   },
   {
    "ticker": "KO",
@@ -141,7 +173,11 @@
     }
    ],
    "costTotal": 1375.04,
-   "source": "JPMorgan, Dec 17 2026 checkpoint"
+   "source": "JPMorgan, Dec 17 2026 checkpoint",
+   "name": "Coca-Cola",
+   "price": 93.4,
+   "priceDate": "2026-12-17",
+   "priceSource": "JPMorgan positions"
   },
   {
    "ticker": "TSM",
@@ -156,7 +192,11 @@
     }
    ],
    "costTotal": 2093.65,
-   "source": "JPMorgan, Dec 17 2026 checkpoint"
+   "source": "JPMorgan, Dec 17 2026 checkpoint",
+   "name": "Taiwan Semiconductor",
+   "price": 355.49,
+   "priceDate": "2026-12-17",
+   "priceSource": "JPMorgan positions"
   },
   {
    "ticker": "ODFL",
@@ -171,7 +211,11 @@
     }
    ],
    "costTotal": 1455.74,
-   "source": "JPMorgan, Dec 17 2026 checkpoint"
+   "source": "JPMorgan, Dec 17 2026 checkpoint",
+   "name": "Old Dominion Freight",
+   "price": 168.94,
+   "priceDate": "2026-12-17",
+   "priceSource": "JPMorgan positions"
   },
   {
    "ticker": "TXN",
@@ -186,7 +230,11 @@
     }
    ],
    "costTotal": 1089.79,
-   "source": "JPMorgan, Dec 17 2026 checkpoint"
+   "source": "JPMorgan, Dec 17 2026 checkpoint",
+   "name": "Texas Instruments",
+   "price": 299.9,
+   "priceDate": "2026-12-17",
+   "priceSource": "JPMorgan positions"
   },
   {
    "ticker": "SIEGY",
@@ -201,7 +249,11 @@
     }
    ],
    "costTotal": 1262.85,
-   "source": "JPMorgan, Dec 17 2026 checkpoint"
+   "source": "JPMorgan, Dec 17 2026 checkpoint",
+   "name": "Siemens",
+   "price": 136.79,
+   "priceDate": "2026-12-17",
+   "priceSource": "JPMorgan positions"
   },
   {
    "ticker": "AMZN",
@@ -216,7 +268,11 @@
     }
    ],
    "costTotal": 1052.68,
-   "source": "JPMorgan, Dec 17 2026 checkpoint"
+   "source": "JPMorgan, Dec 17 2026 checkpoint",
+   "name": "Amazon",
+   "price": 264.38,
+   "priceDate": "2026-12-17",
+   "priceSource": "JPMorgan positions"
   },
   {
    "ticker": "NVDA",
@@ -231,7 +287,11 @@
     }
    ],
    "costTotal": 1438.7,
-   "source": "JPMorgan, Dec 17 2026 checkpoint"
+   "source": "JPMorgan, Dec 17 2026 checkpoint",
+   "name": "Nvidia",
+   "price": 141.22,
+   "priceDate": "2026-12-17",
+   "priceSource": "JPMorgan positions"
   },
   {
    "ticker": "BKNG",
@@ -246,7 +306,11 @@
     }
    ],
    "costTotal": 1218.56,
-   "source": "JPMorgan, Dec 17 2026 checkpoint"
+   "source": "JPMorgan, Dec 17 2026 checkpoint",
+   "name": "Booking Holdings",
+   "price": 153.22,
+   "priceDate": "2026-12-17",
+   "priceSource": "JPMorgan positions"
   },
   {
    "ticker": "IAU",
@@ -261,7 +325,11 @@
     }
    ],
    "costTotal": 927.63,
-   "source": "JPMorgan, Dec 17 2026 checkpoint"
+   "source": "JPMorgan, Dec 17 2026 checkpoint",
+   "name": "iShares Gold Trust",
+   "price": 68.505,
+   "priceDate": "2026-12-17",
+   "priceSource": "JPMorgan positions"
   },
   {
    "ticker": "DHR",
@@ -276,7 +344,11 @@
     }
    ],
    "costTotal": 1057.83,
-   "source": "JPMorgan, Dec 17 2026 checkpoint"
+   "source": "JPMorgan, Dec 17 2026 checkpoint",
+   "name": "Danaher",
+   "price": 233.14,
+   "priceDate": "2026-12-17",
+   "priceSource": "JPMorgan positions"
   },
   {
    "ticker": "ALIZY",
@@ -291,7 +363,11 @@
     }
    ],
    "costTotal": 805.04,
-   "source": "JPMorgan, Dec 17 2026 checkpoint"
+   "source": "JPMorgan, Dec 17 2026 checkpoint",
+   "name": "Allianz",
+   "price": 49.36,
+   "priceDate": "2026-12-17",
+   "priceSource": "JPMorgan positions"
   },
   {
    "ticker": "MSFT",
@@ -306,7 +382,11 @@
     }
    ],
    "costTotal": 826.3,
-   "source": "JPMorgan, Dec 17 2026 checkpoint"
+   "source": "JPMorgan, Dec 17 2026 checkpoint",
+   "name": "Microsoft",
+   "price": 452.15,
+   "priceDate": "2026-12-17",
+   "priceSource": "JPMorgan positions"
   },
   {
    "ticker": "GLW",
@@ -321,7 +401,11 @@
     }
    ],
    "costTotal": 884.59,
-   "source": "JPMorgan, Dec 17 2026 checkpoint"
+   "source": "JPMorgan, Dec 17 2026 checkpoint",
+   "name": "Corning",
+   "price": 111.685,
+   "priceDate": "2026-12-17",
+   "priceSource": "JPMorgan positions"
   },
   {
    "ticker": "COP",
@@ -336,7 +420,11 @@
     }
    ],
    "costTotal": 568.41,
-   "source": "JPMorgan, Dec 17 2026 checkpoint"
+   "source": "JPMorgan, Dec 17 2026 checkpoint",
+   "name": "ConocoPhillips",
+   "price": 129.83,
+   "priceDate": "2026-12-17",
+   "priceSource": "JPMorgan positions"
   },
   {
    "ticker": "OXY",
@@ -351,7 +439,11 @@
     }
    ],
    "costTotal": 508.41,
-   "source": "JPMorgan, Dec 17 2026 checkpoint"
+   "source": "JPMorgan, Dec 17 2026 checkpoint",
+   "name": "Occidental Petroleum",
+   "price": 50.13,
+   "priceDate": "2026-12-17",
+   "priceSource": "JPMorgan positions"
   },
   {
    "ticker": "SCHW",
@@ -366,7 +458,11 @@
     }
    ],
    "costTotal": 467.34,
-   "source": "JPMorgan, Dec 17 2026 checkpoint"
+   "source": "JPMorgan, Dec 17 2026 checkpoint",
+   "name": "Charles Schwab",
+   "price": 92.79,
+   "priceDate": "2026-12-17",
+   "priceSource": "JPMorgan positions"
   },
   {
    "ticker": "ENB",
@@ -381,7 +477,11 @@
     }
    ],
    "costTotal": 522.26,
-   "source": "JPMorgan, Dec 17 2026 checkpoint"
+   "source": "JPMorgan, Dec 17 2026 checkpoint",
+   "name": "Enbridge",
+   "price": 47.49,
+   "priceDate": "2026-12-17",
+   "priceSource": "JPMorgan positions"
   },
   {
    "ticker": "BDX",
@@ -396,7 +496,11 @@
     }
    ],
    "costTotal": 344.01,
-   "source": "JPMorgan, Dec 17 2026 checkpoint"
+   "source": "JPMorgan, Dec 17 2026 checkpoint",
+   "name": "Becton Dickinson",
+   "price": 208.02,
+   "priceDate": "2026-12-17",
+   "priceSource": "JPMorgan positions"
   }
  ],
  "watch": [

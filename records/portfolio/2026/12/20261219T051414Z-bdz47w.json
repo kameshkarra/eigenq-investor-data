@@ -1,0 +1,574 @@
+{
+ "v": 1,
+ "id": "20261219T051414Z-bdz47w",
+ "type": "portfolio.snapshot",
+ "at": "2026-12-19T05:14:14Z",
+ "by": "kameshkarra",
+ "subject": {},
+ "supersedes": "20261219T050050Z-h7djbu",
+ "body": {
+  "holdings": [
+   {
+    "ticker": "JPM",
+    "shares": "151.15845",
+    "cost": "307.08",
+    "note": "Self-Directed \u20268282 0.17115; Stock Plan \u20269663 150.9873",
+    "accounts": [
+     {
+      "account": "8282",
+      "name": "Self-Directed",
+      "shares": 0.17115
+     },
+     {
+      "account": "9663",
+      "name": "Stock Plan",
+      "shares": 150.9873
+     }
+    ],
+    "costTotal": 46417.21,
+    "source": "JPMorgan, Dec 17 2026 checkpoint",
+    "name": "JPMorgan Chase",
+    "price": 304.33,
+    "priceDate": "2026-12-17",
+    "priceSource": "JPMorgan positions"
+   },
+   {
+    "ticker": "BRK.B",
+    "shares": "9.54594",
+    "cost": "479.93",
+    "note": "Tortoise IRA \u20269424 9.54594 \u2014 Largest position, ~11% (Dec 2026); check share class",
+    "accounts": [
+     {
+      "account": "9424",
+      "name": "Tortoise IRA",
+      "shares": 9.54594
+     }
+    ],
+    "costTotal": 4581.38,
+    "source": "JPMorgan, Dec 17 2026 checkpoint",
+    "name": "Berkshire Hathaway",
+    "price": 576.7,
+    "priceDate": "2026-12-17",
+    "priceSource": "JPMorgan positions"
+   },
+   {
+    "ticker": "GOOGL",
+    "shares": "15",
+    "cost": "249.09",
+    "note": "Tortoise IRA \u20269424 15",
+    "accounts": [
+     {
+      "account": "9424",
+      "name": "Tortoise IRA",
+      "shares": 15.0
+     }
+    ],
+    "costTotal": 3736.35,
+    "source": "JPMorgan, Dec 17 2026 checkpoint",
+    "name": "Alphabet",
+    "price": 282.49,
+    "priceDate": "2026-12-17",
+    "priceSource": "JPMorgan positions"
+   },
+   {
+    "ticker": "HEI.A",
+    "shares": "12",
+    "cost": "228.53",
+    "note": "Tortoise IRA \u20269424 12 \u2014 HEICO",
+    "accounts": [
+     {
+      "account": "9424",
+      "name": "Tortoise IRA",
+      "shares": 12.0
+     }
+    ],
+    "costTotal": 2742.36,
+    "source": "JPMorgan, Dec 17 2026 checkpoint",
+    "name": "HEICO",
+    "price": 257.51,
+    "priceDate": "2026-12-17",
+    "priceSource": "JPMorgan positions"
+   },
+   {
+    "ticker": "VRSN",
+    "shares": "8.09352",
+    "cost": "220.41",
+    "note": "Tortoise IRA \u20269424 8.09352 \u2014 Decided to keep (Dec 2026)",
+    "accounts": [
+     {
+      "account": "9424",
+      "name": "Tortoise IRA",
+      "shares": 8.09352
+     }
+    ],
+    "costTotal": 1783.88,
+    "source": "JPMorgan, Dec 17 2026 checkpoint",
+    "name": "VeriSign",
+    "price": 330.67,
+    "priceDate": "2026-12-17",
+    "priceSource": "JPMorgan positions"
+   },
+   {
+    "ticker": "ASML",
+    "shares": "1.61682",
+    "cost": "796.08",
+    "note": "Tortoise IRA \u20269424 1.61682",
+    "accounts": [
+     {
+      "account": "9424",
+      "name": "Tortoise IRA",
+      "shares": 1.61682
+     }
+    ],
+    "costTotal": 1287.11,
+    "source": "JPMorgan, Dec 17 2026 checkpoint",
+    "name": "ASML",
+    "price": 1434.43,
+    "priceDate": "2026-12-17",
+    "priceSource": "JPMorgan positions"
+   },
+   {
+    "ticker": "CB",
+    "shares": "6.07294",
+    "cost": "280.68",
+    "note": "Tortoise IRA \u20269424 6.07294 \u2014 ~5.6% (Dec 2026)",
+    "accounts": [
+     {
+      "account": "9424",
+      "name": "Tortoise IRA",
+      "shares": 6.07294
+     }
+    ],
+    "costTotal": 1704.56,
+    "source": "JPMorgan, Dec 17 2026 checkpoint",
+    "name": "Chubb",
+    "price": 354.71,
+    "priceDate": "2026-12-17",
+    "priceSource": "JPMorgan positions"
+   },
+   {
+    "ticker": "GLDM",
+    "shares": "29.40515",
+    "cost": "55.94",
+    "note": "IRA \u20269687 29.40515 \u2014 Gold",
+    "accounts": [
+     {
+      "account": "9687",
+      "name": "IRA",
+      "shares": 29.40515
+     }
+    ],
+    "costTotal": 1644.98,
+    "source": "JPMorgan, Dec 17 2026 checkpoint",
+    "name": "SPDR Gold MiniShares",
+    "price": 72.12,
+    "priceDate": "2026-12-17",
+    "priceSource": "JPMorgan positions"
+   },
+   {
+    "ticker": "KO",
+    "shares": "20.65775",
+    "cost": "66.56",
+    "note": "Tortoise IRA \u20269424 20.65775",
+    "accounts": [
+     {
+      "account": "9424",
+      "name": "Tortoise IRA",
+      "shares": 20.65775
+     }
+    ],
+    "costTotal": 1375.04,
+    "source": "JPMorgan, Dec 17 2026 checkpoint",
+    "name": "Coca-Cola",
+    "price": 93.4,
+    "priceDate": "2026-12-17",
+    "priceSource": "JPMorgan positions"
+   },
+   {
+    "ticker": "TSM",
+    "shares": "5.02416",
+    "cost": "416.72",
+    "note": "Tortoise IRA \u20269424 5.02416",
+    "accounts": [
+     {
+      "account": "9424",
+      "name": "Tortoise IRA",
+      "shares": 5.02416
+     }
+    ],
+    "costTotal": 2093.65,
+    "source": "JPMorgan, Dec 17 2026 checkpoint",
+    "name": "Taiwan Semiconductor",
+    "price": 355.49,
+    "priceDate": "2026-12-17",
+    "priceSource": "JPMorgan positions"
+   },
+   {
+    "ticker": "ODFL",
+    "shares": "10.08835",
+    "cost": "144.30",
+    "note": "Tortoise IRA \u20269424 10.08835 \u2014 Old Dominion",
+    "accounts": [
+     {
+      "account": "9424",
+      "name": "Tortoise IRA",
+      "shares": 10.08835
+     }
+    ],
+    "costTotal": 1455.74,
+    "source": "JPMorgan, Dec 17 2026 checkpoint",
+    "name": "Old Dominion Freight",
+    "price": 168.94,
+    "priceDate": "2026-12-17",
+    "priceSource": "JPMorgan positions"
+   },
+   {
+    "ticker": "TXN",
+    "shares": "5.11247",
+    "cost": "213.16",
+    "note": "Tortoise IRA \u20269424 5.11247",
+    "accounts": [
+     {
+      "account": "9424",
+      "name": "Tortoise IRA",
+      "shares": 5.11247
+     }
+    ],
+    "costTotal": 1089.79,
+    "source": "JPMorgan, Dec 17 2026 checkpoint",
+    "name": "Texas Instruments",
+    "price": 299.9,
+    "priceDate": "2026-12-17",
+    "priceSource": "JPMorgan positions"
+   },
+   {
+    "ticker": "SIEGY",
+    "shares": "10.16672",
+    "cost": "124.21",
+    "note": "Tortoise IRA \u20269424 10.16672 \u2014 Siemens ADR",
+    "accounts": [
+     {
+      "account": "9424",
+      "name": "Tortoise IRA",
+      "shares": 10.16672
+     }
+    ],
+    "costTotal": 1262.85,
+    "source": "JPMorgan, Dec 17 2026 checkpoint",
+    "name": "Siemens",
+    "price": 136.79,
+    "priceDate": "2026-12-17",
+    "priceSource": "JPMorgan positions"
+   },
+   {
+    "ticker": "AMZN",
+    "shares": "5",
+    "cost": "210.54",
+    "note": "Tortoise IRA \u20269424 5",
+    "accounts": [
+     {
+      "account": "9424",
+      "name": "Tortoise IRA",
+      "shares": 5.0
+     }
+    ],
+    "costTotal": 1052.68,
+    "source": "JPMorgan, Dec 17 2026 checkpoint",
+    "name": "Amazon",
+    "price": 264.38,
+    "priceDate": "2026-12-17",
+    "priceSource": "JPMorgan positions"
+   },
+   {
+    "ticker": "NVDA",
+    "shares": "9",
+    "cost": "159.86",
+    "note": "Tortoise IRA \u20269424 9",
+    "accounts": [
+     {
+      "account": "9424",
+      "name": "Tortoise IRA",
+      "shares": 9.0
+     }
+    ],
+    "costTotal": 1438.7,
+    "source": "JPMorgan, Dec 17 2026 checkpoint",
+    "name": "Nvidia",
+    "price": 141.22,
+    "priceDate": "2026-12-17",
+    "priceSource": "JPMorgan positions"
+   },
+   {
+    "ticker": "BKNG",
+    "shares": "8",
+    "cost": "152.32",
+    "note": "Tortoise IRA \u20269424 8",
+    "accounts": [
+     {
+      "account": "9424",
+      "name": "Tortoise IRA",
+      "shares": 8.0
+     }
+    ],
+    "costTotal": 1218.56,
+    "source": "JPMorgan, Dec 17 2026 checkpoint",
+    "name": "Booking Holdings",
+    "price": 153.22,
+    "priceDate": "2026-12-17",
+    "priceSource": "JPMorgan positions"
+   },
+   {
+    "ticker": "IAU",
+    "shares": "17.20057",
+    "cost": "53.93",
+    "note": "IRA \u20269687 17.20057 \u2014 Gold",
+    "accounts": [
+     {
+      "account": "9687",
+      "name": "IRA",
+      "shares": 17.20057
+     }
+    ],
+    "costTotal": 927.63,
+    "source": "JPMorgan, Dec 17 2026 checkpoint",
+    "name": "iShares Gold Trust",
+    "price": 68.505,
+    "priceDate": "2026-12-17",
+    "priceSource": "JPMorgan positions"
+   },
+   {
+    "ticker": "DHR",
+    "shares": "5",
+    "cost": "211.57",
+    "note": "Tortoise IRA \u20269424 5 \u2014 Danaher",
+    "accounts": [
+     {
+      "account": "9424",
+      "name": "Tortoise IRA",
+      "shares": 5.0
+     }
+    ],
+    "costTotal": 1057.83,
+    "source": "JPMorgan, Dec 17 2026 checkpoint",
+    "name": "Danaher",
+    "price": 233.14,
+    "priceDate": "2026-12-17",
+    "priceSource": "JPMorgan positions"
+   },
+   {
+    "ticker": "ALIZY",
+    "shares": "20",
+    "cost": "40.25",
+    "note": "Tortoise IRA \u20269424 20 \u2014 Allianz ADR, about half of Chubb",
+    "accounts": [
+     {
+      "account": "9424",
+      "name": "Tortoise IRA",
+      "shares": 20.0
+     }
+    ],
+    "costTotal": 805.04,
+    "source": "JPMorgan, Dec 17 2026 checkpoint",
+    "name": "Allianz",
+    "price": 49.36,
+    "priceDate": "2026-12-17",
+    "priceSource": "JPMorgan positions"
+   },
+   {
+    "ticker": "MSFT",
+    "shares": "2",
+    "cost": "413.15",
+    "note": "Tortoise IRA \u20269424 2",
+    "accounts": [
+     {
+      "account": "9424",
+      "name": "Tortoise IRA",
+      "shares": 2.0
+     }
+    ],
+    "costTotal": 826.3,
+    "source": "JPMorgan, Dec 17 2026 checkpoint",
+    "name": "Microsoft",
+    "price": 452.15,
+    "priceDate": "2026-12-17",
+    "priceSource": "JPMorgan positions"
+   },
+   {
+    "ticker": "GLW",
+    "shares": "7.03171",
+    "cost": "125.80",
+    "note": "Tortoise IRA \u20269424 7.03171 \u2014 Planned exit, rotating into BKNG (Dec 2026)",
+    "accounts": [
+     {
+      "account": "9424",
+      "name": "Tortoise IRA",
+      "shares": 7.03171
+     }
+    ],
+    "costTotal": 884.59,
+    "source": "JPMorgan, Dec 17 2026 checkpoint",
+    "name": "Corning",
+    "price": 111.685,
+    "priceDate": "2026-12-17",
+    "priceSource": "JPMorgan positions"
+   },
+   {
+    "ticker": "COP",
+    "shares": "5.87511",
+    "cost": "96.75",
+    "note": "Tortoise IRA \u20269424 5.87511",
+    "accounts": [
+     {
+      "account": "9424",
+      "name": "Tortoise IRA",
+      "shares": 5.87511
+     }
+    ],
+    "costTotal": 568.41,
+    "source": "JPMorgan, Dec 17 2026 checkpoint",
+    "name": "ConocoPhillips",
+    "price": 129.83,
+    "priceDate": "2026-12-17",
+    "priceSource": "JPMorgan positions"
+   },
+   {
+    "ticker": "OXY",
+    "shares": "11.296",
+    "cost": "45.01",
+    "note": "Tortoise IRA \u20269424 11.296",
+    "accounts": [
+     {
+      "account": "9424",
+      "name": "Tortoise IRA",
+      "shares": 11.296
+     }
+    ],
+    "costTotal": 508.41,
+    "source": "JPMorgan, Dec 17 2026 checkpoint",
+    "name": "Occidental Petroleum",
+    "price": 50.13,
+    "priceDate": "2026-12-17",
+    "priceSource": "JPMorgan positions"
+   },
+   {
+    "ticker": "SCHW",
+    "shares": "6",
+    "cost": "77.89",
+    "note": "Tortoise IRA \u20269424 6",
+    "accounts": [
+     {
+      "account": "9424",
+      "name": "Tortoise IRA",
+      "shares": 6.0
+     }
+    ],
+    "costTotal": 467.34,
+    "source": "JPMorgan, Dec 17 2026 checkpoint",
+    "name": "Charles Schwab",
+    "price": 92.79,
+    "priceDate": "2026-12-17",
+    "priceSource": "JPMorgan positions"
+   },
+   {
+    "ticker": "ENB",
+    "shares": "10.69433",
+    "cost": "48.84",
+    "note": "Tortoise IRA \u20269424 10.69433",
+    "accounts": [
+     {
+      "account": "9424",
+      "name": "Tortoise IRA",
+      "shares": 10.69433
+     }
+    ],
+    "costTotal": 522.26,
+    "source": "JPMorgan, Dec 17 2026 checkpoint",
+    "name": "Enbridge",
+    "price": 47.49,
+    "priceDate": "2026-12-17",
+    "priceSource": "JPMorgan positions"
+   },
+   {
+    "ticker": "BDX",
+    "shares": "2.2",
+    "cost": "156.37",
+    "note": "Tortoise IRA \u20269424 2.2 \u2014 Becton Dickinson",
+    "accounts": [
+     {
+      "account": "9424",
+      "name": "Tortoise IRA",
+      "shares": 2.2
+     }
+    ],
+    "costTotal": 344.01,
+    "source": "JPMorgan, Dec 17 2026 checkpoint",
+    "name": "Becton Dickinson",
+    "price": 208.02,
+    "priceDate": "2026-12-17",
+    "priceSource": "JPMorgan positions"
+   }
+  ],
+  "watch": [
+   {
+    "ticker": "LEN",
+    "why": "Housing; Berkshire stake",
+    "added": "2026-12-17"
+   },
+   {
+    "ticker": "ZTS",
+    "why": "Sold early Dec 2026; 30-day wash-sale window",
+    "added": "2026-12-17"
+   },
+   {
+    "ticker": "BSX",
+    "why": "De-rated quality medtech",
+    "added": "2026-12-17"
+   },
+   {
+    "ticker": "OC",
+    "why": "Housing materials",
+    "added": "2026-12-17"
+   },
+   {
+    "ticker": "HD",
+    "why": "Housing and home improvement",
+    "added": "2026-12-17"
+   },
+   {
+    "ticker": "ZS",
+    "why": "Sold from HSA Oct 2026",
+    "added": "2026-12-17"
+   },
+   {
+    "ticker": "DBMF",
+    "why": "Managed futures diversifier",
+    "added": "2026-12-17"
+   },
+   {
+    "ticker": "TEL",
+    "why": "",
+    "added": "2026-12-18"
+   },
+   {
+    "ticker": "INTU",
+    "why": "",
+    "added": "2026-12-18"
+   },
+   {
+    "ticker": "JEF",
+    "why": "",
+    "added": "2026-12-18"
+   },
+   {
+    "why": "",
+    "added": "2026-12-18",
+    "ticker": "ALLY"
+   }
+  ],
+  "source": {
+   "ledger": "views/holdings/positions.json",
+   "asOf": "2026-12-17",
+   "added": "name, price, priceDate"
+  }
+ }
+}

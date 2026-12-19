@@ -1,0 +1,35 @@
+{
+        "v": 1,
+        "basis": "20261130T235959Z-6pvo7p",
+        "account": "8145",
+        "asOf": "2026-11-30",
+        "holdings": [
+                {
+                        "ticker": "FDRXX",
+                        "description": "FIDELITY GOVERNMENT CASH",
+                        "maturity": null,
+                        "shares": 342.85,
+                        "price": 1.0,
+                        "value": 342.85,
+                        "cost": null
+                },
+                {
+                        "ticker": "UST-91282CRU7",
+                        "description": "UNITED STATES TREAS NTS 10/31/28",
+                        "maturity": "2028-10-31",
+                        "shares": 7000.0,
+                        "price": 99.762,
+                        "value": 6983.34,
+                        "cost": 6989.02
+                },
+                {
+                        "ticker": "UST-91282CRT0",
+                        "description": "UNITED STATES TREAS NTS 10/31/31",
+                        "maturity": "2031-10-31",
+                        "shares": 7000.0,
+                        "price": 99.891,
+                        "value": 6992.37,
+                        "cost": 6970.77
+                }
+        ]
+}

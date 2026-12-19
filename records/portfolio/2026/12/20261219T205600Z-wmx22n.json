@@ -1,0 +1,15 @@
+{
+ "v": 1,
+ "id": "20261219T205600Z-wmx22n",
+ "type": "portfolio.watch.set",
+ "at": "2026-12-19T20:56:00Z",
+ "by": "kameshkarra",
+ "subject": {
+  "ticker": "CVX"
+ },
+ "supersedes": null,
+ "body": {
+  "why": "",
+  "added": "2026-12-19"
+ }
+}

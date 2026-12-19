@@ -1,0 +1,51 @@
+{
+ "v": 1,
+ "id": "20261219T210025Z-jreyhg",
+ "type": "thread.turn",
+ "at": "2026-12-19T21:00:25Z",
+ "by": "kameshkarra",
+ "subject": {
+  "thread": "20261219T210025Z-5vqasp",
+  "ticker": "CVX"
+ },
+ "supersedes": null,
+ "body": {
+  "turn": 1,
+  "question": "I just generated a new report on CVX (my unshared draft). Review it as a board: check the numbers add up, whether the price is current, recompute the margin of safety from the bear, base and bull values, compare with our last shared report if there is one, and say whether it meets the bar and what would change your mind.",
+  "to": "",
+  "attachments": [],
+  "answer": "**Data check** (Ed)\n- **Price:** $200.57, the official close on Fri Dec 18 at 4:00 PM ET. Tiingo and Twelve Data agree, and Yahoo, StockAnalysis and CNBC confirm it (web). Dec 19 is a Saturday, so this is the latest close. Two sources are labelled close, so the price is good enough for a vote.\n- **Filings:** the latest is the 10-Q filed Nov 5, covering the 12 months to Sep 30, 2026.\n- **Figures:** 6 are checked by two sources, 14 come from the SEC filing only, and 3 come from one data provider only (capex, operating income, stock pay). None are in conflict.\n- **One failed check, now explained:** FY2025 net income fell 30%. Chevron's 10-K blames lower crude prices, lower earnings from affiliates and currency effects (web).\n- **Stale and missing:** the draft's long-term debt is from **2021**. The Q3 release gives total debt of $33.53B and net debt of about $20.7B (web, unverified). The last-12-month capex is missing. My estimate is $17.85B: FY2025 $17.35B from the data provider, plus $12.6B for the first nine months of 2026, minus $12.1B for the same period of 2025 (web, unverified). Stock pay of $0 is not credible.\n- **Does the draft's maths hold?** Yes. I re-ran the DCF and got $86 / $124 / $155, a weighted value of $122.25, and a margin of safety of (122.25 − 200.57) ÷ 122.25 = **−64%**. The multiples, dividend yield, price-to-book and return on equity all check.\n- **What's wrong is the method:** the value rests on one low-oil year.\n- **Provisional:** owner earnings at a normal point in the oil cycle (\"mid-cycle\") move value by more than 10%, and they rest on unverified capex. So the conclusion is provisional and no one may vote \"meets the bar\".\n- **Earlier reports:** none has been shared for CVX, so there's nothing to compare against.\n\n**Warren**\nIt's a good business, but the draft judges it on the wrong year. FY2025 had Brent around $69 and only about 5½ months of Hess. Our own rule says to value a cyclical on mid-cycle earnings. Free cash flow per share (cash flow from operations minus capex) was $8.45 in FY2025 and an estimated $17.40 over the last 12 months, with Brent at $97–104. I take the midpoint, about $12.90 (est.), as mid-cycle. That gives $132 / $190 / $237, a weighted **$187**, and a margin of safety of **−7.2%**. So the draft's −64% overstates how expensive it is, but the answer doesn't change. Chevron is a well-run, shareholder-friendly business at about a fair price. I'd want around $112 before I got interested. I've proposed a revised report with the mid-cycle base, the Sep 2026 debt and a corrected zone. It's yours to use or ignore.\n\n**Charlie**\nThe draft does fail the bar, and its $85–92 zone breaks your own rule. Cyclicals need a 30%+ discount, and with Hess, Guyana, Tengizchevroil and the oil price, this is high uncertainty, so 40%. Also invert the cash flow. Depreciation was $24B over the last 12 months against roughly $18B of capex. Some of that gap is accounting from the Hess purchase. Some of it may be under-investment that makes free cash flow look better than it is. Next, the $25B a year of dividends and buybacks is easy at $100 oil. Ask what happens at $65. Finally, the draft calls the data \"conflicted\". It isn't: nothing conflicts. Some inputs are unverified and the debt figure was five years old. Say it accurately.\n\n**Ed**\nOn sizing it doesn't meet the bar, and that holds at every base.\n- **FY2025 base:** −64%.\n- **Mid-cycle:** −7%.\n- **Last-12-month peak:** a value of about $252 gives only about **20%**, still short of the 40% required.\n\nNone of these clears 40%, so the edge is zero and so is the right position size. Even if it qualified, a high-uncertainty cyclical starts at 2–3% under your rules. You already hold COP, OXY and ENB, all small, and your grow-or-go rule applies to them. Adding a fourth energy name doesn't help. One more number: Q3 2026 earnings were already below Q2 as Brent eased from $104 to $97 (web). The 12-month figures are past their peak.\n\n**Howard**\nThe price is fair, and fair isn't enough. Working the DCF backwards, $200.57 requires about **$13.60 a share** of owner earnings growing 3% a year. That's roughly mid-cycle, so the market isn't paying for peak earnings, and the stock isn't cheap either. I see no asymmetry. If oil goes back to the $60s, value falls toward about $122, which is −39%. If oil stays near $100, you get maybe +25%. The time to own an oil major is when people hate it, not after a year of $100 Brent.\n\n**Thaler**\nI dissent on the question rather than the verdict, which is correct. This is your fifth draft review today (COF, RIG, SNDK, TRMD, now CVX), and all of them fail. Reviewing everything on the watchlist feels productive. Most of the value, though, would come from the January IRA contribution going to INTU in its zone, and from writing the JPM diversification plan. If you want inflation and commodity exposure, ask whether gold and your existing energy names already cover it.\n\n**Board vote**\nMotion: Chevron meets the bar for a ≈2–3% cyclical starter at $200.57.\n- W: Doesn't. Fair price on mid-cycle earnings, no margin of safety.\n- C: Doesn't. A −7% margin against 40% required; the capex picture is also unclear.\n- E: Doesn't. The edge is zero even on peak earnings, and the figures are provisional.\n- H: Doesn't. The price already assumes mid-cycle oil, so there's no asymmetry.\n- T: Doesn't. It's an energy overlap, and your attention is better spent elsewhere.\n\n**Result: 0 of 5. Doesn't meet the bar (provisional).** The bar is fail-closed, so the unverified data can't make a \"meets\" possible either way.\n\n**What would change our minds:**\n- The price falls to about **$103–112** (40% below the estimated $187), with verified capex and stock pay.\n- Verified mid-cycle owner earnings come in well above $12.90.\n\n**What would break the thesis:**\n- Normal earnings settle near $8–9 a share.\n- Free cash flow stops covering dividends plus buybacks, or buybacks get funded with debt.\n- Setbacks in Guyana/Hess or at Tengizchevroil, or reserves not being replaced.\n\n**KPIs to watch:**\n- Verified last-12-month capex and owner earnings per share\n- Realised Brent price against roughly $75–80 mid-cycle\n- Diluted share count falling from 1.96B\n- Net debt (Sep 2026: about $20.7B)\n- Hess and Guyana production\n\n**Review date:** after the FY2026 10-K, around late February 2027, or earlier if the price reaches $112 or below.\n\n**Panel takeaway**\n- The draft's arithmetic is right, but its base year isn't. On mid-cycle earnings the value is about $187 (est.), the margin of safety is −7.2%, and the zone is $103–112. Your draft's $85–92 zone breaks the cyclicals rule. All of this is in the proposed revision.\n- The answer is \"wait\": a good business at a fair price. The verdict holds whether you value it on the low year, mid-cycle or the peak.\n- Question for you: if CVX did reach $112, would it beat adding to COP or OXY, given grow-or-go? Or should energy be one deliberate position instead of three small ones?\n\nNothing has been saved. If you'd like this vote recorded in your decisions, tell me and I'll propose it for your memory.",
+  "steps": [
+   "Getting the latest CVX price",
+   "Getting verified figures for CVX",
+   "Reading the CVX report",
+   "Reading your CVX draft",
+   "Searching the web: Chevron CVX stock closing price December 18 2026",
+   "Searching the web: Chevron Q3 2026 earnings: capital expenditures year to date,",
+   "Searching the web: Chevron 2025 annual net income decline cause vs 2024 (oil pr",
+   "Drafting a revised CVX report"
+  ],
+  "deep": true,
+  "revisions": [
+   {
+    "ticker": "CVX",
+    "base": "draft",
+    "revises": "",
+    "changes": [
+     "Valuation base changed from FY2025 owner earnings ($8.45, a low-oil year with only about 5.5 months of Hess) to mid-cycle owner earnings of est. $12.90 a share, the midpoint of FY2025 ($8.45 at about $69 Brent) and TTM (est. $17.40 at about $95–104 Brent). This follows the framework's rule to value ",
+     "Weighted value rises from $122 to about $187 (est.), and the margin of safety goes from −64% to −7.2%. The conclusion is unchanged: it does not meet the bar.",
+     "Buy zone moved from $85–92 to $103–112. The old zone was set 25–30% below value, but the rules require 30%+ for cyclicals, and this is high uncertainty (40%).",
+     "Added TTM capex of est. $17.85B (FMP FY2025 $17.35B + 9M 2026 $12.6B − 9M 2025 $12.1B, web, unverified) and TTM owner earnings of est. $34.1B ($17.40 a share).",
+     "Replaced stale 2021 debt with Sep 30, 2026 total debt of $33.53B and net debt of about $20.7B (Q3 release, web, unverified). The old net debt of $11.76B is removed.",
+     "Explained the −31% FY2025 net-income fall: lower crude prices, lower affiliate earnings and FX (Chevron 10-K, web). The TTM jump is linked to Brent averaging about $97–104 in Q2–Q3 2026 and higher Tengizchevroil distributions.",
+     "Share-count note corrected. Dividing by 1.96B is the conservative and appropriate full post-Hess count (301M shares issued Jul 18, 2025). Dividing by the 1.86B FY average would overstate per-share value.",
+     "Added a reverse DCF: $200.57 requires about $13.60 a share of owner earnings growing 3%, which is roughly mid-cycle. The price is fair, not cheap.",
+     "Verdict wording changed. There are 0 conflicts in the data; the problem is unverified and stale inputs, not conflicted data. The conclusion is marked provisional.",
+     "priceDate corrected to 2026-12-18 (the Dec 18 close), with three sources agreeing."
+    ],
+    "value": 187,
+    "used": false
+   }
+  ]
+ }
+}

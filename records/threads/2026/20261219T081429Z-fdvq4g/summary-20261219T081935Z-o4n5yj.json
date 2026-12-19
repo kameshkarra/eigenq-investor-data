@@ -1,0 +1,15 @@
+{
+ "v": 1,
+ "id": "20261219T081935Z-o4n5yj",
+ "type": "thread.summary",
+ "at": "2026-12-19T08:19:35Z",
+ "by": "kameshkarra",
+ "subject": {
+  "thread": "20261219T081429Z-fdvq4g",
+  "ticker": ""
+ },
+ "supersedes": null,
+ "body": {
+  "summary": "The owner asked where the portfolio is most fragile. The board first flagged JPMorgan at about 46% of holdings outside the 401(k) with no written plan, and the owner replied that it is unvested stock to be diversified after it vests and excluded from the analysis. On the roughly $41.5K base without JPM, using mostly Dec 18 closes (some prices stale or unverified), about 33% sits above board value (GOOGL $282.49 vs $163, ASML ~$1,435 vs $865, plus HEI.A, ODFL and VRSN), so a return to value would cost about 12% (~$5K); AI is about 30.5–34% against a 25% cap, insurance about 21% against 15%, and"
+ }
+}

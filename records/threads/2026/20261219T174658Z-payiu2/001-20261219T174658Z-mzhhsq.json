@@ -1,0 +1,55 @@
+{
+ "v": 1,
+ "id": "20261219T174658Z-mzhhsq",
+ "type": "thread.turn",
+ "at": "2026-12-19T17:46:58Z",
+ "by": "kameshkarra",
+ "subject": {
+  "thread": "20261219T174658Z-payiu2",
+  "ticker": "MSFT"
+ },
+ "supersedes": null,
+ "body": {
+  "turn": 1,
+  "question": "Review my unshared draft report on MSFT as a board: check the numbers add up, whether the price is current, recompute the margin of safety from the bear, base and bull values, compare with our last shared report if there is one, and say whether it meets the bar and what would change your mind. If the report has errors or its analysis should change, call propose_report_revision with the complete corrected report (base \"draft\") and the list of changes, so I can use it.",
+  "to": "",
+  "attachments": [],
+  "answer": "**Data check** (Ed)\n- **Price:** $452.15 is the Dec 18 close at 4:00 PM ET. Finnhub and Tiingo agree, and CNBC, Yahoo and StockInvest confirm it on the web. Today is Saturday, so this is the latest close. The $454.4x prints are after-hours trades, not the close. The draft says priceDate 2026-12-19, which is wrong, so I've corrected it to Dec 18.\n- **Latest filing:** the 10-Q for the quarter ended Sep 30, 2026, filed Oct 28.\n- **Figures:** 9 are verified by two sources and 15 come straight from SEC filings. None conflict. Three checks failed:\n  - Operating income +21%: explained by organic growth.\n  - Net income +31%: includes OpenAI gains. Without them it's about +22% (web, est.).\n  - Cash from operations (CFO) +34%: still unexplained.\n- **Missing from our data service:**\n  - Depreciation and amortization (D&A): about $42.1B over the last 12 months (est., web).\n  - Finance-lease liabilities: about $71.0B at Sep 30 (web).\n  - Cash plus short-term investments: about $64.5B (web). The service only has cash, $20.28B.\n- **New:** last-12-month net income includes about $10.9B of pre-tax OpenAI gains (web, est.).\n- **Arithmetic:** every sum in the draft adds up. The problems are in the method.\n- D&A and the leases each move value by more than 10%, so **the conclusion is provisional.** The Morningstar report arrived today, so under your rule there is **no vote today**.\n- **No shared MSFT report exists**, so there's nothing in the repo to compare against. The only comparison is yesterday's thread, which reached about $359.\n\n**Warren**\nThe verdict stands: wonderful business, wrong price. The draft subtracts all $136B of capex as if Microsoft needed it just to stand still, and that turns $452 into \"2.8× value\". It isn't. I've proposed a revision with three ways of measuring owner earnings:\n- **All capex:** $159. This is the floor.\n- **D&A as the upkeep cost:** about $468. This is the ceiling.\n- **Growth has to be paid for:** about $337. This is the headline.\n\nMargin of safety on $337: (337 − 452.15) ÷ 337 = **−34%**. Even the generous ceiling gives only +3%, and high uncertainty needs 40%. On no honest view does it meet the bar. The buy zone moves from $111–119 to **$169–202**.\n\n**Charlie**\nThe draft confused being harsh with being conservative. Yesterday's fix had its own mistake: it charged 40–60% reinvestment forever, even in years when growth is only 3%. I've corrected that, which raised the middle view from about $255 to about $342 before debt. It also argues against blending the ceiling into the headline, which is why the headline dropped from $359 to $337. Two risks belong in the report: OpenAI dependence, and about $45B a quarter of spending once leases are counted.\n\n**Ed**\nHere is what the price assumes, on the same model:\n- **All-capex view:** about 24.5% growth a year for 10 years.\n- **D&A view:** about 10%.\n- **Middle view:** about 13% growth while earning 40% on every new dollar invested. Even 10% growth that costs nothing to fund only reaches about $444.\n\nAgainst the $337 headline the expected edge is negative, so Kelly sizing is zero. Before this can leave draft:\n1. The data service needs to verify D&A, the leases and cash.\n2. The CFO jump needs a cause.\n\n**Howard**\nThe stock went from $422 to $452 in two sessions, and the report shouldn't take its mood from that. The worst case ($227) is 50% below the price, while the best case ($450) roughly equals it. That's poor asymmetry. You only win if Microsoft's AI spending earns more than its cost of capital, and nobody can measure that yet.\n\n**Thaler**\nI dissent on the question itself. The report is fine now. But you own 2 shares, about $900, with no written plan. Microsoft counts toward your AI bucket, which is over its cap, and your 401(k) large-cap growth fund almost certainly holds plenty of it. Grow-or-go says decide, on another day. The likely answer is go, or hold through the index fund.\n\n**Panel takeaway**\n- The revision is proposed and nothing is saved. You decide whether to use it as your draft. The key changes: three measures of owner earnings, a headline of about $337 (est.) at −34% margin of safety, a zone of $169–202 at 40–50% off, and the date fix. Tenet tally is now 4 Pass, 5 Mixed, 1 Fail, 2 Unknown.\n- It doesn't meet the bar on any measure. That's an indicative view, not a vote, because no vote is allowed today. Even at the zone, no new AI money goes in until the AI bucket is under 25%.\n- **What would change our mind:** a price at or below about $202, verified depreciation and leases, a benign explanation for the CFO jump, and evidence that AI revenue is covering the spending.\n- Question for you: next week, do you want us to write a grow, hold or go plan for your 2 shares?",
+  "steps": [
+   "Reading your MSFT draft",
+   "Listing MSFT reports",
+   "Getting the latest MSFT price",
+   "Getting verified figures for MSFT",
+   "Looking through past conversations",
+   "Searching the web: Microsoft MSFT closing share price December 18 2026",
+   "Searching the web: Microsoft FY2026 10-K net income increase cause OpenAI inves",
+   "Reading a past conversation",
+   "Searching the web: Microsoft Q1 FY2027 10-Q quarter ended September 30 2026 dep",
+   "Drafting a revised MSFT report"
+  ],
+  "deep": true,
+  "revisions": [
+   {
+    "ticker": "MSFT",
+    "base": "draft",
+    "revises": "",
+    "changes": [
+     "Price date fixed to 2026-12-18. $452.15 is the Dec 18 close: Finnhub and Tiingo agree, and CNBC, Yahoo and StockInvest confirm it on the web.",
+     "Owner earnings now shown three ways. A: all capex, $6.37, about $3.59 if finance-lease additions are counted (est.). B: depreciation and amortization as maintenance, about $18.95 (est.), used as the ceiling. C: reinvestment-consistent, $15.81 / $10.78 / $7.18 by case (est.).",
+     "Corrected lens C. The 12/40/60% reinvestment now applies only for the 10 years of growth. The terminal years at 3% growth need only 12%. This lifts lens C from about $255 to about $342 (est.).",
+     "Headline value is lens C less net debt including finance leases: $227 / $335 / $450, weighted about $337 (est.). Lens B is reported as a ceiling (~$468) and lens A as a floor (~$154), not blended in.",
+     "Net debt added: long-term debt $35.48B + finance-lease liabilities ~$71.0B (web) − cash and short-term investments ~$64.5B (web) ≈ $42.0B, about $5.65 a share (est.).",
+     "Buy zone moved from $111–119 (25–30% off) to $169–202, 40–50% below value, because the report itself rates uncertainty as high.",
+     "Added a reverse DCF. The price needs about 24.5% a year on lens A, about 10% on lens B, or about 13% NOPAT growth at 40% returns on new capital on lens C.",
+     "Explained two of the three failed checks. Operating income +21% is organic growth. Net income +31% includes OpenAI gains; it is about +22% without them. TTM net income still contains about $10.9B of pre-tax OpenAI gains (web, est.). CFO +34% is still open.",
+     "Tenets: owner earnings moved from Fail to Mixed. The Candid wording no longer links our own data-check failures to management's honesty. Tally is now 4P/5M/1F/2U.",
+     "Inversion rewritten as a pre-mortem: AI returns below the cost of capital, an OpenAI rupture, and spending including leases running about $45B a quarter. The '71x to 30x' line was removed because it only applies on lens A.",
+     "KPIs and thesis breaks now track capex including finance leases, depreciation, AI revenue against that spending, and OpenAI dependence. The duplicate source was removed and the 10-K added.",
+     "Verdict marked provisional until depreciation, leases and cash are verified by the data service and the CFO jump is explained."
+    ],
+    "value": 337,
+    "used": false
+   }
+  ]
+ }
+}

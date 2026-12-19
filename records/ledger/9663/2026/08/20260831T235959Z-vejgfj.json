@@ -1,0 +1,91 @@
+{
+    "v": 1,
+    "id": "20260831T235959Z-vejgfj",
+    "type": "ledger.month",
+    "at": "2026-08-31T23:59:59Z",
+    "by": "statement-import",
+    "subject": {
+        "account": "9663"
+    },
+    "supersedes": null,
+    "body": {
+        "account": "9663",
+        "accountName": "Stock Plan",
+        "periodStart": null,
+        "periodEnd": "2026-08-31",
+        "statementPeriod": "August 01 - August 31, 2026",
+        "sources": [
+            {
+                "kind": "statement",
+                "date": "2026-08-31",
+                "sha256": "b2623a782ea536b357ace6ea76fd2952738703155b41e00cc936f9850e4728b0"
+            }
+        ],
+        "trades": [],
+        "transfers": [
+            {
+                "date": "2026-08-07",
+                "type": "received",
+                "ticker": "JPM",
+                "description": "JPMORGAN CHASE & CO",
+                "shares": 149.0,
+                "value": 53270.48,
+                "counterparty": null,
+                "note": "RSU"
+            }
+        ],
+        "endOfPeriod": {
+            "totalValue": 53495.91,
+            "cash": 0.0,
+            "holdings": [
+                {
+                    "ticker": "JPM",
+                    "description": "JPMORGAN CHASE & CO",
+                    "shares": 150.26097,
+                    "price": 356.02,
+                    "value": 53495.91,
+                    "cost": 46116.25,
+                    "avgCost": false,
+                    "lotsListed": true,
+                    "lots": [
+                        {
+                            "acquired": "2026-02-05",
+                            "shares": 149.0,
+                            "cost": 45669.25,
+                            "term": "ST"
+                        },
+                        {
+                            "acquired": "2026-08-04",
+                            "shares": 1.0,
+                            "cost": 352.09,
+                            "term": "ST"
+                        },
+                        {
+                            "acquired": "2026-08-14",
+                            "shares": 0.26097,
+                            "cost": 94.91,
+                            "term": "ST"
+                        }
+                    ]
+                }
+            ]
+        },
+        "reconciliation": {
+            "tiesToTotal": true,
+            "breaks": [
+                {
+                    "kind": "position",
+                    "id": "JPM",
+                    "expected": 149.0,
+                    "statement": 150.26097,
+                    "diff": 1.26097
+                }
+            ],
+            "notes": [
+                "2026-08-07 received 149 JPM (RSU)",
+                "lots before this statement are taken from it as the opening checkpoint"
+            ],
+            "method": "previous statement lots + this period's activity vs this statement's lots"
+        }
+    }
+}

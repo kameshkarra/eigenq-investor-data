@@ -1,0 +1,57 @@
+{
+        "v": 1,
+        "id": "20240430T235959Z-w3c6im",
+        "type": "ledger.month",
+        "at": "2024-04-30T23:59:59Z",
+        "by": "statement-import",
+        "subject": {
+                "account": "8282"
+        },
+        "supersedes": null,
+        "body": {
+                "account": "8282",
+                "accountName": "Self-Directed (individual, TOD)",
+                "periodStart": "2024-03-29",
+                "periodEnd": "2024-04-30",
+                "statementPeriod": "March 30 - April 30, 2024",
+                "sources": [
+                        {
+                                "kind": "statement",
+                                "date": "2024-04-30",
+                                "sha256": "3a0641c8403291b1a303f657b49915255fc771e4bc905756cb9d0cdff1117909"
+                        },
+                        {
+                                "kind": "confirm",
+                                "date": "2024-04-11",
+                                "sha256": "34111fa54900cec8e4a5111f9e19ba499b8d63f6776763be085c40946cb27c71"
+                        }
+                ],
+                "trades": [
+                        {
+                                "trade": "2024-04-11",
+                                "settle": "2024-04-15",
+                                "type": "sell",
+                                "ticker": "JPM",
+                                "description": "JPMORGAN CHASE & CO",
+                                "shares": -264.0,
+                                "price": 196.0,
+                                "amount": 51743.58,
+                                "cost": 45567.73,
+                                "gain": 6175.85,
+                                "method": "FIFO"
+                        }
+                ],
+                "transfers": [],
+                "endOfPeriod": {
+                        "totalValue": 744.36,
+                        "cash": 744.36,
+                        "holdings": []
+                },
+                "reconciliation": {
+                        "tiesToTotal": true,
+                        "breaks": [],
+                        "notes": [],
+                        "method": "previous statement lots + this period's activity vs this statement's lots"
+                }
+        }
+}

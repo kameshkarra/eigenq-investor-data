@@ -1,34 +1,50 @@
 {
-                "v": 1,
-                "basis": "20220228T235959Z-2flgnw",
-                "accounts": {
-                                "8282": [
-                                                {
-                                                                "periodEnd": "2022-01-31",
-                                                                "record": "20220131T235959Z-2zwjco",
-                                                                "totalValue": 17683.4,
-                                                                "positions": 1,
-                                                                "tiesToTotal": true,
-                                                                "breaks": 0
-                                                }
-                                ],
-                                "9687": [
-                                                {
-                                                                "periodEnd": "2022-01-31",
-                                                                "record": "20220131T235959Z-ibeut4",
-                                                                "totalValue": 9317.96,
-                                                                "positions": 1,
-                                                                "tiesToTotal": true,
-                                                                "breaks": 0
-                                                },
-                                                {
-                                                                "periodEnd": "2022-02-28",
-                                                                "record": "20220228T235959Z-2flgnw",
-                                                                "totalValue": 9367.88,
-                                                                "positions": 1,
-                                                                "tiesToTotal": true,
-                                                                "breaks": 0
-                                                }
-                                ]
-                }
+        "v": 1,
+        "basis": "20220331T235959Z-b6nesz",
+        "accounts": {
+                "8282": [
+                        {
+                                "periodEnd": "2022-01-31",
+                                "record": "20220131T235959Z-2zwjco",
+                                "totalValue": 17683.4,
+                                "positions": 1,
+                                "tiesToTotal": true,
+                                "breaks": 0
+                        },
+                        {
+                                "periodEnd": "2022-03-31",
+                                "record": "20220331T235959Z-2okj2k",
+                                "totalValue": 16222.08,
+                                "positions": 1,
+                                "tiesToTotal": true,
+                                "breaks": 0
+                        }
+                ],
+                "9687": [
+                        {
+                                "periodEnd": "2022-01-31",
+                                "record": "20220131T235959Z-ibeut4",
+                                "totalValue": 9317.96,
+                                "positions": 1,
+                                "tiesToTotal": true,
+                                "breaks": 0
+                        },
+                        {
+                                "periodEnd": "2022-02-28",
+                                "record": "20220228T235959Z-2flgnw",
+                                "totalValue": 9367.88,
+                                "positions": 1,
+                                "tiesToTotal": true,
+                                "breaks": 0
+                        },
+                        {
+                                "periodEnd": "2022-03-31",
+                                "record": "20220331T235959Z-b6nesz",
+                                "totalValue": null,
+                                "positions": 0,
+                                "tiesToTotal": true,
+                                "breaks": 0
+                        }
+                ]
+        }
 }

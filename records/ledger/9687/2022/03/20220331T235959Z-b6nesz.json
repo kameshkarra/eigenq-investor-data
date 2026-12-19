@@ -1,0 +1,52 @@
+{
+          "v": 1,
+          "id": "20220331T235959Z-b6nesz",
+          "type": "ledger.month",
+          "at": "2022-03-31T23:59:59Z",
+          "by": "statement-import",
+          "subject": {
+                    "account": "9687"
+          },
+          "supersedes": null,
+          "body": {
+                    "account": "9687",
+                    "accountName": "IRA",
+                    "periodStart": "2022-02-28",
+                    "periodEnd": "2022-03-31",
+                    "statementPeriod": "March 01 - March 31, 2022",
+                    "sources": [
+                              {
+                                        "kind": "statement",
+                                        "date": "2022-03-31",
+                                        "sha256": "8d2ceb29008dc5e515dc4f82631c88317d8997572db3ba6c7e8bc5f9da91cf31"
+                              }
+                    ],
+                    "trades": [
+                              {
+                                        "trade": "2022-03-10",
+                                        "settle": "2022-03-11",
+                                        "type": "sell",
+                                        "ticker": "VTIVX",
+                                        "description": "VANGUARD CHESTER FDS",
+                                        "shares": -354.173,
+                                        "price": 25.55,
+                                        "amount": 9049.12,
+                                        "cost": 9390.0,
+                                        "gain": -340.88,
+                                        "method": "FIFO"
+                              }
+                    ],
+                    "transfers": [],
+                    "endOfPeriod": {
+                              "totalValue": null,
+                              "cash": 0.0,
+                              "holdings": []
+                    },
+                    "reconciliation": {
+                              "tiesToTotal": true,
+                              "breaks": [],
+                              "notes": [],
+                              "method": "previous statement lots + this period's activity vs this statement's lots"
+                    }
+          }
+}

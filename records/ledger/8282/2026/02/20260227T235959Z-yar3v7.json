@@ -1,0 +1,131 @@
+{
+ "v": 1,
+ "id": "20260227T235959Z-yar3v7",
+ "type": "ledger.month",
+ "at": "2026-02-27T23:59:59Z",
+ "by": "statement-import",
+ "subject": {
+  "account": "8282"
+ },
+ "supersedes": null,
+ "body": {
+  "account": "8282",
+  "accountName": "Self-Directed (individual, TOD)",
+  "periodStart": "2026-01-30",
+  "periodEnd": "2026-02-27",
+  "statementPeriod": "January 31 - February 27, 2026",
+  "sources": [
+   {
+    "kind": "statement",
+    "date": "2026-02-27",
+    "sha256": "869e2ddf561a3eb7eeb20946b2c9d50afb7b284c07317ccc7c44e6d7bb0a6cdb"
+   }
+  ],
+  "trades": [
+   {
+    "trade": "2026-02-23",
+    "settle": "2026-02-23",
+    "type": "expiration",
+    "ticker": "XSP 2026-02-20 P600",
+    "description": "PUT XSP 02/20/26 600",
+    "shares": -1.0,
+    "price": null,
+    "amount": 0.0,
+    "cost": 424.66,
+    "gain": -424.66,
+    "method": "FIFO"
+   }
+  ],
+  "transfers": [],
+  "endOfPeriod": {
+   "totalValue": 36096.73,
+   "cash": 1442.0,
+   "holdings": [
+    {
+     "ticker": "JPM",
+     "description": "JPMORGAN CHASE & CO",
+     "shares": 105.0,
+     "price": 300.3,
+     "value": 31531.5,
+     "cost": 33465.08,
+     "avgCost": false,
+     "lotsListed": true,
+     "lots": [
+      {
+       "acquired": "2026-01-13",
+       "shares": 105.0,
+       "cost": 33465.08,
+       "term": "ST"
+      }
+     ]
+    },
+    {
+     "ticker": "GLDM",
+     "description": "WORLD GOLD TRUST",
+     "shares": 15.0,
+     "price": 104.14,
+     "value": 1562.1,
+     "cost": 823.1,
+     "avgCost": false,
+     "lotsListed": true,
+     "lots": [
+      {
+       "acquired": "2025-01-27",
+       "shares": 12.0,
+       "cost": 654.0,
+       "term": "LT"
+      },
+      {
+       "acquired": "2025-02-06",
+       "shares": 3.0,
+       "cost": 169.1,
+       "term": "LT"
+      }
+     ]
+    },
+    {
+     "ticker": "IAUM",
+     "description": "ISHARES GOLD TRUST MICRO",
+     "shares": 29.0,
+     "price": 52.47,
+     "value": 1521.63,
+     "cost": 837.07,
+     "avgCost": false,
+     "lotsListed": true,
+     "lots": [
+      {
+       "acquired": "2025-02-12",
+       "shares": 29.0,
+       "cost": 837.07,
+       "term": "LT"
+      }
+     ]
+    },
+    {
+     "ticker": "XSP 2026-03-20 P565",
+     "description": "PUT XSP 03/20/26 565",
+     "shares": 1.0,
+     "price": 0.395,
+     "value": 39.5,
+     "cost": 282.66,
+     "avgCost": false,
+     "lotsListed": true,
+     "lots": [
+      {
+       "acquired": "2025-12-18",
+       "shares": 1.0,
+       "cost": 282.66,
+       "term": "ST"
+      }
+     ]
+    }
+   ]
+  },
+  "reconciliation": {
+   "tiesToTotal": true,
+   "breaks": [],
+   "notes": [],
+   "method": "previous statement lots + this period's activity vs this statement's lots"
+  }
+ }
+}

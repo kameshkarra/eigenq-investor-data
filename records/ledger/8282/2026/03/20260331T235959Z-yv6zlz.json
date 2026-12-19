@@ -1,0 +1,131 @@
+{
+ "v": 1,
+ "id": "20260331T235959Z-yv6zlz",
+ "type": "ledger.month",
+ "at": "2026-03-31T23:59:59Z",
+ "by": "statement-import",
+ "subject": {
+  "account": "8282"
+ },
+ "supersedes": null,
+ "body": {
+  "account": "8282",
+  "accountName": "Self-Directed (individual, TOD)",
+  "periodStart": "2026-02-27",
+  "periodEnd": "2026-03-31",
+  "statementPeriod": "February 28 - March 31, 2026",
+  "sources": [
+   {
+    "kind": "statement",
+    "date": "2026-03-31",
+    "sha256": "c253390e0c92ebfb5e23f9e6a49cae8783b4a2502f9b7b214019cc3c1e82c6ba"
+   },
+   {
+    "kind": "confirm",
+    "date": "2026-03-26",
+    "sha256": "354a5a70c291a5df81fd0c8949656fe0fa5741f8dd4e8f6b3f53c6c0216e58be"
+   }
+  ],
+  "trades": [
+   {
+    "trade": "2026-03-23",
+    "settle": "2026-03-23",
+    "type": "expiration",
+    "ticker": "XSP 2026-03-20 P565",
+    "description": "PUT XSP 03/20/26 565",
+    "shares": -1.0,
+    "price": null,
+    "amount": 0.0,
+    "cost": 282.66,
+    "gain": -282.66,
+    "method": "FIFO"
+   },
+   {
+    "trade": "2026-03-26",
+    "settle": "2026-03-27",
+    "type": "sell",
+    "ticker": "JPM",
+    "description": "JPMORGAN CHASE & CO",
+    "shares": -70.0,
+    "price": 292.1501,
+    "amount": 20450.51,
+    "cost": 22310.05,
+    "gain": -1859.54,
+    "method": "FIFO"
+   }
+  ],
+  "transfers": [],
+  "endOfPeriod": {
+   "totalValue": 14111.77,
+   "cash": 1071.52,
+   "holdings": [
+    {
+     "ticker": "JPM",
+     "description": "JPMORGAN CHASE & CO",
+     "shares": 35.0,
+     "price": 294.16,
+     "value": 10295.6,
+     "cost": 11155.03,
+     "avgCost": false,
+     "lotsListed": true,
+     "lots": [
+      {
+       "acquired": "2026-01-13",
+       "shares": 35.0,
+       "cost": 11155.03,
+       "term": "ST"
+      }
+     ]
+    },
+    {
+     "ticker": "GLDM",
+     "description": "WORLD GOLD TRUST",
+     "shares": 15.0,
+     "price": 92.69,
+     "value": 1390.35,
+     "cost": 823.1,
+     "avgCost": false,
+     "lotsListed": true,
+     "lots": [
+      {
+       "acquired": "2025-01-27",
+       "shares": 12.0,
+       "cost": 654.0,
+       "term": "LT"
+      },
+      {
+       "acquired": "2025-02-06",
+       "shares": 3.0,
+       "cost": 169.1,
+       "term": "LT"
+      }
+     ]
+    },
+    {
+     "ticker": "IAUM",
+     "description": "ISHARES GOLD TRUST MICRO",
+     "shares": 29.0,
+     "price": 46.7,
+     "value": 1354.3,
+     "cost": 837.07,
+     "avgCost": false,
+     "lotsListed": true,
+     "lots": [
+      {
+       "acquired": "2025-02-12",
+       "shares": 29.0,
+       "cost": 837.07,
+       "term": "LT"
+      }
+     ]
+    }
+   ]
+  },
+  "reconciliation": {
+   "tiesToTotal": true,
+   "breaks": [],
+   "notes": [],
+   "method": "previous statement lots + this period's activity vs this statement's lots"
+  }
+ }
+}

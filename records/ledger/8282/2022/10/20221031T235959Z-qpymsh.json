@@ -1,0 +1,38 @@
+{
+                "v": 1,
+                "id": "20221031T235959Z-qpymsh",
+                "type": "ledger.month",
+                "at": "2022-10-31T23:59:59Z",
+                "by": "statement-import",
+                "subject": {
+                                "account": "8282"
+                },
+                "supersedes": null,
+                "body": {
+                                "account": "8282",
+                                "accountName": "Self-Directed (individual, TOD)",
+                                "periodStart": "2022-09-30",
+                                "periodEnd": "2022-10-31",
+                                "statementPeriod": "October 01 - October 31, 2022",
+                                "sources": [
+                                                {
+                                                                "kind": "statement",
+                                                                "date": "2022-10-31",
+                                                                "sha256": "403bf97571eb28efaa5f5216011ca98ce7755616fb59dc58ec1e8ed2526d4167"
+                                                }
+                                ],
+                                "trades": [],
+                                "transfers": [],
+                                "endOfPeriod": {
+                                                "totalValue": 5357.82,
+                                                "cash": 5357.82,
+                                                "holdings": []
+                                },
+                                "reconciliation": {
+                                                "tiesToTotal": true,
+                                                "breaks": [],
+                                                "notes": [],
+                                                "method": "previous statement lots + this period's activity vs this statement's lots"
+                                }
+                }
+}

@@ -1,98 +1,106 @@
 {
-    "v": 1,
-    "basis": "20220930T235959Z-ph4ssy",
-    "accounts": {
-        "8282": [
-            {
-                "periodEnd": "2022-01-31",
-                "record": "20220131T235959Z-2zwjco",
-                "totalValue": 17683.4,
-                "positions": 1,
-                "tiesToTotal": true,
-                "breaks": 0
-            },
-            {
-                "periodEnd": "2022-03-31",
-                "record": "20220331T235959Z-2okj2k",
-                "totalValue": 16222.08,
-                "positions": 1,
-                "tiesToTotal": true,
-                "breaks": 0
-            },
-            {
-                "periodEnd": "2022-04-29",
-                "record": "20220429T235959Z-pc5twe",
-                "totalValue": 7857.47,
-                "positions": 0,
-                "tiesToTotal": true,
-                "breaks": 0
-            },
-            {
-                "periodEnd": "2022-05-31",
-                "record": "20220531T235959Z-2jfxby",
-                "totalValue": 7857.54,
-                "positions": 0,
-                "tiesToTotal": true,
-                "breaks": 0
-            },
-            {
-                "periodEnd": "2022-06-30",
-                "record": "20220630T235959Z-nw7hvw",
-                "totalValue": 6857.61,
-                "positions": 0,
-                "tiesToTotal": true,
-                "breaks": 0
-            },
-            {
-                "periodEnd": "2022-07-29",
-                "record": "20220729T235959Z-apla55",
-                "totalValue": 5857.67,
-                "positions": 0,
-                "tiesToTotal": true,
-                "breaks": 0
-            },
-            {
-                "periodEnd": "2022-08-31",
-                "record": "20220831T235959Z-be7ulj",
-                "totalValue": 5857.72,
-                "positions": 0,
-                "tiesToTotal": true,
-                "breaks": 0
-            },
-            {
-                "periodEnd": "2022-09-30",
-                "record": "20220930T235959Z-ph4ssy",
-                "totalValue": 5357.77,
-                "positions": 0,
-                "tiesToTotal": true,
-                "breaks": 0
-            }
-        ],
-        "9687": [
-            {
-                "periodEnd": "2022-01-31",
-                "record": "20220131T235959Z-ibeut4",
-                "totalValue": 9317.96,
-                "positions": 1,
-                "tiesToTotal": true,
-                "breaks": 0
-            },
-            {
-                "periodEnd": "2022-02-28",
-                "record": "20220228T235959Z-2flgnw",
-                "totalValue": 9367.88,
-                "positions": 1,
-                "tiesToTotal": true,
-                "breaks": 0
-            },
-            {
-                "periodEnd": "2022-03-31",
-                "record": "20220331T235959Z-b6nesz",
-                "totalValue": null,
-                "positions": 0,
-                "tiesToTotal": true,
-                "breaks": 0
-            }
-        ]
-    }
+ "v": 1,
+ "basis": "20221031T235959Z-qpymsh",
+ "accounts": {
+  "8282": [
+   {
+    "periodEnd": "2022-01-31",
+    "record": "20220131T235959Z-2zwjco",
+    "totalValue": 17683.4,
+    "positions": 1,
+    "tiesToTotal": true,
+    "breaks": 0
+   },
+   {
+    "periodEnd": "2022-03-31",
+    "record": "20220331T235959Z-2okj2k",
+    "totalValue": 16222.08,
+    "positions": 1,
+    "tiesToTotal": true,
+    "breaks": 0
+   },
+   {
+    "periodEnd": "2022-04-29",
+    "record": "20220429T235959Z-pc5twe",
+    "totalValue": 7857.47,
+    "positions": 0,
+    "tiesToTotal": true,
+    "breaks": 0
+   },
+   {
+    "periodEnd": "2022-05-31",
+    "record": "20220531T235959Z-2jfxby",
+    "totalValue": 7857.54,
+    "positions": 0,
+    "tiesToTotal": true,
+    "breaks": 0
+   },
+   {
+    "periodEnd": "2022-06-30",
+    "record": "20220630T235959Z-nw7hvw",
+    "totalValue": 6857.61,
+    "positions": 0,
+    "tiesToTotal": true,
+    "breaks": 0
+   },
+   {
+    "periodEnd": "2022-07-29",
+    "record": "20220729T235959Z-apla55",
+    "totalValue": 5857.67,
+    "positions": 0,
+    "tiesToTotal": true,
+    "breaks": 0
+   },
+   {
+    "periodEnd": "2022-08-31",
+    "record": "20220831T235959Z-be7ulj",
+    "totalValue": 5857.72,
+    "positions": 0,
+    "tiesToTotal": true,
+    "breaks": 0
+   },
+   {
+    "periodEnd": "2022-09-30",
+    "record": "20220930T235959Z-ph4ssy",
+    "totalValue": 5357.77,
+    "positions": 0,
+    "tiesToTotal": true,
+    "breaks": 0
+   },
+   {
+    "periodEnd": "2022-10-31",
+    "record": "20221031T235959Z-qpymsh",
+    "totalValue": 5357.82,
+    "positions": 0,
+    "tiesToTotal": true,
+    "breaks": 0
+   }
+  ],
+  "9687": [
+   {
+    "periodEnd": "2022-01-31",
+    "record": "20220131T235959Z-ibeut4",
+    "totalValue": 9317.96,
+    "positions": 1,
+    "tiesToTotal": true,
+    "breaks": 0
+   },
+   {
+    "periodEnd": "2022-02-28",
+    "record": "20220228T235959Z-2flgnw",
+    "totalValue": 9367.88,
+    "positions": 1,
+    "tiesToTotal": true,
+    "breaks": 0
+   },
+   {
+    "periodEnd": "2022-03-31",
+    "record": "20220331T235959Z-b6nesz",
+    "totalValue": null,
+    "positions": 0,
+    "tiesToTotal": true,
+    "breaks": 0
+   }
+  ]
+ }
 }

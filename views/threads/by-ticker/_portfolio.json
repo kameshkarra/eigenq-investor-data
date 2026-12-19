@@ -1,7 +1,16 @@
 {
  "v": 1,
- "basis": "20261218T221650Z-dv63kd",
+ "basis": "20261219T081429Z-fdvq4g",
  "threads": [
+  {
+   "id": "20261219T081429Z-fdvq4g",
+   "ticker": "",
+   "title": "Where is my portfolio most fragile?",
+   "started": "2026-12-19",
+   "updated": "2026-12-18",
+   "turns": 1,
+   "summary": ""
+  },
   {
    "id": "20261218T221650Z-dv63kd",
    "ticker": "",

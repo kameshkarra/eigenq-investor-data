@@ -1,0 +1,83 @@
+{
+    "v": 1,
+    "id": "20260430T235959Z-kekzql",
+    "type": "ledger.month",
+    "at": "2026-04-30T23:59:59Z",
+    "by": "statement-import",
+    "subject": {
+        "account": "8282"
+    },
+    "supersedes": null,
+    "body": {
+        "account": "8282",
+        "accountName": "Self-Directed (individual, TOD)",
+        "periodStart": "2026-03-31",
+        "periodEnd": "2026-04-30",
+        "statementPeriod": "April 01 - April 30, 2026",
+        "sources": [
+            {
+                "kind": "statement",
+                "date": "2026-04-30",
+                "sha256": "02f86ebe47fa5a299d50a5fb5aab9bd7499756d5cafbf195dc61d2f7a9baa6a4"
+            },
+            {
+                "kind": "confirm",
+                "date": "2026-04-09",
+                "sha256": "594db553d63ff484d46ae209eb591225eb781de2e89a1d8869b611b4024a425a"
+            }
+        ],
+        "trades": [
+            {
+                "trade": "2026-04-09",
+                "settle": "2026-04-10",
+                "type": "sell",
+                "ticker": "IAUM",
+                "description": "ISHARES GOLD TRUST MICRO",
+                "shares": -29.0,
+                "price": 47.565,
+                "amount": 1379.36,
+                "cost": 837.07,
+                "gain": 542.29,
+                "method": "FIFO"
+            },
+            {
+                "trade": "2026-04-09",
+                "settle": "2026-04-10",
+                "type": "sell",
+                "ticker": "JPM",
+                "description": "JPMORGAN CHASE & CO",
+                "shares": -35.0,
+                "price": 310.335,
+                "amount": 10861.5,
+                "cost": 11155.03,
+                "gain": -293.53,
+                "method": "FIFO"
+            },
+            {
+                "trade": "2026-04-09",
+                "settle": "2026-04-10",
+                "type": "sell",
+                "ticker": "GLDM",
+                "description": "WORLD GOLD TRUST",
+                "shares": -15.0,
+                "price": 94.435,
+                "amount": 1416.5,
+                "cost": 823.1,
+                "gain": 593.4,
+                "method": "FIFO"
+            }
+        ],
+        "transfers": [],
+        "endOfPeriod": {
+            "totalValue": 28.89,
+            "cash": 28.89,
+            "holdings": []
+        },
+        "reconciliation": {
+            "tiesToTotal": true,
+            "breaks": [],
+            "notes": [],
+            "method": "previous statement lots + this period's activity vs this statement's lots"
+        }
+    }
+}

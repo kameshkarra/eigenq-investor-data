@@ -1,7 +1,16 @@
 {
  "v": 1,
- "basis": "20261220T065718Z-3sku62",
+ "basis": "20261220T070217Z-vcodit",
  "threads": [
+  {
+   "id": "20261220T070217Z-vcodit",
+   "ticker": "BRK.B",
+   "title": "Review the latest shared report on BRK.B as a board: check the numbers add up, w",
+   "started": "2026-12-20",
+   "updated": "2026-12-19",
+   "turns": 1,
+   "summary": ""
+  },
   {
    "id": "20261220T065718Z-3sku62",
    "ticker": "SCHW",

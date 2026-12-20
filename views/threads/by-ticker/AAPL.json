@@ -1,0 +1,15 @@
+{
+ "v": 1,
+ "basis": "20261220T075053Z-k5okjg",
+ "threads": [
+  {
+   "id": "20261220T075053Z-k5okjg",
+   "ticker": "AAPL",
+   "title": "I just generated a new report on AAPL (my unshared draft). Review it as a board:",
+   "started": "2026-12-20",
+   "updated": "2026-12-19",
+   "turns": 2,
+   "summary": ""
+  }
+ ]
+}

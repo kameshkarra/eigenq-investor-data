@@ -1,0 +1,50 @@
+{
+ "v": 1,
+ "id": "20261220T065718Z-6tofw7",
+ "type": "thread.turn",
+ "at": "2026-12-20T06:57:18Z",
+ "by": "kameshkarra",
+ "subject": {
+  "thread": "20261220T065718Z-3sku62",
+  "ticker": "SCHW"
+ },
+ "supersedes": null,
+ "body": {
+  "turn": 1,
+  "question": "Review the latest shared report on SCHW as a board: check the numbers add up, whether the price is current, recompute the margin of safety from the bear, base and bull values, compare with what has changed since it was written, and say whether it meets the bar and what would change your mind. If the report has errors or its analysis should change, call propose_report_revision with the complete corrected report (base \"latest\") and the list of changes, so I can use it.",
+  "to": "",
+  "attachments": [],
+  "answer": "**Data check**\n- **Price:** The report's $89.52 (Dec 16 close) is out of date. The latest close is **$92.78, Dec 18 at 4:00 PM ET**. Two providers in our price service (Twelve Data, Tiingo) agree, and Yahoo, Morningstar, StockAnalysis and CNBC confirm it. I ignored after-hours prints ($92.98–93.08).\n- **Filing:** The latest is the Q3 10-Q, filed Nov 6, 2026.\n- **Figures:** 0 of 24 are confirmed by two sources. All come straight from SEC filings with no second check.\n- **Failed checks:**\n  - The data feed's net income tags are broken: TTM shows $1.80B, but EPS $5.85 × 1.73B shares ≈ $10.1B.\n  - CFO jumped 249% in FY2025 because client cash runs through it at a broker, so the derived owner earnings of $6.55/sh can't be used.\n- **Missing or stale:** operating income is missing; long-term debt and D&A are years out of date.\n- **Report figures that don't hold up:**\n  - \"$11.8B returned in 2025\": filings show $7.35B buybacks + $2.33B dividends = $9.68B.\n  - The results date says Jan 19; the web says Jan 21 (unconfirmed).\n- **Valuation math:** I re-ran the DCF and it holds: bear $74.2 / base $106.5 / bull $147.8, weighted **$108.5**. Margin of safety = (108.5 − 92.78) ÷ 108.5 = **14.5%**. The report shows two different figures (+18% in the snapshot, 17% at $90.36 in the valuation section); both are now out of date.\n- **Status:** Owner earnings move value by more than 10% and aren't confirmed, so this is **provisional**. No one may vote \"meets the bar\".\n\n**Warren**\nIt's a wonderful business at the wrong price. Schwab gathers assets at scale, costs less than rivals, and kept clients through the 2023 run on cash. It's inside your circle. Now the price. Using EPS (earnings per share) as owner earnings, a base of $5.00 sits between FY2025's $4.65 and TTM's $5.85. The weighted value of $108.5 against $92.78 leaves a 14.5% cushion. You need 30% at medium uncertainty. Even if I start the base case at TTM $5.85, the weighted value only reaches about $117.6, a 21% margin. That's still short. The $74–80 zone stands. One worry about management: buybacks fell from $7.35B to $6.64B TTM while the stock got cheaper. A good allocator buys more when the price is low, not less.\n\n**Charlie**\nIt doesn't meet the bar. Turn it around: how does this hurt you? Your pay, your unvested JPM stock, your career and this position all depend on the same industry. That's why it counts double. Add the Dec 17 thinkorswim outage, which the company blamed on \"suspicious activity\", and that question isn't closed. Don't pay up for that.\n\n**Ed**\nIt doesn't meet the bar, and it's provisional anyway. A reverse DCF from $5.00 says the price needs about 6% growth for 10 years. From $5.85 it needs less than 5%. So the price isn't demanding, but there's no measurable edge either. A 14.5% cushion on a value that's 54–61% terminal value is within the error of our own assumptions. Kelly sizing on that edge rounds to zero new money. One more point: your 6 shares (~$557) are well under 1.5% of your portfolio. Your grow-or-go rule needs an explicit answer: either keep it as a toehold because SCHW is #3 in your crash playbook, or let it go.\n\n**Howard**\nIt doesn't meet the bar. Look at what the price assumes and how people feel about it. The stock rose $3.26 in two sessions on a record November ($74.6B in core net new assets, unconfirmed), and Raymond James upgraded it to Strong Buy with a $135 target. Sentiment is swinging toward optimism. TTM earnings are flattered by rates and trading activity, so value it on mid-cycle earnings ($4.40–5.00). At $92.78 the trade-off between upside and downside is about even, not lopsided in your favour. Let the cycle bring it to the zone.\n\n**Thaler**\nI'm dissenting on the question itself. Why own a single stock in the industry your salary already depends on? That's a mental-accounting blind spot: the familiar feels safe. The upgrade is an outside recommendation. If you just read it, your rule bars any vote today. Also, your 19% paper gain on the 6 shares makes them easy to keep and hard to judge. Ask yourself: \"Would I buy $557 of SCHW today at $92.78?\" If the answer is no, the toehold exists to make you feel good, not to make money. An index fund already holds Schwab without the extra exposure to your own industry.\n\n**Board vote** (motion: SCHW meets the bar for adding at $92.78)\n- W: Doesn't. 14.5% cushion vs 30% required.\n- C: Doesn't. Your job already gives you this industry exposure; the price doesn't pay for doubling it.\n- E: Doesn't. Provisional data; the edge is too small to size.\n- H: Doesn't. Optimism is rising; upside and downside are about even.\n- T: Doesn't. Asks whether to hold a single stock in your own industry at all.\n- **Result: 0 of 5. Doesn't meet the bar (provisional).** This is the same as your plan (SCHW zone $74–80), so nothing contradicts it.\n- **What would change our minds:**\n  - Price ≤ ~$80 (≤ $76 for a full 30%) with sweep cash stable.\n  - Or a confirmed jump in mid-cycle earnings, for example EPS above $6 holding through rate cuts, which would lift value to about $120+.\n- **Thesis breaks:**\n  - Sweep outflows that force higher deposit costs.\n  - An adverse sweep-rate ruling.\n  - Core net new asset growth below 4% for two quarters.\n  - A confirmed breach or repeated outages.\n  - Buybacks shrinking while the price is below value.\n- **KPIs:** sweep cash (monthly), net interest margin, core net new asset growth, buyback pace, platform reliability.\n- **Review:** after the Q4 2026 results (Jan 21, 2027 per the web, unconfirmed), not on the day they come out.\n\n**Panel takeaway**\n- The report's math is correct, but its price and margin are out of date and contradict each other. The true margin is 14.5%, and the \"$11.8B returned\" figure doesn't match the filings. I've proposed a corrected report for you to use as your draft: new price, recomputed margin, tenets scored PMPMMMPMUUPF (4 pass, 5 mixed, 2 unknown, 1 fail on price), a circle-of-competence section, reverse DCF and cyber risk. Nothing is saved until you choose to use it.\n- Schwab is a wonderful business at the wrong price. The answer is \"wait\" for the $74–80 zone.\n- **Question for you:** do you keep the 6-share SCHW toehold as a placeholder for crash-playbook priority #3, or does grow-or-go plus the double count for your job say let it go? Either way, write the answer down.",
+  "steps": [
+   "Getting the latest SCHW price",
+   "Getting verified figures for SCHW",
+   "Searching the web: Charles Schwab SCHW stock closing price December 18 2026 and",
+   "Looking through past conversations",
+   "Drafting a revised SCHW report"
+  ],
+  "deep": true,
+  "revisions": [
+   {
+    "ticker": "SCHW",
+    "base": "shared",
+    "revises": "research/SCHW/2026-12-16-kameshkarra.md",
+    "changes": [
+     "Price updated from $89.52 (Dec 16 close) to $92.78 (Dec 18 close, 4:00 PM ET): Twelve Data + Tiingo agree; Yahoo, Morningstar, StockAnalysis and CNBC confirm.",
+     "Margin of safety recomputed: (108.5 − 92.78) ÷ 108.5 = 14.5%. This replaces the inconsistent +18% at $89.52 in the snapshot and ≈17% at $90.36 in the valuation section.",
+     "Base value stated as $106.5 (DCF recheck: bear $74.2, base $106.5, bull $147.8); weighted value $108.5. The DCF math in the original checks out.",
+     "Added a sensitivity test: starting the base case from TTM GAAP diluted EPS of $5.85 instead of $5.00 lifts the weighted value to about $117.6 (21% margin of safety). That still falls short of the 30% required.",
+     "Owner earnings basis explained: for a broker-bank, CFO swings with client balances (FY2025 CFO +249%, a failed check), so CFO-based $6.55/sh is rejected. Earnings per share (TTM $5.85, FY2025 $4.65, as filed) is the anchor.",
+     "Added a reverse DCF: from $5.00, the price implies about 6% growth for 10 years. From TTM $5.85, it implies under 5%.",
+     "Shareholder-return figure flagged: SEC filings show FY2025 buybacks $7.35B + dividends $2.33B = $9.68B, not $11.8B. TTM buybacks of $6.64B confirm the slowdown.",
+     "Circle of competence filled in: inside the owner's circle, but SCHW counts double because of the owner's job, and employer pre-clearance applies.",
+     "Tenets scored: PMPMMMPMUUPF (4 Pass, 5 Mixed, 2 Unknown, 1 Fail on price).",
+     "Added Dec 17 thinkorswim outage (cybersecurity review, web, unverified) to inversion and KPIs. Added November core NNA of $74.6B (web, unverified).",
+     "Next results date marked as conflicting: Jan 19 (original) vs Jan 21, 2027 (web, unverified).",
+     "Verdict sharpened: wonderful business, wrong price. Zone $74–80 kept (≈26–32% below $108.5; 30% ceiling ≈ $76)."
+    ],
+    "value": 109,
+    "used": false
+   }
+  ]
+ }
+}

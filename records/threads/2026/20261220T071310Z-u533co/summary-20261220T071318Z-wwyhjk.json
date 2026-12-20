@@ -1,0 +1,15 @@
+{
+ "v": 1,
+ "id": "20261220T071318Z-wwyhjk",
+ "type": "thread.summary",
+ "at": "2026-12-20T07:13:18Z",
+ "by": "kameshkarra",
+ "subject": {
+  "thread": "20261220T071310Z-u533co",
+  "ticker": "GOOGL"
+ },
+ "supersedes": null,
+ "body": {
+  "summary": "The owner asked the board to check the GOOGL report's arithmetic, current price, and margin of safety, and whether the stock meets the bar to add. At the Dec 18, 2026 close of $282.49, the weighted value of $163.25 gives a −73.0% margin of safety (−22.8% at an 8% discount rate), and the board voted 0 of 5 that GOOGL does not meet the bar to add (provisional, with a sizing ceiling of about $98 at a 40% margin). The decision is no adds and no new AI money, since the AI bucket is about 31.5% against a 25% cap; the open questions are whether to write trim conditions before the early-February 2027 "
+ }
+}

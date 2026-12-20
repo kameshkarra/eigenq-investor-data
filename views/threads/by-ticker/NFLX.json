@@ -1,0 +1,15 @@
+{
+ "v": 1,
+ "basis": "20261220T201513Z-2cfart",
+ "threads": [
+  {
+   "id": "20261220T201513Z-2cfart",
+   "ticker": "NFLX",
+   "title": "I just generated a new report on NFLX (my unshared draft). Review it as a board:",
+   "started": "2026-12-20",
+   "updated": "2026-12-20",
+   "turns": 2,
+   "summary": ""
+  }
+ ]
+}

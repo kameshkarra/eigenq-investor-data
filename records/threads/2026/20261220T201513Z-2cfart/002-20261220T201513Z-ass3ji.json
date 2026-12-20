@@ -1,0 +1,51 @@
+{
+ "v": 1,
+ "id": "20261220T201513Z-ass3ji",
+ "type": "thread.turn",
+ "at": "2026-12-20T20:15:13Z",
+ "by": "kameshkarra",
+ "subject": {
+  "thread": "20261220T201513Z-2cfart",
+  "ticker": "NFLX"
+ },
+ "supersedes": null,
+ "body": {
+  "turn": 2,
+  "question": "Review my unshared draft report on NFLX as a board: check the numbers add up, whether the price is current, recompute the margin of safety from the bear, base and bull values, compare with our last shared report if there is one, and say whether it meets the bar and what would change your mind. If the report has errors or its analysis should change, call propose_report_revision with the complete corrected report (base \"draft\") and the list of changes, so I can use it.",
+  "to": "",
+  "attachments": [],
+  "answer": "**Data check** (Ed)\n- **Price:** $61.53 is the close on Fri Dec 18, 2026 at 4:00 PM ET. Finnhub, Twelve Data and Tiingo agree, and Yahoo, StockAnalysis and CNBC confirm it. That's two independent sources, and it is the latest close because markets are shut today. The $61.66 after-hours print is not used.\n- **Filings:** the latest is the 10-Q filed Oct 21, 2026, covering TTM to Sep 30, 2026. Of the figures, 10 are verified by two sources, 14 are as filed with the SEC only, and none are single-source or in conflict. Dividends paid is missing (Netflix doesn't pay one).\n- **Failed checks:** FY2025 operating income +28%, net income +26% and cash from operations +38%. These look like growth and margin gains, but nobody has fully traced them.\n- **Error that moves value by more than 10%:** TTM cash from operations ($12.31B) includes the **$2.8B Warner Bros. Discovery (WBD) termination fee** received in Q1 2026 (web, unverified). It was booked below operating income, which explains why TTM net income ($14.77B) sits so close to operating income ($15.56B). So the draft's $2.58 a share of owner earnings is inflated.\n- **Normalised owner earnings: about $2.30 a share (est.).** The range runs from $1.91 (full fee removed) to about $2.40 (FY2026 FCF guide less the after-tax fee and stock pay).\n- **The draft's DCF also skips net debt** of about $1.09 a share.\n- **Corrected values:** bear $35, base $52, bull $70, weighted **$52.25**. Margin of safety = (52.25 − 61.53) ÷ 52.25 = **−17.8%**. The draft said −3%; its own maths was correct on its inputs.\n- **Provisional:** the fee's tax and cash timing aren't confirmed from the 10-Q.\n- **No earlier shared NFLX report exists**, so there's nothing to compare against.\n\n**Warren**\nThis is a wonderful business at the wrong price. Netflix spreads content costs over the biggest paying base in streaming, and that's a real moat. But the draft valued a year that included a $2.8B windfall for losing a bid. Owners don't capitalise windfalls. On recurring earnings of about $2.30 a share, the price is about 27 times. I like the candour: Netflix discloses guidance and adjusted it openly for the fee. I'd also note they walked away rather than overpay for WBD, which is to their credit. What gives me pause is that they bid at all for something that size. It tells you what they might do with the next $80 billion of opportunity. At $61.53 we're paying for the base case and then some. My answer is to wait.\n\n**Charlie**\nIt doesn't meet the bar. Remove the one-off and the \"fair price\" becomes 18% too expensive. There's also a quieter point: buybacks of $12.9B against recurring free cash flow of about $8.6B. Buying back stock with a windfall at 27 times earnings isn't genius. Invert it: how do you lose here? You pay 27 times, ads disappoint and the multiple falls to 18 times. You lose a third while the business does fine.\n\n**Ed**\nThe arithmetic in the draft is clean. I re-ran the DCF and got $41, $59 and $80, matching to the dollar, and the weighting and zone maths were right. The error is in the input, not the formulas. With corrected inputs, the price needs about 11% a year owner-earnings growth for 10 years, not about 9%. Netflix has grown revenue 11–16% recently, so 11% isn't fantasy, but that means our bull case is being paid for. Edge is negative: expected value is about $52 against a $61.53 price. Kelly sizing on a negative edge is zero. One more caution: medium uncertainty means the 30% margin rule applies, which puts the ceiling near $37. That's 40% below today. It's not likely soon, but it is possible: this stock has had 50%+ drawdowns before.\n\n**Howard**\nSecond-level thinking: the market knows Netflix is excellent. What's in the price is about 11% a year compounding with no stumble. Sentiment has swung toward \"streaming war won\", which is when asymmetry tends to be poor. Our downside is about −43% to the bear case, against about +14% to the bull. That's the wrong shape for us. The fee also flatters every headline ratio, and some buyers will anchor on $3.46 of EPS (17.8 times). That's a mispricing in perception, not in value. I'd note it as a research-queue name with a written zone, and let a sentiment reversal (an ad miss, a pricing pushback) bring it to us.\n\n**Thaler**\nI'll dissent on the process rather than the verdict. The draft reached \"fair value\" partly because a windfall made the number look right. That's confirmation bias in spreadsheet form. Also, you already own Netflix's main competitor for viewing time: YouTube, through GOOGL at about 9.7%. And a 401(k) large-cap growth fund almost certainly holds NFLX. Ask the three-hurdle question honestly. Is a 27-times Netflix better than an S&P 500 fund, which already contains it? I'd say not today.\n\n**Board vote**: motion \"NFLX at $61.53 meets the bar for a starter position\"\n- W: **Doesn't.** It's a wonderful business, but there's no margin of safety on recurring earnings.\n- C: **Doesn't.** It's 18% overvalued, with buybacks running ahead of recurring cash.\n- E: **Doesn't.** The edge is negative, so position size is zero (provisional).\n- H: **Doesn't.** The downside-to-upside shape is about 3:1 against us.\n- T: **Doesn't.** It fails the index-fund hurdle, and you already have overlap through GOOGL and the 401(k).\n- **Result: 0 of 5 (provisional).** This is not recorded in your memory unless you ask.\n- **Thesis-break triggers:**\n  - Revenue growth below about 5%\n  - A large debt-funded acquisition\n  - Normalised owner earnings below about $2.00 a share for a full year\n  - Operating margin below about 29% once base effects are removed\n- **KPIs:**\n  - Q4 revenue against the +11.5% guide\n  - FY2026 operating margin against 31.5%\n  - Ad revenue against about $2.7B\n  - Free cash flow excluding the fee, against buybacks\n  - Diluted shares and stock pay\n- **Review:** Q4 FY2026 letter (around late January 2027), or sooner if the price reaches about $39.\n- **What would change our minds:**\n  - The price falling to about $37–39\n  - Confirmed recurring owner earnings of about $2.70 or more a share, which would lift value to about $61 and the zone to about $43–46\n\n**Panel takeaway**\n- The draft's arithmetic was right but its input was wrong: a one-off fee inflated owner earnings by about 12%. The corrected value is about $52, the margin of safety is −17.8% and the zone is about $37–39. I've proposed a revised report as your draft; nothing is saved until you use it.\n- It's a wonderful business at the wrong price. The answer is to wait.\n- **Lesson to remember:** before valuing a TTM figure, check whether it has a one-off in it, such as a breakup fee, a tax charge or an asset sale. Constellation taught us to line up period and scope; Netflix teaches us to remove windfalls.",
+  "steps": [
+   "Getting the latest NFLX price",
+   "Getting verified figures for NFLX",
+   "Reading the NFLX report",
+   "Reading your NFLX draft",
+   "Searching the web: Netflix NFLX share price close December 18 2026 (post 10-for",
+   "Searching the web: Netflix Warner Bros Discovery deal termination fee received ",
+   "Searching the web: NFLX stock closing price December 18 2026",
+   "Drafting a revised NFLX report"
+  ],
+  "deep": true,
+  "revisions": [
+   {
+    "ticker": "NFLX",
+    "base": "draft",
+    "revises": "",
+    "changes": [
+     "Owner earnings normalised: TTM CFO $12.31B includes the $2.8B WBD termination fee received in Q1 2026 (web, unverified), which is a one-off. Normalised owner earnings are about $2.30/sh (est.) instead of $2.58. The range checked runs from $1.91 (full $2.8B removed from TTM) to about $2.40 (guided FY",
+     "Net debt now subtracted: $4.46B ÷ 4.11B shares = about $1.09/sh. The draft's DCF valued operations only.",
+     "Cases recomputed with the same DCF (10%/3%, 4/9/13% growth): bear $35, base $52, bull $70; weighted $52.25 (was $41/$59/$80 and $60).",
+     "Margin of safety recomputed: (52.25 − 61.53) ÷ 52.25 = −17.8% (the draft had −3%).",
+     "Buy zone moved from $42–45 to about $37–39. Medium uncertainty needs ≥30%, so the ceiling is about $36.6.",
+     "Reverse DCF corrected: $61.53 implies about 11% a year owner-earnings growth for 10 years, not about 9%.",
+     "The TTM net income vs operating income puzzle and the FY2025 vs TTM CFO jump are now explained: the fee was booked in interest and other income in Q1 2026, outside operating income.",
+     "Acquisition text updated: WBD ended the Netflix agreement on Feb 27, 2026 and Paramount Skydance paid the $2.8B fee (web, unverified). No acquisition is pending to our knowledge.",
+     "Buybacks vs FCF restated: FCF ex-fee was about $8.6B TTM (est.) against $12.86B of buybacks, so the gap is bigger than the draft showed.",
+     "ROE note: about 43% ex-fee (est.), not about 50%. Conclusion is provisional because the fee's tax and cash timing are not verified from the filing."
+    ],
+    "value": 52,
+    "used": false
+   }
+  ]
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "v": 1,
+ "id": "20261220T070822Z-dc37zo",
+ "type": "thread.summary",
+ "at": "2026-12-20T07:08:22Z",
+ "by": "kameshkarra",
+ "subject": {
+  "thread": "20261220T070813Z-hco2p2",
+  "ticker": "VRSN"
+ },
+ "supersedes": null,
+ "body": {
+  "summary": "The owner asked the board to review the unshared VRSN draft (price $330.67 at the Dec 18 close, recomputed weighted value $194.9 versus $223 in the last shared report, margin of safety -69.6%) and say whether it meets the bar for adding. The board voted 0 of 5 that it does not, found that the draft's \"net cash\" claim is wrong (net debt is about $1.8B, unverified), and proposed a corrected draft with a $127-137 zone that is not saved until the owner adopts it. Open questions are whether the hold at a 70% premium to value still fits the \"hold below 8%\" rule or needs a separate partial-trim revie"
+ }
+}

@@ -1,0 +1,55 @@
+{
+        "v": 1,
+        "id": "20261219T201939Z-lsctl2",
+        "type": "vote.board",
+        "at": "2026-12-19T20:19:39Z",
+        "by": "kameshkarra",
+        "subject": {
+                "ticker": "SNDK"
+        },
+        "supersedes": null,
+        "body": {
+                "ticker": "SNDK",
+                "date": "2026-12-19",
+                "motion": "SNDK meets the bar at $92.32",
+                "kind": "bar",
+                "of": 5,
+                "need": 4,
+                "starter": "",
+                "proposedStarter": "",
+                "votes": [
+                        {
+                                "who": "W",
+                                "vote": "doesnt",
+                                "reason": "Peak-cycle commodity, outside your circle."
+                        },
+                        {
+                                "who": "C",
+                                "vote": "doesnt",
+                                "reason": "The base case is generous."
+                        },
+                        {
+                                "who": "E",
+                                "vote": "doesnt",
+                                "reason": "23% margin of safety vs ≥50% required; data rests on one source."
+                        },
+                        {
+                                "who": "H",
+                                "vote": "doesnt",
+                                "reason": "The price is pricing the downturn, and the earnings haven't caught up."
+                        },
+                        {
+                                "who": "T",
+                                "vote": "doesnt",
+                                "reason": "Shouldn't be on the list while you're over the AI cap."
+                        }
+                ],
+                "meets": 0,
+                "passed": false,
+                "price": 92.32,
+                "priceDate": "",
+                "provisional": true,
+                "imported": true,
+                "source": "conversation 20261219T201939Z-gysz25"
+        }
+}

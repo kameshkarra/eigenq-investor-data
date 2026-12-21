@@ -1,0 +1,55 @@
+{
+       "v": 1,
+       "id": "20261220T201514Z-ctfsyr",
+       "type": "vote.board",
+       "at": "2026-12-20T20:15:14Z",
+       "by": "kameshkarra",
+       "subject": {
+              "ticker": "NFLX"
+       },
+       "supersedes": null,
+       "body": {
+              "ticker": "NFLX",
+              "date": "2026-12-20",
+              "motion": "NFLX at $61.53 meets the bar for a starter position",
+              "kind": "starter",
+              "of": 5,
+              "need": 4,
+              "starter": "",
+              "proposedStarter": "",
+              "votes": [
+                     {
+                            "who": "W",
+                            "vote": "doesnt",
+                            "reason": "It's a wonderful business, but there's no margin of safety on recurring earnings."
+                     },
+                     {
+                            "who": "C",
+                            "vote": "doesnt",
+                            "reason": "It's 18% overvalued, with buybacks running ahead of recurring cash."
+                     },
+                     {
+                            "who": "E",
+                            "vote": "doesnt",
+                            "reason": "The edge is negative, so position size is zero (provisional)."
+                     },
+                     {
+                            "who": "H",
+                            "vote": "doesnt",
+                            "reason": "The downside-to-upside shape is about 3:1 against us."
+                     },
+                     {
+                            "who": "T",
+                            "vote": "doesnt",
+                            "reason": "It fails the index-fund hurdle, and you already have overlap through GOOGL and the 401(k)."
+                     }
+              ],
+              "meets": 0,
+              "passed": false,
+              "price": 61.53,
+              "priceDate": "",
+              "provisional": true,
+              "imported": true,
+              "source": "conversation 20261220T201513Z-2cfart (second vote)"
+       }
+}

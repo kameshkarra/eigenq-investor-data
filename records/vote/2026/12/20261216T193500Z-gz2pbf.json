@@ -1,0 +1,51 @@
+{
+         "v": 1,
+         "id": "20261216T193500Z-gz2pbf",
+         "type": "vote.board",
+         "at": "2026-12-16T19:35:00Z",
+         "by": "kameshkarra",
+         "subject": {
+                  "ticker": "LEN.B"
+         },
+         "supersedes": null,
+         "body": {
+                  "ticker": "LEN.B",
+                  "date": "2026-12-16",
+                  "motion": "Initiate Lennar (LEN.B), ≈1.5–2% in the IRA, only if Q4 gross margin is 15.5–16%, price $67–72 and the accounting question is answered",
+                  "kind": "starter",
+                  "of": 4,
+                  "need": 3,
+                  "starter": "",
+                  "proposedStarter": "",
+                  "votes": [
+                           {
+                                    "who": "W",
+                                    "vote": "meets",
+                                    "reason": "Meets, conditional on Q4 margins and the zone."
+                           },
+                           {
+                                    "who": "C",
+                                    "vote": "doesnt",
+                                    "reason": ""
+                           },
+                           {
+                                    "who": "E",
+                                    "vote": "meets",
+                                    "reason": "Meets at ≤ 2%."
+                           },
+                           {
+                                    "who": "T",
+                                    "vote": "doesnt",
+                                    "reason": "Dissent: tenet 12 scored generously (base EPS ≈ 75% above run rate)."
+                           }
+                  ],
+                  "meets": 2,
+                  "passed": false,
+                  "price": 67.25,
+                  "priceDate": "",
+                  "provisional": false,
+                  "imported": true,
+                  "source": "board minutes",
+                  "note": "conditional; lapsed at 12:00 HST when the conditions failed"
+         }
+}

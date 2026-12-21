@@ -1,0 +1,55 @@
+{
+        "v": 1,
+        "id": "20261219T195859Z-ybsyfn",
+        "type": "vote.board",
+        "at": "2026-12-19T19:58:59Z",
+        "by": "kameshkarra",
+        "subject": {
+                "ticker": "TRMD"
+        },
+        "supersedes": null,
+        "body": {
+                "ticker": "TRMD",
+                "date": "2026-12-19",
+                "motion": "The TRMD draft at $37.03 meets the bar",
+                "kind": "bar",
+                "of": 5,
+                "need": 4,
+                "starter": "",
+                "proposedStarter": "",
+                "votes": [
+                        {
+                                "who": "W",
+                                "vote": "doesnt",
+                                "reason": "No moat, and the price is above value."
+                        },
+                        {
+                                "who": "C",
+                                "vote": "doesnt",
+                                "reason": "It's peak-cycle extrapolation."
+                        },
+                        {
+                                "who": "E",
+                                "vote": "doesnt",
+                                "reason": "Negative edge, and data is missing."
+                        },
+                        {
+                                "who": "H",
+                                "vote": "doesnt",
+                                "reason": "Wrong point in the cycle, and the risk is lopsided against us."
+                        },
+                        {
+                                "who": "T",
+                                "vote": "doesnt",
+                                "reason": "It fails the hurdles and adds to the oil cluster."
+                        }
+                ],
+                "meets": 0,
+                "passed": false,
+                "price": 37.03,
+                "priceDate": "",
+                "provisional": true,
+                "imported": true,
+                "source": "conversation 20261219T195859Z-nvioas"
+        }
+}

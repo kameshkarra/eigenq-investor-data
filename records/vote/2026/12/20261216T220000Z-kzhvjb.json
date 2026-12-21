@@ -1,0 +1,50 @@
+{
+           "v": 1,
+           "id": "20261216T220000Z-kzhvjb",
+           "type": "vote.board",
+           "at": "2026-12-16T22:00:00Z",
+           "by": "kameshkarra",
+           "subject": {
+                      "ticker": "LEN.B"
+           },
+           "supersedes": null,
+           "body": {
+                      "ticker": "LEN.B",
+                      "date": "2026-12-16",
+                      "motion": "Remove the Lennar (LEN.B) entry plan; move to thesis broken / too hard",
+                      "kind": "remove",
+                      "of": 4,
+                      "need": 3,
+                      "starter": "",
+                      "proposedStarter": "",
+                      "votes": [
+                                 {
+                                            "who": "W",
+                                            "vote": "meets",
+                                            "reason": ""
+                                 },
+                                 {
+                                            "who": "C",
+                                            "vote": "meets",
+                                            "reason": ""
+                                 },
+                                 {
+                                            "who": "E",
+                                            "vote": "meets",
+                                            "reason": ""
+                                 },
+                                 {
+                                            "who": "T",
+                                            "vote": "meets",
+                                            "reason": ""
+                                 }
+                      ],
+                      "meets": 4,
+                      "passed": true,
+                      "price": null,
+                      "priceDate": "",
+                      "provisional": false,
+                      "imported": true,
+                      "source": "board minutes"
+           }
+}

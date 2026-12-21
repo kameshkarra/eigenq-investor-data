@@ -1,0 +1,55 @@
+{
+       "v": 1,
+       "id": "20261219T205315Z-iajwas",
+       "type": "vote.board",
+       "at": "2026-12-19T20:53:15Z",
+       "by": "kameshkarra",
+       "subject": {
+              "ticker": "COF"
+       },
+       "supersedes": null,
+       "body": {
+              "ticker": "COF",
+              "date": "2026-12-19",
+              "motion": "COF at $170.95 meets the bar for a 1.5–2% starter",
+              "kind": "starter",
+              "of": 5,
+              "need": 4,
+              "starter": "",
+              "proposedStarter": "",
+              "votes": [
+                     {
+                            "who": "W",
+                            "vote": "doesnt",
+                            "reason": "Good tangible returns, but a 17.7% margin is short of 30–40%."
+                     },
+                     {
+                            "who": "C",
+                            "vote": "doesnt",
+                            "reason": "Acquisitions plus buybacks above earnings, and it piles onto your job risk."
+                     },
+                     {
+                            "who": "E",
+                            "vote": "doesnt",
+                            "reason": "17.7% vs 40% required; the key assumptions are unverified."
+                     },
+                     {
+                            "who": "H",
+                            "vote": "doesnt",
+                            "reason": "Priced for mid-cycle returns near the top of the card cycle; the trade-off is unfavourable."
+                     },
+                     {
+                            "who": "T",
+                            "vote": "doesnt",
+                            "reason": "Same risk as your paycheck; fails all three hurdles."
+                     }
+              ],
+              "meets": 0,
+              "passed": false,
+              "price": 170.95,
+              "priceDate": "",
+              "provisional": true,
+              "imported": true,
+              "source": "conversation 20261219T205315Z-rzcq3u"
+       }
+}

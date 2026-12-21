@@ -1,0 +1,410 @@
+{
+ "v": 1,
+ "latest": {
+  "BKNG": {
+   "date": "2026-12-14",
+   "motion": "Initiate Booking (BKNG), 2–2.5% in the IRA, funded by selling C.H. Robinson",
+   "kind": "starter",
+   "meets": 3,
+   "of": 4,
+   "passed": true,
+   "starter": "2–2.5%",
+   "record": "20261214T180000Z-sezzd6",
+   "history": [
+    {
+     "date": "2026-12-14",
+     "motion": "Initiate Booking (BKNG), 2–2.5% in the IRA, funded by selling C.H. Robinson",
+     "kind": "starter",
+     "meets": 3,
+     "of": 4,
+     "passed": true,
+     "starter": "2–2.5%",
+     "record": "20261214T180000Z-sezzd6"
+    }
+   ]
+  },
+  "INTU": {
+   "date": "2026-12-14",
+   "motion": "Initiate Intuit (INTU), ≈2% in the IRA, one purchase ≤ ~$277, after Dec 20 and pre-clearance",
+   "kind": "starter",
+   "meets": 3,
+   "of": 4,
+   "passed": true,
+   "starter": "≈2%",
+   "record": "20261214T180100Z-xubjvx",
+   "history": [
+    {
+     "date": "2026-12-14",
+     "motion": "Initiate Intuit (INTU), ≈2% in the IRA, one purchase ≤ ~$277, after Dec 20 and pre-clearance",
+     "kind": "starter",
+     "meets": 3,
+     "of": 4,
+     "passed": true,
+     "starter": "≈2%",
+     "record": "20261214T180100Z-xubjvx"
+    }
+   ]
+  },
+  "BRK.B": {
+   "date": "2026-12-20",
+   "motion": "Adding to BRK.B at $576.17 meets the bar",
+   "kind": "add",
+   "meets": 0,
+   "of": 5,
+   "passed": false,
+   "starter": "",
+   "record": "20261220T070217Z-ybzvuv",
+   "history": [
+    {
+     "date": "2026-12-20",
+     "motion": "Adding to BRK.B at $576.17 meets the bar",
+     "kind": "add",
+     "meets": 0,
+     "of": 5,
+     "passed": false,
+     "starter": "",
+     "record": "20261220T070217Z-ybzvuv"
+    },
+    {
+     "date": "2026-12-15",
+     "motion": "Add to Berkshire (BRK.B), currently ≈12.6%",
+     "kind": "add",
+     "meets": 0,
+     "of": 4,
+     "passed": false,
+     "starter": "",
+     "record": "20261215T200000Z-dwefzo"
+    }
+   ]
+  },
+  "LEN.B": {
+   "date": "2026-12-16",
+   "motion": "Remove the Lennar (LEN.B) entry plan; move to thesis broken / too hard",
+   "kind": "remove",
+   "meets": 4,
+   "of": 4,
+   "passed": true,
+   "starter": "",
+   "record": "20261216T220000Z-kzhvjb",
+   "history": [
+    {
+     "date": "2026-12-16",
+     "motion": "Remove the Lennar (LEN.B) entry plan; move to thesis broken / too hard",
+     "kind": "remove",
+     "meets": 4,
+     "of": 4,
+     "passed": true,
+     "starter": "",
+     "record": "20261216T220000Z-kzhvjb"
+    },
+    {
+     "date": "2026-12-16",
+     "motion": "Initiate Lennar (LEN.B), ≈1.5–2% in the IRA, only if Q4 gross margin is 15.5–16%, price $67–72 and the accounting question is answered",
+     "kind": "starter",
+     "meets": 2,
+     "of": 4,
+     "passed": false,
+     "starter": "",
+     "record": "20261216T193500Z-gz2pbf"
+    }
+   ]
+  },
+  "CEG": {
+   "date": "2026-12-16",
+   "motion": "Hold Constellation Energy (CEG) at ≈2.8%, no adds",
+   "kind": "hold",
+   "meets": 0,
+   "of": 5,
+   "passed": false,
+   "starter": "",
+   "record": "20261217T024500Z-s4pqcy",
+   "history": [
+    {
+     "date": "2026-12-16",
+     "motion": "Hold Constellation Energy (CEG) at ≈2.8%, no adds",
+     "kind": "hold",
+     "meets": 0,
+     "of": 5,
+     "passed": false,
+     "starter": "",
+     "record": "20261217T024500Z-s4pqcy"
+    }
+   ]
+  },
+  "TRMD": {
+   "date": "2026-12-19",
+   "motion": "The TRMD draft at $37.03 meets the bar",
+   "kind": "bar",
+   "meets": 0,
+   "of": 5,
+   "passed": false,
+   "starter": "",
+   "record": "20261219T195859Z-ybsyfn",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "motion": "The TRMD draft at $37.03 meets the bar",
+     "kind": "bar",
+     "meets": 0,
+     "of": 5,
+     "passed": false,
+     "starter": "",
+     "record": "20261219T195859Z-ybsyfn"
+    }
+   ]
+  },
+  "SNDK": {
+   "date": "2026-12-19",
+   "motion": "SNDK meets the bar at $92.32",
+   "kind": "bar",
+   "meets": 0,
+   "of": 5,
+   "passed": false,
+   "starter": "",
+   "record": "20261219T201939Z-lsctl2",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "motion": "SNDK meets the bar at $92.32",
+     "kind": "bar",
+     "meets": 0,
+     "of": 5,
+     "passed": false,
+     "starter": "",
+     "record": "20261219T201939Z-lsctl2"
+    }
+   ]
+  },
+  "RIG": {
+   "date": "2026-12-19",
+   "motion": "RIG meets the bar for a 2–3% cyclical starter at $4.87",
+   "kind": "starter",
+   "meets": 0,
+   "of": 5,
+   "passed": false,
+   "starter": "",
+   "record": "20261219T203543Z-ta27gm",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "motion": "RIG meets the bar for a 2–3% cyclical starter at $4.87",
+     "kind": "starter",
+     "meets": 0,
+     "of": 5,
+     "passed": false,
+     "starter": "",
+     "record": "20261219T203543Z-ta27gm"
+    }
+   ]
+  },
+  "COF": {
+   "date": "2026-12-19",
+   "motion": "COF at $170.95 meets the bar for a 1.5–2% starter",
+   "kind": "starter",
+   "meets": 0,
+   "of": 5,
+   "passed": false,
+   "starter": "",
+   "record": "20261219T205315Z-iajwas",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "motion": "COF at $170.95 meets the bar for a 1.5–2% starter",
+     "kind": "starter",
+     "meets": 0,
+     "of": 5,
+     "passed": false,
+     "starter": "",
+     "record": "20261219T205315Z-iajwas"
+    }
+   ]
+  },
+  "CVX": {
+   "date": "2026-12-19",
+   "motion": "Chevron meets the bar for a ≈2–3% cyclical starter at $200.57",
+   "kind": "starter",
+   "meets": 0,
+   "of": 5,
+   "passed": false,
+   "starter": "",
+   "record": "20261219T210025Z-pzxldw",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "motion": "Chevron meets the bar for a ≈2–3% cyclical starter at $200.57",
+     "kind": "starter",
+     "meets": 0,
+     "of": 5,
+     "passed": false,
+     "starter": "",
+     "record": "20261219T210025Z-pzxldw"
+    }
+   ]
+  },
+  "SCHW": {
+   "date": "2026-12-20",
+   "motion": "SCHW meets the bar for adding at $92.78",
+   "kind": "add",
+   "meets": 0,
+   "of": 5,
+   "passed": false,
+   "starter": "",
+   "record": "20261220T065718Z-hcas3d",
+   "history": [
+    {
+     "date": "2026-12-20",
+     "motion": "SCHW meets the bar for adding at $92.78",
+     "kind": "add",
+     "meets": 0,
+     "of": 5,
+     "passed": false,
+     "starter": "",
+     "record": "20261220T065718Z-hcas3d"
+    }
+   ]
+  },
+  "VRSN": {
+   "date": "2026-12-20",
+   "motion": "The VRSN draft meets the bar for adding at $330.67",
+   "kind": "add",
+   "meets": 0,
+   "of": 5,
+   "passed": false,
+   "starter": "",
+   "record": "20261220T070813Z-mganmp",
+   "history": [
+    {
+     "date": "2026-12-20",
+     "motion": "The VRSN draft meets the bar for adding at $330.67",
+     "kind": "add",
+     "meets": 0,
+     "of": 5,
+     "passed": false,
+     "starter": "",
+     "record": "20261220T070813Z-mganmp"
+    }
+   ]
+  },
+  "GOOGL": {
+   "date": "2026-12-20",
+   "motion": "GOOGL meets the bar to add",
+   "kind": "add",
+   "meets": 0,
+   "of": 5,
+   "passed": false,
+   "starter": "",
+   "record": "20261220T071310Z-ruop4m",
+   "history": [
+    {
+     "date": "2026-12-20",
+     "motion": "GOOGL meets the bar to add",
+     "kind": "add",
+     "meets": 0,
+     "of": 5,
+     "passed": false,
+     "starter": "",
+     "record": "20261220T071310Z-ruop4m"
+    }
+   ]
+  },
+  "AAPL": {
+   "date": "2026-12-20",
+   "motion": "AAPL meets the bar for a starter position at $337.76",
+   "kind": "starter",
+   "meets": 0,
+   "of": 5,
+   "passed": false,
+   "starter": "",
+   "record": "20261220T075053Z-kn2p4v",
+   "history": [
+    {
+     "date": "2026-12-20",
+     "motion": "AAPL meets the bar for a starter position at $337.76",
+     "kind": "starter",
+     "meets": 0,
+     "of": 5,
+     "passed": false,
+     "starter": "",
+     "record": "20261220T075053Z-kn2p4v"
+    }
+   ]
+  },
+  "AMZN": {
+   "date": "2026-12-20",
+   "motion": "AMZN at $264.38 meets the bar to add",
+   "kind": "add",
+   "meets": 0,
+   "of": 5,
+   "passed": false,
+   "starter": "",
+   "record": "20261220T075650Z-pqnp3o",
+   "history": [
+    {
+     "date": "2026-12-20",
+     "motion": "AMZN at $264.38 meets the bar to add",
+     "kind": "add",
+     "meets": 0,
+     "of": 5,
+     "passed": false,
+     "starter": "",
+     "record": "20261220T075650Z-pqnp3o"
+    }
+   ]
+  },
+  "SIEGY": {
+   "date": "2026-12-20",
+   "motion": "SIEGY meets the bar to add at $136.34",
+   "kind": "add",
+   "meets": 0,
+   "of": 5,
+   "passed": false,
+   "starter": "",
+   "record": "20261220T190342Z-tagc5j",
+   "history": [
+    {
+     "date": "2026-12-20",
+     "motion": "SIEGY meets the bar to add at $136.34",
+     "kind": "add",
+     "meets": 0,
+     "of": 5,
+     "passed": false,
+     "starter": "",
+     "record": "20261220T190342Z-tagc5j"
+    }
+   ]
+  },
+  "NFLX": {
+   "date": "2026-12-20",
+   "motion": "NFLX at $61.53 meets the bar for a starter position",
+   "kind": "starter",
+   "meets": 0,
+   "of": 5,
+   "passed": false,
+   "starter": "",
+   "record": "20261220T201514Z-ctfsyr",
+   "history": [
+    {
+     "date": "2026-12-20",
+     "motion": "NFLX at $61.53 meets the bar for a starter position",
+     "kind": "starter",
+     "meets": 0,
+     "of": 5,
+     "passed": false,
+     "starter": "",
+     "record": "20261220T201514Z-ctfsyr"
+    },
+    {
+     "date": "2026-12-20",
+     "motion": "NFLX meets the bar for a 2–3% starter at $61.53",
+     "kind": "starter",
+     "meets": 0,
+     "of": 5,
+     "passed": false,
+     "starter": "",
+     "record": "20261220T201513Z-vjyjpp"
+    }
+   ]
+  }
+ },
+ "updated": "2026-12-21T00:20:00Z"
+}

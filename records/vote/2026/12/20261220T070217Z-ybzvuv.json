@@ -1,0 +1,55 @@
+{
+        "v": 1,
+        "id": "20261220T070217Z-ybzvuv",
+        "type": "vote.board",
+        "at": "2026-12-20T07:02:17Z",
+        "by": "kameshkarra",
+        "subject": {
+                "ticker": "BRK.B"
+        },
+        "supersedes": null,
+        "body": {
+                "ticker": "BRK.B",
+                "date": "2026-12-20",
+                "motion": "Adding to BRK.B at $576.17 meets the bar",
+                "kind": "add",
+                "of": 5,
+                "need": 4,
+                "starter": "",
+                "proposedStarter": "",
+                "votes": [
+                        {
+                                "who": "W",
+                                "vote": "doesnt",
+                                "reason": "Wonderful, wrong price."
+                        },
+                        {
+                                "who": "C",
+                                "vote": "doesnt",
+                                "reason": "The thesis depends on an unverified buyback halt."
+                        },
+                        {
+                                "who": "E",
+                                "vote": "doesnt",
+                                "reason": "−3.1% margin against ≥20% required (provisional)."
+                        },
+                        {
+                                "who": "H",
+                                "vote": "doesnt",
+                                "reason": "Little upside, meaningful downside."
+                        },
+                        {
+                                "who": "T",
+                                "vote": "doesnt",
+                                "reason": "Concentration plus insurance over its cap."
+                        }
+                ],
+                "meets": 0,
+                "passed": false,
+                "price": 576.17,
+                "priceDate": "",
+                "provisional": false,
+                "imported": true,
+                "source": "conversation 20261220T070217Z-vcodit"
+        }
+}

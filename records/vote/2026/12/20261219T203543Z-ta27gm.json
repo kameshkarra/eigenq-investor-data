@@ -1,0 +1,55 @@
+{
+       "v": 1,
+       "id": "20261219T203543Z-ta27gm",
+       "type": "vote.board",
+       "at": "2026-12-19T20:35:43Z",
+       "by": "kameshkarra",
+       "subject": {
+              "ticker": "RIG"
+       },
+       "supersedes": null,
+       "body": {
+              "ticker": "RIG",
+              "date": "2026-12-19",
+              "motion": "RIG meets the bar for a 2–3% cyclical starter at $4.87",
+              "kind": "starter",
+              "of": 5,
+              "need": 4,
+              "starter": "",
+              "proposedStarter": "",
+              "votes": [
+                     {
+                            "who": "W",
+                            "vote": "doesnt",
+                            "reason": "The company changed on Dec 1, so there's no per-share value yet."
+                     },
+                     {
+                            "who": "C",
+                            "vote": "doesnt",
+                            "reason": "Repeated dilution, and maintenance capex is understated."
+                     },
+                     {
+                            "who": "E",
+                            "vote": "doesnt",
+                            "reason": "28.6% against at least 40% even before the adjustments."
+                     },
+                     {
+                            "who": "H",
+                            "vote": "doesnt",
+                            "reason": "Valued on upcycle earnings, and the downside is permanent loss."
+                     },
+                     {
+                            "who": "T",
+                            "vote": "doesnt",
+                            "reason": "It fails the three-hurdle test and adds clutter."
+                     }
+              ],
+              "meets": 0,
+              "passed": false,
+              "price": 4.87,
+              "priceDate": "",
+              "provisional": true,
+              "imported": true,
+              "source": "conversation 20261219T203543Z-mwyweh"
+       }
+}

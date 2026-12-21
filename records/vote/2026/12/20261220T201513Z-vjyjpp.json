@@ -1,0 +1,55 @@
+{
+        "v": 1,
+        "id": "20261220T201513Z-vjyjpp",
+        "type": "vote.board",
+        "at": "2026-12-20T20:15:13Z",
+        "by": "kameshkarra",
+        "subject": {
+                "ticker": "NFLX"
+        },
+        "supersedes": null,
+        "body": {
+                "ticker": "NFLX",
+                "date": "2026-12-20",
+                "motion": "NFLX meets the bar for a 2–3% starter at $61.53",
+                "kind": "starter",
+                "of": 5,
+                "need": 4,
+                "starter": "",
+                "proposedStarter": "",
+                "votes": [
+                        {
+                                "who": "W",
+                                "vote": "doesnt",
+                                "reason": "About 33% above normalised value."
+                        },
+                        {
+                                "who": "C",
+                                "vote": "doesnt",
+                                "reason": "The valuation rested on a one-time fee."
+                        },
+                        {
+                                "who": "E",
+                                "vote": "doesnt",
+                                "reason": "No edge, and the fee's treatment isn't confirmed."
+                        },
+                        {
+                                "who": "H",
+                                "vote": "doesnt",
+                                "reason": "The price already assumes bull-case growth."
+                        },
+                        {
+                                "who": "T",
+                                "vote": "doesnt",
+                                "reason": "Fails two of the three hurdles."
+                        }
+                ],
+                "meets": 0,
+                "passed": false,
+                "price": 61.53,
+                "priceDate": "",
+                "provisional": true,
+                "imported": true,
+                "source": "conversation 20261220T201513Z-2cfart"
+        }
+}

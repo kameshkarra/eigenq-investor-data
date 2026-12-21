@@ -1,0 +1,50 @@
+{
+            "v": 1,
+            "id": "20261215T200000Z-dwefzo",
+            "type": "vote.board",
+            "at": "2026-12-15T20:00:00Z",
+            "by": "kameshkarra",
+            "subject": {
+                        "ticker": "BRK.B"
+            },
+            "supersedes": null,
+            "body": {
+                        "ticker": "BRK.B",
+                        "date": "2026-12-15",
+                        "motion": "Add to Berkshire (BRK.B), currently ≈12.6%",
+                        "kind": "add",
+                        "of": 4,
+                        "need": 3,
+                        "starter": "",
+                        "proposedStarter": "",
+                        "votes": [
+                                    {
+                                                "who": "W",
+                                                "vote": "doesnt",
+                                                "reason": ""
+                                    },
+                                    {
+                                                "who": "C",
+                                                "vote": "doesnt",
+                                                "reason": ""
+                                    },
+                                    {
+                                                "who": "E",
+                                                "vote": "doesnt",
+                                                "reason": ""
+                                    },
+                                    {
+                                                "who": "T",
+                                                "vote": "doesnt",
+                                                "reason": ""
+                                    }
+                        ],
+                        "meets": 0,
+                        "passed": false,
+                        "price": 561.38,
+                        "priceDate": "",
+                        "provisional": false,
+                        "imported": true,
+                        "source": "board minutes"
+            }
+}

@@ -1,0 +1,55 @@
+{
+       "v": 1,
+       "id": "20261219T210025Z-pzxldw",
+       "type": "vote.board",
+       "at": "2026-12-19T21:00:25Z",
+       "by": "kameshkarra",
+       "subject": {
+              "ticker": "CVX"
+       },
+       "supersedes": null,
+       "body": {
+              "ticker": "CVX",
+              "date": "2026-12-19",
+              "motion": "Chevron meets the bar for a ≈2–3% cyclical starter at $200.57",
+              "kind": "starter",
+              "of": 5,
+              "need": 4,
+              "starter": "",
+              "proposedStarter": "",
+              "votes": [
+                     {
+                            "who": "W",
+                            "vote": "doesnt",
+                            "reason": "Fair price on mid-cycle earnings, no margin of safety."
+                     },
+                     {
+                            "who": "C",
+                            "vote": "doesnt",
+                            "reason": "A −7% margin against 40% required; the capex picture is also unclear."
+                     },
+                     {
+                            "who": "E",
+                            "vote": "doesnt",
+                            "reason": "The edge is zero even on peak earnings, and the figures are provisional."
+                     },
+                     {
+                            "who": "H",
+                            "vote": "doesnt",
+                            "reason": "The price already assumes mid-cycle oil, so there's no asymmetry."
+                     },
+                     {
+                            "who": "T",
+                            "vote": "doesnt",
+                            "reason": "It's an energy overlap, and your attention is better spent elsewhere."
+                     }
+              ],
+              "meets": 0,
+              "passed": false,
+              "price": 200.57,
+              "priceDate": "",
+              "provisional": true,
+              "imported": true,
+              "source": "conversation 20261219T210025Z-5vqasp"
+       }
+}

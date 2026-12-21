@@ -1,0 +1,50 @@
+{
+           "v": 1,
+           "id": "20261214T180000Z-sezzd6",
+           "type": "vote.board",
+           "at": "2026-12-14T18:00:00Z",
+           "by": "kameshkarra",
+           "subject": {
+                      "ticker": "BKNG"
+           },
+           "supersedes": null,
+           "body": {
+                      "ticker": "BKNG",
+                      "date": "2026-12-14",
+                      "motion": "Initiate Booking (BKNG), 2–2.5% in the IRA, funded by selling C.H. Robinson",
+                      "kind": "starter",
+                      "of": 4,
+                      "need": 3,
+                      "starter": "2–2.5%",
+                      "proposedStarter": "2–2.5%",
+                      "votes": [
+                                 {
+                                            "who": "W",
+                                            "vote": "meets",
+                                            "reason": ""
+                                 },
+                                 {
+                                            "who": "C",
+                                            "vote": "meets",
+                                            "reason": ""
+                                 },
+                                 {
+                                            "who": "E",
+                                            "vote": "meets",
+                                            "reason": ""
+                                 },
+                                 {
+                                            "who": "T",
+                                            "vote": "doesnt",
+                                            "reason": "Dissent."
+                                 }
+                      ],
+                      "meets": 3,
+                      "passed": true,
+                      "price": null,
+                      "priceDate": "",
+                      "provisional": false,
+                      "imported": true,
+                      "source": "board minutes"
+           }
+}

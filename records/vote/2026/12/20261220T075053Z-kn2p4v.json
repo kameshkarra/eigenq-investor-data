@@ -1,0 +1,55 @@
+{
+       "v": 1,
+       "id": "20261220T075053Z-kn2p4v",
+       "type": "vote.board",
+       "at": "2026-12-20T07:50:53Z",
+       "by": "kameshkarra",
+       "subject": {
+              "ticker": "AAPL"
+       },
+       "supersedes": null,
+       "body": {
+              "ticker": "AAPL",
+              "date": "2026-12-20",
+              "motion": "AAPL meets the bar for a starter position at $337.76",
+              "kind": "starter",
+              "of": 5,
+              "need": 4,
+              "starter": "",
+              "proposedStarter": "",
+              "votes": [
+                     {
+                            "who": "W",
+                            "vote": "doesnt",
+                            "reason": "Price is 2.2 times the $155 weighted value."
+                     },
+                     {
+                            "who": "C",
+                            "vote": "doesnt",
+                            "reason": "Price is far too high, and buybacks at 37 times earnings make it worse."
+                     },
+                     {
+                            "who": "E",
+                            "vote": "doesnt",
+                            "reason": "The price needs about 16.7% a year growth for a decade, and the edge is zero."
+                     },
+                     {
+                            "who": "H",
+                            "vote": "doesnt",
+                            "reason": "Risk and reward are lopsided against us, and it adds megacap tech correlation."
+                     },
+                     {
+                            "who": "T",
+                            "vote": "doesnt",
+                            "reason": "You already own it in the index funds, and it fails the index-fund hurdle."
+                     }
+              ],
+              "meets": 0,
+              "passed": false,
+              "price": 337.76,
+              "priceDate": "",
+              "provisional": true,
+              "imported": true,
+              "source": "conversation 20261220T075053Z-k5okjg"
+       }
+}

@@ -1,0 +1,50 @@
+{
+           "v": 1,
+           "id": "20261214T180100Z-xubjvx",
+           "type": "vote.board",
+           "at": "2026-12-14T18:01:00Z",
+           "by": "kameshkarra",
+           "subject": {
+                      "ticker": "INTU"
+           },
+           "supersedes": null,
+           "body": {
+                      "ticker": "INTU",
+                      "date": "2026-12-14",
+                      "motion": "Initiate Intuit (INTU), ≈2% in the IRA, one purchase ≤ ~$277, after Dec 20 and pre-clearance",
+                      "kind": "starter",
+                      "of": 4,
+                      "need": 3,
+                      "starter": "≈2%",
+                      "proposedStarter": "≈2%",
+                      "votes": [
+                                 {
+                                            "who": "W",
+                                            "vote": "meets",
+                                            "reason": ""
+                                 },
+                                 {
+                                            "who": "C",
+                                            "vote": "meets",
+                                            "reason": ""
+                                 },
+                                 {
+                                            "who": "E",
+                                            "vote": "meets",
+                                            "reason": "Meets, sized small."
+                                 },
+                                 {
+                                            "who": "T",
+                                            "vote": "doesnt",
+                                            "reason": "Dissent: same narrative as Booking; wait one quarter."
+                                 }
+                      ],
+                      "meets": 3,
+                      "passed": true,
+                      "price": null,
+                      "priceDate": "",
+                      "provisional": false,
+                      "imported": true,
+                      "source": "board minutes"
+           }
+}

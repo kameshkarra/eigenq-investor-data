@@ -1,0 +1,55 @@
+{
+        "v": 1,
+        "id": "20261220T071310Z-ruop4m",
+        "type": "vote.board",
+        "at": "2026-12-20T07:13:10Z",
+        "by": "kameshkarra",
+        "subject": {
+                "ticker": "GOOGL"
+        },
+        "supersedes": null,
+        "body": {
+                "ticker": "GOOGL",
+                "date": "2026-12-20",
+                "motion": "GOOGL meets the bar to add",
+                "kind": "add",
+                "of": 5,
+                "need": 4,
+                "starter": "",
+                "proposedStarter": "",
+                "votes": [
+                        {
+                                "who": "W",
+                                "vote": "doesnt",
+                                "reason": "Wonderful business, wrong price (−73%)."
+                        },
+                        {
+                                "who": "C",
+                                "vote": "doesnt",
+                                "reason": "The price is above the bull case."
+                        },
+                        {
+                                "who": "E",
+                                "vote": "doesnt",
+                                "reason": "No edge, and the AI cap is breached."
+                        },
+                        {
+                                "who": "H",
+                                "vote": "doesnt",
+                                "reason": "The asymmetry is poor and the capex verdict is still unknown."
+                        },
+                        {
+                                "who": "T",
+                                "vote": "doesnt",
+                                "reason": "Separately, he wants a hold/trim review."
+                        }
+                ],
+                "meets": 0,
+                "passed": false,
+                "price": null,
+                "priceDate": "",
+                "provisional": true,
+                "imported": true,
+                "source": "conversation 20261220T071310Z-u533co"
+        }
+}

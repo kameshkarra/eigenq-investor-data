@@ -1,0 +1,55 @@
+{
+        "v": 1,
+        "id": "20261220T065718Z-hcas3d",
+        "type": "vote.board",
+        "at": "2026-12-20T06:57:18Z",
+        "by": "kameshkarra",
+        "subject": {
+                "ticker": "SCHW"
+        },
+        "supersedes": null,
+        "body": {
+                "ticker": "SCHW",
+                "date": "2026-12-20",
+                "motion": "SCHW meets the bar for adding at $92.78",
+                "kind": "add",
+                "of": 5,
+                "need": 4,
+                "starter": "",
+                "proposedStarter": "",
+                "votes": [
+                        {
+                                "who": "W",
+                                "vote": "doesnt",
+                                "reason": "14.5% cushion vs 30% required."
+                        },
+                        {
+                                "who": "C",
+                                "vote": "doesnt",
+                                "reason": "Your job already gives you this industry exposure; the price doesn't pay for doubling it."
+                        },
+                        {
+                                "who": "E",
+                                "vote": "doesnt",
+                                "reason": "Provisional data; the edge is too small to size."
+                        },
+                        {
+                                "who": "H",
+                                "vote": "doesnt",
+                                "reason": "Optimism is rising; upside and downside are about even."
+                        },
+                        {
+                                "who": "T",
+                                "vote": "doesnt",
+                                "reason": "Asks whether to hold a single stock in your own industry at all."
+                        }
+                ],
+                "meets": 0,
+                "passed": false,
+                "price": 92.78,
+                "priceDate": "",
+                "provisional": true,
+                "imported": true,
+                "source": "conversation 20261220T065718Z-3sku62"
+        }
+}

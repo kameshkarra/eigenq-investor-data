@@ -1,0 +1,15 @@
+{
+ "v": 1,
+ "id": "20261221T170554Z-rrlier",
+ "type": "portfolio.watch.set",
+ "at": "2026-12-21T17:05:54Z",
+ "by": "kameshkarra",
+ "subject": {
+  "ticker": "RELX"
+ },
+ "supersedes": null,
+ "body": {
+  "why": "",
+  "added": "2026-12-21"
+ }
+}

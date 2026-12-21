@@ -1,7 +1,7 @@
 {
  "v": 1,
- "basis": "20261219T205600Z-wmx22n",
- "updated": "2026-12-19T20:56:05.236Z",
+ "basis": "20261221T170554Z-rrlier",
+ "updated": "2026-12-21T17:05:59.019Z",
  "holdings": [
   {
    "ticker": "JPM",
@@ -817,6 +817,11 @@
    "why": "",
    "added": "2026-12-19",
    "ticker": "CVX"
+  },
+  {
+   "why": "",
+   "added": "2026-12-21",
+   "ticker": "RELX"
   }
  ]
 }

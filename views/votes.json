@@ -404,7 +404,29 @@
      "record": "20261220T201513Z-vjyjpp"
     }
    ]
+  },
+  "RELX": {
+   "date": "2026-12-21",
+   "motion": "Meets the bar for a ≈2% starter position",
+   "kind": "starter",
+   "meets": 0,
+   "of": 5,
+   "passed": false,
+   "starter": "",
+   "record": "20261221T170905Z-2f7gta",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "motion": "Meets the bar for a ≈2% starter position",
+     "kind": "starter",
+     "meets": 0,
+     "of": 5,
+     "passed": false,
+     "starter": "",
+     "record": "20261221T170905Z-2f7gta"
+    }
+   ]
   }
  },
- "updated": "2026-12-21T00:20:00Z"
+ "updated": "2026-12-21T17:09:07.285Z"
 }

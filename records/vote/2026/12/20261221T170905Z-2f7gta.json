@@ -1,0 +1,52 @@
+{
+ "v": 1,
+ "id": "20261221T170905Z-2f7gta",
+ "type": "vote.board",
+ "at": "2026-12-21T17:09:05Z",
+ "by": "kameshkarra",
+ "subject": {
+  "ticker": "RELX"
+ },
+ "supersedes": null,
+ "body": {
+  "ticker": "RELX",
+  "date": "2026-12-21",
+  "motion": "Meets the bar for a ≈2% starter position",
+  "kind": "starter",
+  "of": 5,
+  "need": 4,
+  "starter": "",
+  "proposedStarter": "≈2%",
+  "votes": [
+   {
+    "who": "W",
+    "vote": "doesnt",
+    "reason": "Wonderful franchise, but corrected weighted value ≈$31.4 vs $41.52 = −32% margin vs ≥30% required"
+   },
+   {
+    "who": "C",
+    "vote": "doesnt",
+    "reason": "Draft valued a £21m capex line; real capex £525m (web) — no paying full price on a typo"
+   },
+   {
+    "who": "E",
+    "vote": "doesnt",
+    "reason": "Provisional: capex, FX and SBC unverified and each moves value >10%; no edge at −32%"
+   },
+   {
+    "who": "H",
+    "vote": "doesnt",
+    "reason": "Price needs ≈10.5% owner-earnings growth for a decade — the bull case is priced in"
+   },
+   {
+    "who": "T",
+    "vote": "doesnt",
+    "reason": "Sold it in Oct; re-buying above value is anchoring, and an index fund already owns it"
+   }
+  ],
+  "meets": 0,
+  "passed": false,
+  "price": 41.515,
+  "priceDate": "2026-12-21"
+ }
+}

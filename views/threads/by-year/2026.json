@@ -1,7 +1,16 @@
 {
  "v": 1,
- "basis": "20261222T045703Z-rbzqdz",
+ "basis": "20261222T185152Z-k2bgiz",
  "threads": [
+  {
+   "id": "20261222T185152Z-k2bgiz",
+   "ticker": "CDNS",
+   "title": "I just generated a new report on CDNS (my unshared draft). Review it as a board:",
+   "started": "2026-12-22",
+   "updated": "2026-12-22",
+   "turns": 1,
+   "summary": ""
+  },
   {
    "id": "20261222T045703Z-rbzqdz",
    "ticker": "BSX",

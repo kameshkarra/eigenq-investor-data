@@ -1,0 +1,57 @@
+{
+ "v": 1,
+ "id": "20261222T185152Z-uzl5zl",
+ "type": "thread.turn",
+ "at": "2026-12-22T18:51:52Z",
+ "by": "kameshkarra",
+ "subject": {
+  "thread": "20261222T185152Z-k2bgiz",
+  "ticker": "CDNS"
+ },
+ "supersedes": null,
+ "body": {
+  "turn": 1,
+  "question": "I just generated a new report on CDNS (my unshared draft). Review it as a board: check the numbers add up, whether the price is current, recompute the margin of safety from the bear, base and bull values, compare with our last shared report if there is one, and say whether it meets the bar and what would change your mind.",
+  "to": "",
+  "attachments": [],
+  "answer": "**Data check** (Ed)\n- **Price:** $283.11, intraday at 1:48 PM ET on Dec 22 (Tiingo/IEX). Finnhub shows $283.25 at the same time, so the two price providers agree. As an independent check, StockTitan had CDNS down 12.3% at 1:01 PM ET from the $322.41 Dec 21 close, which works out to about $283 (my calculation, not a quote). Other morning quotes ran $295.6 to $299.9 as the stock kept falling. So the price is current, but it's moving fast and should be re-pulled at the close.\n- **Filings:** the latest is the 10-Q filed Oct 28, 2026 (TTM to Sep 30).\n- **Figure status:** 10 figures are verified by two sources (all FY2025). 14 come only from the SEC filing (all TTM and balance-sheet figures), none conflict, and dividends paid are missing. Cadence isn't known to pay a dividend, so that's something to confirm, not a gap in the value.\n- **Failed check:** operating cash flow (cfo) rose 37% in FY2025, from $1.26B to $1.73B. A tax benefit from immediately expensing R&D (about $140M) was roughly cancelled out by a $140.6M DOJ/BIS export-control settlement (web, unverified), so most of the jump is still unexplained. If about $300M of TTM cfo turned out to be timing, owner earnings per share would fall about 25%. That's more than 10% of value, so **the conclusion is provisional** and nobody may vote \"meets the bar\".\n- **New fact the draft missed:** Cadence closed its purchase of Hexagon's design and engineering business on Feb 23, 2026 (web, unverified). The TTM revenue jump (+16%), the D&A jump (+69%) and the higher share count all include it.\n- **Arithmetic:** the draft's DCF values check out ($81.3 / $127.0 / $170.9). But it doesn't subtract net debt of $1.03B, about $3.74 a share. With that taken off the values are **$78 / $123 / $167**, and the weighted value is **$123** (the draft says $127; its own weights actually give $126.5).\n- **Margin of safety:** (123 − 283.11) ÷ 123 = **−130%**. The draft never stated a margin.\n- **Earlier reports:** there's no shared CDNS report to compare against.\n\n**Warren**\nThis is a wonderful business at the wrong price, and I agree with the draft's verdict. It's a near-duopoly whose software customers build their chip designs around, with about 29% operating margins. Those are owner-friendly economics. But we'd be paying $283 for $4.43 of owner earnings, a 1.6% yield, at a time when Treasuries pay more than double that. Even the bull case ($167) is 41% below the price. I'd also fix the moat section's story. Part of the growth from $5.30B to $6.13B was bought, not earned, so it isn't evidence of pricing power. EDA also sits outside the circle you've written down, which is financial-services operations and wealth technology. A great business we only half understand, at more than twice its value, is something to admire from a distance. Write down the zone and let the price come to it, or not.\n\n**Charlie**\nNo. Invert it: what loses money here? Paying 64 times owner earnings when stock pay is 8.9% of revenue and still climbing. The buybacks of $1.0B a year don't shrink the company. They just cover the shares handed out, partly to employees and partly as stock used for the Hexagon deal. And there was a $140M export-control settlement last year, which is exactly the area where Congress acted today. A 12% one-day drop doesn't make a 2.3× overvaluation cheap.\n\n**Ed**\nThis doesn't meet the bar, and the vote is provisional. Turning the valuation around: at a 10% discount rate the price needs about **23% a year** growth in owner earnings for ten years. That's well above our 16% bull case, and the TTM figures are flattered by an acquisition. I'd rate uncertainty high because of AI-linked demand, export controls, integration risk and rising stock pay. That means a 40% or larger margin, so the zone is **about $70–74**. The draft's $89–95 used the general 25–30% margin, which is too generous for this risk profile. Position size is moot anyway. Even with an edge, Kelly says zero when the expected return against value is −56%. Before any further work, the 10-K due in February must explain the cfo step-up.\n\n**Howard**\nThis doesn't meet the bar. The question to ask is what the price already assumes, and even after today's fall it assumes that an excellent business stays excellent and keeps growing faster for a decade. Today's drop was set off by the House export-control bill and a selloff across the sector. The bill targets AI chips and chipmaking equipment, not design software, so it doesn't change the long-term value much in either direction. The pendulum has swung a little, not to fear. For your portfolio, CDNS is AI exposure: its demand rides on AI chip design. Your AI bucket is about 31.5% against a 25% cap, and you already own TSM, ASML, NVDA and TXN. So even inside its zone, it would have to wait until the bucket is back under the cap.\n\n**Thaler**\nThis doesn't meet the bar, and here's the behavioural point. You're studying this for the first time on the day it fell 12%, and the $322 reference price makes $283 feel like a sale. That's anchoring at work. Your no-same-day-trade rule exists for exactly this afternoon. The bigger question is whether you need to pick an EDA stock at all. Your 401(k) index funds already own Cadence at a market weight, at no extra cost.\n\n**Board vote**\nMotion: meets the bar for a ≈2% starter at $283.11 (intraday Dec 22).\n- **W:** Doesn't. Wonderful business, wrong price; the margin is −130%.\n- **C:** Doesn't. 64 times owner earnings, with dilution covered by buybacks.\n- **E:** Doesn't (provisional). The cfo jump is unexplained and the price needs about 23% a year.\n- **H:** Doesn't. Still priced for perfection, and the AI bucket is over its cap.\n- **T:** Doesn't. Anchoring on a first-study day, and the rules block a same-day trade anyway.\n\n**Result: 0 of 5. It doesn't meet the bar (provisional).** The vote is recorded on your screen.\n\nWhat would change our minds:\n- A price at or below about $74, with the AI bucket under 25%.\n- The 10-K explaining the cfo step-up as durable.\n- Organic growth (excluding Hexagon) and owner earnings per share that make 15%+ a year look like the base case, not the bull case.\n\nThesis-break triggers:\n- Owner earnings per share stall, or the cfo increase reverses.\n- Stock pay grows faster than revenue.\n- Export controls extend to EDA software or China sales.\n- The duopoly's pricing erodes.\n\nKPIs to watch:\n- Owner earnings per share against $4.43\n- Organic revenue growth excluding Hexagon\n- Stock pay as a share of revenue (8.9%) and the diluted share count (275.3M)\n- Backlog (remaining performance obligations) and China revenue mix\n- Net debt\n\n**Review date:** after Q4 results and the FY2026 10-K, around late February 2027.\n\nI've proposed a revised report for you to look at. It subtracts net debt, states the −130% margin, moves the zone to about $70–74, separates the Hexagon acquisition's effect from organic growth, adds the reverse DCF and today's news, and drops the duplicate source. Nothing is saved unless you use it as your draft.\n\n**Panel takeaway**\n- The draft's verdict holds, but its zone was too high and it treated bought growth as organic. The corrected weighted value is about $123 against $283, so it's a \"wait\": add CDNS to the watchlist as \"wonderful, wrong price\" at about $70–74.\n- Today's 12% drop is news about the sector, not proof of a bargain, and it's AI exposure your cap doesn't have room for.\n- Question for you: should the watchlist entry carry the $70–74 zone and the condition that the AI bucket is under 25%, so a future dip can't tempt you without both being met?",
+  "steps": [
+   "Getting the latest CDNS price",
+   "Getting verified figures for CDNS",
+   "Listing CDNS reports",
+   "Searching the web: Cadence Design Systems CDNS share price today December 22 20",
+   "Searching the web: Cadence Design Systems Dec 22 2026 stock drop reason Synopsy",
+   "Recording the board vote on CDNS",
+   "Drafting a revised CDNS report"
+  ],
+  "deep": true,
+  "votes": [
+   {
+    "ticker": "CDNS",
+    "meets": 0,
+    "passed": false
+   }
+  ],
+  "revisions": [
+   {
+    "ticker": "CDNS",
+    "base": "draft",
+    "revises": "",
+    "changes": [
+     "Subtracted net debt (USD 1.03B ≈ $3.74/share) from DCF values: bear $81→$78, base $127→$123, bull $171→$167; weighted $126.5→$123",
+     "Margin of safety stated explicitly: (123 − 283.11) ÷ 123 ≈ −130% (draft gave only price/value)",
+     "Uncertainty rated high (AI-linked demand, export controls, acquisition integration, rising stock pay): required margin ≥40%, so the zone moves from $89–95 to ≈ $70–74",
+     "Flagged that TTM revenue, D&A (+69%) and share count include the Hexagon D&E acquisition closed Feb 23, 2026 (web, unverified): TTM growth is not organic",
+     "Partly explained the failed cfo check: FY2025 cfo $1.73B vs $1.26B in FY2024; R&D tax expensing (~$140M) roughly offset by $140.6M DOJ/BIS settlement (web, unverified); the rest remains open, so the conclusion is provisional",
+     "Added reverse DCF: the price needs about 23% a year owner-earnings growth for 10 years at a 10% discount",
+     "Added the Dec 22 context: −12% intraday on the House export-control bill and a sector selloff; no Cadence-specific news found",
+     "Noted CDNS counts in the AI bucket (≈31.5% vs 25% cap) and overlaps semis already held (TSM, ASML, NVDA, TXN)",
+     "Dividends: Cadence is not known to pay one; marked as to-confirm rather than a data gap",
+     "Removed the duplicate source; added the news and acquisition sources"
+    ],
+    "value": 123,
+    "used": false
+   }
+  ]
+ }
+}

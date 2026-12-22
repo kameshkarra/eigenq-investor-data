@@ -1,7 +1,7 @@
 {
  "v": 1,
- "basis": "20261222T050324Z-l6upiv",
- "updated": "2026-12-22T05:03:28.597Z",
+ "basis": "20261222T184827Z-t52dal",
+ "updated": "2026-12-22T18:48:33.080Z",
  "holdings": [
   {
    "ticker": "JPM",
@@ -837,6 +837,11 @@
    "why": "",
    "added": "2026-12-22",
    "ticker": "ADBE"
+  },
+  {
+   "why": "",
+   "added": "2026-12-22",
+   "ticker": "CDNS"
   }
  ]
 }

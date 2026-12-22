@@ -1,0 +1,52 @@
+{
+ "v": 1,
+ "id": "20261222T185121Z-w7xapt",
+ "type": "vote.board",
+ "at": "2026-12-22T18:51:21Z",
+ "by": "kameshkarra",
+ "subject": {
+  "ticker": "CDNS"
+ },
+ "supersedes": null,
+ "body": {
+  "ticker": "CDNS",
+  "date": "2026-12-22",
+  "motion": "Meets the bar for a ≈2% starter position",
+  "kind": "starter",
+  "of": 5,
+  "need": 4,
+  "starter": "",
+  "proposedStarter": "≈2%",
+  "votes": [
+   {
+    "who": "W",
+    "vote": "doesnt",
+    "reason": "Wonderful business, wrong price: $283 vs ≈$123 weighted value, −130% margin"
+   },
+   {
+    "who": "C",
+    "vote": "doesnt",
+    "reason": "Paying 64x owner earnings with rising stock pay is the easy way to look smart and lose money"
+   },
+   {
+    "who": "E",
+    "vote": "doesnt",
+    "reason": "Provisional: cfo jump unexplained; price needs ~23%/yr for 10 years; no measurable edge"
+   },
+   {
+    "who": "H",
+    "vote": "doesnt",
+    "reason": "A 12% drop from $322 is still priced for perfection; AI bucket is over its 25% cap"
+   },
+   {
+    "who": "T",
+    "vote": "doesnt",
+    "reason": "First-study day after a sharp drop is classic anchoring; rules forbid a same-day trade anyway"
+   }
+  ],
+  "meets": 0,
+  "passed": false,
+  "price": 283.11,
+  "priceDate": "2026-12-22"
+ }
+}

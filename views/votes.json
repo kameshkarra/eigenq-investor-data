@@ -470,7 +470,29 @@
      "record": "20261222T045631Z-v7udhz"
     }
    ]
+  },
+  "CDNS": {
+   "date": "2026-12-22",
+   "motion": "Meets the bar for a ≈2% starter position",
+   "kind": "starter",
+   "meets": 0,
+   "of": 5,
+   "passed": false,
+   "starter": "",
+   "record": "20261222T185121Z-w7xapt",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "motion": "Meets the bar for a ≈2% starter position",
+     "kind": "starter",
+     "meets": 0,
+     "of": 5,
+     "passed": false,
+     "starter": "",
+     "record": "20261222T185121Z-w7xapt"
+    }
+   ]
   }
  },
- "updated": "2026-12-22T04:56:33.289Z"
+ "updated": "2026-12-22T18:51:22.718Z"
 }

@@ -1,0 +1,15 @@
+{
+ "v": 1,
+ "id": "20261222T185201Z-p7ovvp",
+ "type": "thread.summary",
+ "at": "2026-12-22T18:52:01Z",
+ "by": "kameshkarra",
+ "subject": {
+  "thread": "20261222T185152Z-k2bgiz",
+  "ticker": "CDNS"
+ },
+ "supersedes": null,
+ "body": {
+  "summary": "You asked the board to check the CDNS draft's numbers, price and margin of safety, and whether it meets your bar. The board voted 0 of 5 against a ≈2% starter at $283.11 (intraday Dec 22), so it does not meet the bar, provisionally, because the operating cash flow jump is unexplained. Corrected values are $78 / $123 / $167 after net debt, giving a −130% margin of safety and a watch zone of about $70–74, with review after the FY2026 10-K around late February 2027. Open question: should the watchlist entry require both the $70–74 zone and the AI bucket being under 25%?"
+ }
+}

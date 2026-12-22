@@ -1,0 +1,15 @@
+{
+ "v": 1,
+ "id": "20261222T185906Z-rwmjws",
+ "type": "thread.summary",
+ "at": "2026-12-22T18:59:06Z",
+ "by": "kameshkarra",
+ "subject": {
+  "thread": "20261222T185859Z-2dt42p",
+  "ticker": "ADBE"
+ },
+ "supersedes": null,
+ "body": {
+  "summary": "The owner asked whether the board should approve a ≈2% starter position in Adobe (ADBE) at $205.09 (intraday, Dec 22, 2026). The board voted 1 of 5 to meet the bar, so it does not, with a revised weighted value of $314 (bear $169, base $325, bull $438), a 34.7% margin of safety against a 40% hurdle, and a proposed zone of $176–188. Open questions: whether to wait for the FY2026 10-K (expected mid-January 2027) and Q1 FY2027 results (mid-March 2027), and whether to treat Adobe and Intuit as one software-vs-AI position capped at about 5%."
+ }
+}

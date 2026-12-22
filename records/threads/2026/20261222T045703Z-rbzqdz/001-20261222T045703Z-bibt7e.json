@@ -1,0 +1,60 @@
+{
+ "v": 1,
+ "id": "20261222T045703Z-bibt7e",
+ "type": "thread.turn",
+ "at": "2026-12-22T04:57:03Z",
+ "by": "kameshkarra",
+ "subject": {
+  "thread": "20261222T045703Z-rbzqdz",
+  "ticker": "BSX"
+ },
+ "supersedes": null,
+ "body": {
+  "turn": 1,
+  "question": "I just generated a new report on BSX (my unshared draft). Review it as a board: check the numbers add up, whether the price is current, recompute the margin of safety from the bear, base and bull values, compare with our last shared report if there is one, and say whether it meets the bar and what would change your mind.",
+  "to": "",
+  "attachments": [],
+  "answer": "**Data check**\n\n**Price.** $45.54 at the Dec 21 close (4:00 PM ET). Tiingo and Finnhub agree, so the draft's price is current. My web search couldn't find a Dec 21 close, but it did find $45.78 intraday at 3:00 PM ET that day and a $45.01 close on Dec 18. Both fit the $45.54 figure.\n\n**Latest filing.** The Q3 10-Q, filed Nov 2, 2026, covering the twelve months to Sep 2026.\n\n**Data quality.**\n- 8 figures are confirmed by two sources and 17 come only from the SEC filings.\n- One conflict: FY2025 diluted EPS. The SEC's $1.94 checks out ($2.90B ÷ 1.49B shares), so I reject Finnhub's $1.00. Our valuation doesn't use EPS anyway.\n- Three checks failed: FY2025 operating income rose 39%, net income 56% and operating cash flow 32%, and the data doesn't explain why.\n\n**The draft's arithmetic is right.**\n- Owner earnings: $4.23B operating cash flow − $0.903B capex − $0.313B stock pay = $3.02B, or $2.08 per share.\n- I re-ran the DCF and got $30.6, $41.1 and $51.4, so the bear, base and bull values hold.\n- Weighted value: $41. Margin of safety: (41 − 45.54) ÷ 41 = **−11.1%**.\n\n**What the draft gets wrong or leaves out:**\n- **Debt.** The debt figure is from 2018 ($4.81B). The web puts total debt at Sep 30 near $11.95B (unverified). Adding the ≈$7.7B of notes issued Dec 1 gives about $19.6B (my estimate).\n- **Penumbra.** The draft misses the pending $14.5B Penumbra purchase (about 27% paid in stock). I estimate it adds roughly 6% more shares.\n- **2026 problems.** It also misses two guidance cuts, a Q4 forecast of −1% to −3% organic sales, Watchman sales down 6% and the heart-rhythm business (Farapulse) down 8% (all from the web, unverified).\n\nTogether the debt and the deal could move value by more than 10%, so **this is provisional and nobody can vote \"meets the bar\"**. We have no earlier shared BSX report or past thread to compare with.\n\n**Warren**\n\nThis is a good business going through a bad year, not a bad business. Doctors don't switch catheters easily, and margins held near 18.7%. But the draft reads like a calm year, and 2026 wasn't one: two key franchises shrank in Q3 on competition, and management is buying Penumbra with about $11B of cash and new debt in the middle of it. I'd cut the base case from 7% to 6% growth. That gives values of $31, $38 and $51, a weighted value of about $39.5 and a margin of safety of **−15.3%**. We'd be paying about 22 times owner earnings for a franchise whose moat is being tested this quarter. That's a wonderful-business-maybe at the wrong price. I'd also like to read Q3 and Q4 management commentary before judging their candor.\n\n**Charlie**\n\nInversion: how do you lose money here? Here's how:\n- A rival's ablation catheter keeps taking share.\n- Watchman procedures keep falling.\n- Management \"fixes\" the problem by buying growth with debt.\n\nThat's three bad things at once, and you'd be paying a premium for them. The $2B of buybacks were done at roughly twice today's price. Draw your own conclusions. Too many moving parts and no discount. Pass.\n\n**Ed**\n\nMy numbers:\n- **What the price assumes.** Reverse DCF: $45.54 needs about 8.4% owner-earnings growth a year for ten years. Sales are guided to about 4% organic growth for 2026 and a decline in Q4.\n- **Uncertainty.** Competition plus a big deal plus a cyber incident makes this **high** uncertainty, so we need a 40% margin. The draft's 25–30% is too thin.\n- **Buy zone.** 40% off $39.5 gives about $23.7, so the zone is about **$22–24**, not $29–31.\n- **Penumbra.** Not modelled. About 6% dilution and the extra interest probably cost about 3–6% of value per share, before whatever cash Penumbra itself produces. That's why my vote is provisional.\n- **Sizing.** With an edge that may be negative, a Kelly-style calculation says zero.\n\n**Howard**\n\nSecond-level thinking: everyone knows BSX is down 53%. What matters is whether the price now assumes too little. It doesn't. $45.54 still assumes a return to high-single-digit growth, and today's facts point the other way. This isn't a medical-device downturn that will pass. It's a fight over specific products, and those can be lost for good. The mood is gloomy but not desperate yet. For the odds to be on our side, I'd want either a price near the $20s or proof that heart-rhythm and Watchman sales have stopped shrinking.\n\n**Thaler**\n\nI dissent on the question we're asking, not on the vote. You sold BSX out of your HSA in October, and it sits on your watchlist as \"de-rated quality medtech.\" That's two traps. Once you owned it, \"it's halved, so it's cheap\" feels true, and the old price becomes an anchor. And a \"quality\" label makes a business feel safe after it has stopped acting that way. Apply your three hurdles: is this better than a low-cost index fund at −15%? No. Whatever you decide, don't act today, because you're studying it today.\n\n**Board vote**\n\nMotion: BSX meets the bar for a ≈2% starter at $45.54 (Dec 21 close).\n\n| Director | Vote | Reason |\n|---|---|---|\n| W | Doesn't | Good franchise under strain; the price is about 15% above value |\n| C | Doesn't | Too many moving parts and no discount |\n| E | Doesn't (provisional) | Debt and post-deal share count unverified; margin −15% against 40% required |\n| H | Doesn't | The price still assumes a recovery; no asymmetry |\n| T | Doesn't | Anchoring risk; an index fund clears the hurdle better |\n\n**Result: 0 of 5, doesn't meet the bar (provisional).**\n\nWhat would break the thesis:\n- Heart-rhythm and Watchman sales both still shrinking in Q2 2027.\n- Organic growth below 3% for FY2027.\n- Owner earnings below about $1.90 a share after the Penumbra deal, or more debt-funded deals.\n- The FY2025 profit jump turns out to be accounting, not real operating gains.\n\nKPIs to watch:\n- Organic growth back to 6% or more for two quarters.\n- Heart-rhythm (Farapulse) and Watchman growth turning positive.\n- Owner earnings per share after the Penumbra deal.\n- Net debt to EBITDA after the deal closes.\n- Diluted share count (1.45B now, about 1.53B after the deal, est.).\n\nReview date: after Q4 2026 results and the FY2026 10-K (early Feb 2027), and again after the Penumbra deal closes.\n\nWhat would change our minds:\n- A price around $22–24 with debt figures confirmed, or\n- Two quarters of organic growth at 6% or more, with Penumbra-inclusive owner earnings of $2.30 a share or more. That would lift the value enough to move the zone toward the high $20s.\n\n**Panel takeaway**\n- The draft's arithmetic is right, but its information is out of date: a 2018 debt figure, and no mention of the 2026 guidance cuts, the shrinking franchises or the $14.5B Penumbra deal. I've proposed a revised report: weighted value ≈ $39.5, margin of safety −15.3%, zone ≈ $22–24, verdict \"good business, wrong price; wait\". It isn't saved; you decide whether to use it as your draft. The vote is recorded on your screen. Nothing has been proposed for your memory, since you haven't stated a decision.\n- A stock that has halved is only cheap if the value hasn't fallen too (the Lennar lesson again).\n- **Question for you:** do you want to write the $22–24 zone and the thesis breaks into your plans now, before Q4 results arrive, so the February numbers are judged against rules you set in advance?",
+  "steps": [
+   "Getting the latest BSX price",
+   "Searching the web: Boston Scientific BSX latest share price and recent news Dec",
+   "Getting verified figures for BSX",
+   "Reading the BSX report",
+   "Looking through past conversations",
+   "Searching the web: Why has Boston Scientific stock fallen in 2026? Q3 2026 resu",
+   "Searching the web: Boston Scientific total debt September 30 2026 10-Q, and pro",
+   "Recording the board vote on BSX",
+   "Drafting a revised BSX report"
+  ],
+  "deep": true,
+  "votes": [
+   {
+    "ticker": "BSX",
+    "meets": 0,
+    "passed": false
+   }
+  ],
+  "revisions": [
+   {
+    "ticker": "BSX",
+    "base": "draft",
+    "revises": "",
+    "changes": [
+     "Added the 2026 facts the draft missed (web, unverified): two guidance cuts, Q3 organic +1.5%, Q4 organic guide −1% to −3%, Watchman −6%, electrophysiology −8%, cyber incident, stock −53% YTD.",
+     "Replaced the stale 2018 debt figure ($4.81B debt / $4.20B net debt) with ≈$11.95B total debt at Sep 30, 2026 (web, unverified) and ≈$19.6B est. after the Dec 1 notes (≈$7.7B).",
+     "Added the pending $14.5B Penumbra deal (≈73% cash / 27% stock, close early 2027): est. ≈6% share dilution and guided $0.06–0.08 adjusted EPS dilution; not modelled, so the value is provisional.",
+     "Base case growth cut from 7% to 6% given shrinking Watchman and EP franchises and new 2027 competition; base value $41 → $38.",
+     "Weighted value recomputed: $31×25% + $38×50% + $51×25% = $39.5 (was $41).",
+     "Margin of safety stated explicitly: (39.5 − 45.54) ÷ 39.5 = −15.3% (draft's $41 gives −11.1%).",
+     "Uncertainty raised to high → 40% required margin; buy zone moved from $29–31 to ≈$22–24.",
+     "Resolved the EPS conflict: SEC $1.94 = $2.90B ÷ 1.49B diluted shares; Finnhub $1.00 rejected. It does not affect the owner-earnings DCF.",
+     "Tenets: rational management Unknown → Mixed (a $14.5B leveraged deal during franchise stress); ROE Pass → Mixed (13.7% is under 15% and leverage is rising); completed the truncated scorecard.",
+     "Verdict changed from 'Worth deeper work' to 'Good business, wrong price — high uncertainty; wait'.",
+     "Rewrote the thesis breaks and KPIs around EP and Watchman trends, Penumbra and leverage; removed the duplicate source and added news sources."
+    ],
+    "value": 40,
+    "used": false
+   }
+  ]
+ }
+}

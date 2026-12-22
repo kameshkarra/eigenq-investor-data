@@ -1,7 +1,7 @@
 {
  "v": 1,
- "basis": "20261221T202922Z-6knl2q",
- "updated": "2026-12-21T20:29:26.957Z",
+ "basis": "20261222T043858Z-6iqpsk",
+ "updated": "2026-12-22T04:39:03.023Z",
  "holdings": [
   {
    "ticker": "JPM",
@@ -827,6 +827,11 @@
    "why": "",
    "added": "2026-12-21",
    "ticker": "BKNG"
+  },
+  {
+   "why": "",
+   "added": "2026-12-21",
+   "ticker": "CRM"
   }
  ]
 }

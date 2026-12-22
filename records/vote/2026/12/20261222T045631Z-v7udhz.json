@@ -1,0 +1,52 @@
+{
+ "v": 1,
+ "id": "20261222T045631Z-v7udhz",
+ "type": "vote.board",
+ "at": "2026-12-22T04:56:31Z",
+ "by": "kameshkarra",
+ "subject": {
+  "ticker": "BSX"
+ },
+ "supersedes": null,
+ "body": {
+  "ticker": "BSX",
+  "date": "2026-12-21",
+  "motion": "Meets the bar for a ≈2% starter position at $45.54",
+  "kind": "starter",
+  "of": 5,
+  "need": 4,
+  "starter": "",
+  "proposedStarter": "≈2%",
+  "votes": [
+   {
+    "who": "W",
+    "vote": "doesnt",
+    "reason": "Good franchise under strain; price is ~15% above a ~$39.5 weighted value"
+   },
+   {
+    "who": "C",
+    "vote": "doesnt",
+    "reason": "Two franchises shrinking plus a $14.5B debt-funded deal: too many moving parts at no discount"
+   },
+   {
+    "who": "E",
+    "vote": "doesnt",
+    "reason": "Provisional: debt and post-deal share count unverified; margin of safety −15% against the 40% required"
+   },
+   {
+    "who": "H",
+    "vote": "doesnt",
+    "reason": "Price still assumes ~8.4% growth for a decade while Q4 is guided to decline; no asymmetry yet"
+   },
+   {
+    "who": "T",
+    "vote": "doesnt",
+    "reason": "Former HSA holding, down 53%: anchoring risk; an index fund beats this at this price"
+   }
+  ],
+  "meets": 0,
+  "passed": false,
+  "price": 45.54,
+  "priceDate": "2026-12-21"
+ }
+}

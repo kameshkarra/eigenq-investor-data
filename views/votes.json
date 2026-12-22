@@ -448,7 +448,29 @@
      "record": "20261222T045347Z-knqdyf"
     }
    ]
+  },
+  "BSX": {
+   "date": "2026-12-21",
+   "motion": "Meets the bar for a ≈2% starter position at $45.54",
+   "kind": "starter",
+   "meets": 0,
+   "of": 5,
+   "passed": false,
+   "starter": "",
+   "record": "20261222T045631Z-v7udhz",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "motion": "Meets the bar for a ≈2% starter position at $45.54",
+     "kind": "starter",
+     "meets": 0,
+     "of": 5,
+     "passed": false,
+     "starter": "",
+     "record": "20261222T045631Z-v7udhz"
+    }
+   ]
   }
  },
- "updated": "2026-12-22T04:53:48.800Z"
+ "updated": "2026-12-22T04:56:33.289Z"
 }

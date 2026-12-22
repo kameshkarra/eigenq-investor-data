@@ -1,0 +1,52 @@
+{
+ "v": 1,
+ "id": "20261222T185830Z-bwkldw",
+ "type": "vote.board",
+ "at": "2026-12-22T18:58:30Z",
+ "by": "kameshkarra",
+ "subject": {
+  "ticker": "ADBE"
+ },
+ "supersedes": null,
+ "body": {
+  "ticker": "ADBE",
+  "date": "2026-12-22",
+  "motion": "Meets the bar for a ≈2% starter position at $205.09",
+  "kind": "starter",
+  "of": 5,
+  "need": 4,
+  "starter": "",
+  "proposedStarter": "≈2%",
+  "votes": [
+   {
+    "who": "W",
+    "vote": "doesnt",
+    "reason": "Fine business, but a 35% margin of safety is below the 40% required for high uncertainty; wait for ≤ ≈$188"
+   },
+   {
+    "who": "C",
+    "vote": "doesnt",
+    "reason": "Core Creativity revenue guided flat; the report's base case counted buybacks twice"
+   },
+   {
+    "who": "E",
+    "vote": "doesnt",
+    "reason": "Margin of safety 34.7% vs 40% required; weighted value swings about $100 per share on the growth input"
+   },
+   {
+    "who": "H",
+    "vote": "meets",
+    "reason": "The price implies owner earnings falling about 2.6% a year for 10 years; pessimism is already priced in; he treats uncertainty as medium"
+   },
+   {
+    "who": "T",
+    "vote": "doesnt",
+    "reason": "Same software-versus-AI bet as INTU, competing for the same January IRA cash"
+   }
+  ],
+  "meets": 1,
+  "passed": false,
+  "price": 205.09,
+  "priceDate": "2026-12-22"
+ }
+}

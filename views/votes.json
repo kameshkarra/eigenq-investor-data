@@ -426,7 +426,29 @@
      "record": "20261221T170905Z-2f7gta"
     }
    ]
+  },
+  "TEL": {
+   "date": "2026-12-21",
+   "motion": "Meets the bar for a ≈2% starter position",
+   "kind": "starter",
+   "meets": 0,
+   "of": 5,
+   "passed": false,
+   "starter": "",
+   "record": "20261222T045347Z-knqdyf",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "motion": "Meets the bar for a ≈2% starter position",
+     "kind": "starter",
+     "meets": 0,
+     "of": 5,
+     "passed": false,
+     "starter": "",
+     "record": "20261222T045347Z-knqdyf"
+    }
+   ]
   }
  },
- "updated": "2026-12-21T17:09:07.285Z"
+ "updated": "2026-12-22T04:53:48.800Z"
 }

@@ -1,0 +1,52 @@
+{
+ "v": 1,
+ "id": "20261222T045347Z-knqdyf",
+ "type": "vote.board",
+ "at": "2026-12-22T04:53:47Z",
+ "by": "kameshkarra",
+ "subject": {
+  "ticker": "TEL"
+ },
+ "supersedes": null,
+ "body": {
+  "ticker": "TEL",
+  "date": "2026-12-21",
+  "motion": "Meets the bar for a ≈2% starter position",
+  "kind": "starter",
+  "of": 5,
+  "need": 4,
+  "starter": "",
+  "proposedStarter": "≈2%",
+  "votes": [
+   {
+    "who": "W",
+    "vote": "doesnt",
+    "reason": "Good business, wrong price: ≈0% margin on peak-year owner earnings, ≈−10% on mid-cycle est."
+   },
+   {
+    "who": "C",
+    "vote": "doesnt",
+    "reason": "AI-linked (data networks ≈16% of sales, +43% organic) while the AI bucket is over its cap; rule blocks it."
+   },
+   {
+    "who": "E",
+    "vote": "doesnt",
+    "reason": "Edge ≈ 0 at the price, so Kelly size ≈ 0; needs ≥30% cyclical margin, ceiling ≈ $138."
+   },
+   {
+    "who": "H",
+    "vote": "doesnt",
+    "reason": "Record orders and margins priced as permanent; asymmetry poor (≈−35% to multiple-and-cycle vs ≈+13% to bull)."
+   },
+   {
+    "who": "T",
+    "vote": "doesnt",
+    "reason": "Adds more of the same chip/AI-capex cycle the portfolio and 401(k) already own; index fund is the better default."
+   }
+  ],
+  "meets": 0,
+  "passed": false,
+  "price": 217.94,
+  "priceDate": "2026-12-21"
+ }
+}

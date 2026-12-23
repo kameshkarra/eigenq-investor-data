@@ -10,12 +10,12 @@
  "supersedes": null,
  "body": {
   "date": "2026-12-23",
-  "kind": "intraday",
-  "total": 344436.16,
+  "kind": "close",
+  "total": 344441.35,
   "byAccount": {
    "Self-Directed …8282": 52.63,
    "Stock Plan …9663": 46428.59,
-   "Tortoise IRA …9424": 38984.49,
+   "Tortoise IRA …9424": 38989.68,
    "IRA …9687": 3257.04,
    "Fidelity HSA …8145": 13975.71,
    "Empower 401(k) …3850": 241737.7
@@ -45,7 +45,6 @@
    "COP",
    "OXY",
    "SCHW",
-   "ENB",
    "BDX"
   ],
   "holdings": [
@@ -442,16 +441,16 @@
    {
     "ticker": "ENB",
     "shares": 10.69433,
-    "price": 48.48,
-    "priceDate": "2026-12-22",
+    "price": 48.965,
+    "priceDate": "2026-12-23",
     "source": "market data",
-    "value": 518.46,
+    "value": 523.65,
     "accounts": [
      {
       "account": "9424",
       "name": "Tortoise IRA",
       "shares": 10.69433,
-      "value": 518.46
+      "value": 523.65
      }
     ]
    },

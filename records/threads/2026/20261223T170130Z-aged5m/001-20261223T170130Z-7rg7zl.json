@@ -1,0 +1,58 @@
+{
+ "v": 1,
+ "id": "20261223T170130Z-7rg7zl",
+ "type": "thread.turn",
+ "at": "2026-12-23T17:01:30Z",
+ "by": "kameshkarra",
+ "subject": {
+  "thread": "20261223T170130Z-aged5m",
+  "ticker": "INTU"
+ },
+ "supersedes": null,
+ "body": {
+  "turn": 1,
+  "question": "Review the latest shared report on INTU as a board: check the numbers add up, whether the price is current, recompute the margin of safety from the bear, base and bull values, compare with what has changed since it was written, and say whether it meets the bar and what would change your mind. If the report has errors or its analysis should change, call propose_report_revision with the complete corrected report (base \"latest\") and the list of changes, so I can use it.",
+  "to": "",
+  "attachments": [],
+  "answer": "**Data check** (Ed)\n- **Price:** $276.16, intraday on Dec 23 at 11:55 AM ET. Tiingo and Finnhub agree to within $0.11. The web couldn't give me a timestamped quote for today. It did show a recent close of about $278.02 (Yahoo, undated, probably Dec 22) and a Dec 18 close of $277.76. The report's $277.45 was an intraday price from Dec 18, so it is five days old. The price has barely moved, but I've updated it anyway.\n- **Filings:** the latest are the 10-Q for Q1 FY27 (quarter to Oct 31, filed Nov 19) and the proxy (Nov 25). No news from the company since Dec 14 (the TurboTax/Chime free-filing deal).\n- **How well the figures are checked:** 10 are verified by two sources, 14 come only from the SEC filing with no second reading, none conflict, and depreciation and amortisation (D&A) is missing. **One check failed:** cash from operations rose 42% in FY26 ($6.21B to $8.84B). I found the cause in the 10-K. A 2025 tax law, the One Big Beautiful Bill Act, let Intuit deduct R&D costs immediately again, and Intuit chose to also deduct the backlog of past R&D costs it had been spreading over several years. That cut its cash taxes, much of it one-off. Intuit expects to pay about $2B of income tax in FY27.\n- **Report arithmetic:** the discounted cash flow cases do reproduce: $310 / $558 / $751, weighted $544. But they rest on owner earnings of $26.2 a share, which include that tax windfall, and they leave out net debt of $2.88B (about $10.75 a share).\n- **My estimate:** normalised owner earnings of about **$21 a share** (est.). Method: last-12-months net income of $4.82B, plus estimated D&A of about $0.9B, minus capex.\n- **Corrected values:** bear **$238**, base **$437**, bull **$591**, weighted **$426**.\n- **Margin of safety:** (426 − 276.16) ÷ 426 = **35.2%**. The report said 49%.\n- **Gate:** the owner-earnings figure moves value by more than 10% and isn't verified. **The conclusion is provisional, and no director may vote \"meets the bar\".**\n\n**Warren**\nThis is still a business I'd like to own: sticky QuickBooks books, 28% operating margins, and growth of 9–12% while the stock fell 58%. But the report paid for a year when the tax collector took a holiday. Strip that out and subtract the debt, and the value is about $426, not $544. The report's $381–408 \"buy zone\" was simply wrong. It sat above the value your Dec 14 plan supports.\n\nWhat's new since Dec 14 is a fact, not an opinion: the cash flow was flattered by taxes. The good news is that $426 is close to the $409 the board used on Dec 14, so the plan wasn't built on the error. At $276 you'd get about a 35% discount. That's decent, but this franchise faces a real AI question. I'd want 40% and the cash-tax numbers in hand. I'm abstaining for now.\n\n**Charlie**\nInvert it. How do careful people lose money here? They capitalise a one-off tax refund at 10–20 times. The report almost did exactly that.\n\nSecond point. Over the last twelve months, buybacks plus dividends came to $7.4B against roughly $5.6B of real owner earnings. Some of that buyback was paid for with the windfall and the cash pile. That's fine once. It's not a habit to admire. Don't buy a windfall. I vote no until the tax lines are confirmed.\n\n**Ed**\nSensitivity is the whole story here:\n- At $18 a share of owner earnings, value is about $363 and the margin about 24%.\n- At $21, it's $426 and 35%.\n- At $24, it's $488 and 43%.\n\nSo the answer turns on one unverified input, and the range straddles the 40% hurdle. That's not an edge yet. It's a coin you haven't looked at.\n\nIf verified owner earnings come in at about $23 a share or more, the stock clears at today's price. If not, the ceiling is about $256. Sizing at 2% is sensible either way, since this is a high-uncertainty name and you'd want half-Kelly or less. Booking (2.8%) plus Intuit (2%) is 4.8%, inside your ~5% cap for the two together. I abstain under my own data rule.\n\n**Howard**\nWhat does the price assume? At $276 the market is pricing in roughly 2–3% a year of owner-earnings growth (est.). That's pessimistic for a company guiding 9–10% revenue growth, and sentiment is clearly near an extreme (\"worst year since the IPO\"). That's the attractive part.\n\nBut the price is still 16% above our bear case. And the FY27 tax bill of about $2B, mostly in the second half, will make reported free cash flow look worse just as the 2027 tax season tests the AI story. Second-level thinking says the next headline may be \"FCF falls\". If the business is fine, that's a better entry point. I'd want the asymmetry at $256 or below. I vote no.\n\n**Thaler**\nI dissent on how the decision is being framed. The $258–277 zone from Dec 14 has become an anchor. Now the price sits at the top of it, and the urge is to \"complete the plan\". Notice also that the inflated $544 made $276 feel like a bargain. That's what anchoring does.\n\nYou also hold Adobe in the same mental bucket: software threatened by AI. Your own Dec 14 dissent was \"wait one quarter\". The January IRA cash doesn't exist yet, the Q2 report arrives in late February, and waiting costs little. If you can't stomach waiting, a low-cost index fund is the default hurdle this still has to beat. I vote no.\n\n**Board vote**\nMotion: the planned ≈2% starter meets the bar at $276.16.\n\n| Director | Vote | Reason |\n|---|---|---|\n| W | Abstain (provisional) | Fine franchise, but 35% vs 40% needed, and taxes unverified |\n| C | Doesn't | Won't buy a windfall |\n| E | Abstain | The data gate blocks a \"meets\" vote |\n| H | Doesn't | Price is above the bear case; ceiling about $256 |\n| T | Doesn't | Anchoring on the old zone; wait one quarter |\n\n**0 of 5. The motion doesn't meet the bar (provisional).** The vote is recorded on your screen.\n\nWhat would change our minds:\n- the 10-K/10-Q tax notes show normalised owner earnings of about $23 a share or more, or\n- the price is at or below about $256 (zone about $240–256), or\n- Q2 FY27 (late Feb 2027) shows small-business (GBS) growth of 10% or more with the cash-tax drag as guided.\n\nThesis breaks (from Dec 14, plus one new):\n- TurboTax online units down 5% or worse, with lower revenue per return, in the 2027 season\n- QuickBooks Online customers shrinking for two quarters\n- an acquisition over about $2B\n- **new:** normalised owner earnings below about $18 a share\n\nKPIs to watch:\n- GBS and Online Ecosystem growth\n- normalised owner earnings per share\n- FY27 cash taxes against the ~$2B guide\n- net share count change against about $2B a year of stock pay\n- TurboTax units and revenue per return\n\n**Review:** Q2 FY27 results (late Feb 2027), then the TurboTax season (~May 2027).\n\n**Panel takeaway**\n- The report's arithmetic checks out, but what went into it didn't: there was a one-off tax windfall in the base and net debt was left out. Corrected weighted value is about $426 and the margin of safety 35.2%, against 40% needed. I've proposed a revised report for you to review (not saved). It replaces the wrong $381–408 zone with about $240–256.\n- This conflicts with your recorded Dec 14 plan (zone $258–277, 3–1 meets), so I'm saying so plainly. The new fact is the tax windfall, plus treating the AI risk as high uncertainty. The January IRA cash isn't available yet, so nothing has to happen now.\n- **Question for you:** do you want to keep the Dec 14 zone ($258–277, which assumes medium uncertainty) or move it to about $240–256 (high uncertainty)? If you decide, I'll propose the plan change for your memory.",
+  "steps": [
+   "Reading the INTU report",
+   "Getting the latest INTU price",
+   "Getting verified figures for INTU",
+   "Looking through past conversations",
+   "Searching the web: Intuit INTU stock price today December 23 2026 and any news ",
+   "Searching the web: Intuit fiscal 2026 operating cash flow increase reason cash ",
+   "Drafting a revised INTU report",
+   "Recording the board vote on INTU"
+  ],
+  "deep": true,
+  "votes": [
+   {
+    "ticker": "INTU",
+    "meets": 0,
+    "passed": false
+   }
+  ],
+  "revisions": [
+   {
+    "ticker": "INTU",
+    "base": "shared",
+    "revises": "research/INTU/2026-12-23-kameshkarra.md",
+    "changes": [
+     "Price updated from $277.45 (Dec 18 intraday) to $276.16 (Dec 23, 11:55 AM ET intraday, Tiingo and Finnhub agree)",
+     "Owner earnings cut from $26.2 to about $21/sh (estimate): trailing cash flow is boosted by a one-time cash-tax benefit from the One Big Beautiful Bill Act's R&D expensing catch-up (FY26 operating cash flow up 42%), and Intuit expects to pay about $2B of income tax in FY27",
+     "Net debt of $2.88B (about $10.75/sh) is now subtracted from every case; the original report left it out",
+     "Cases revised: bear $310 to $238, base $558 to $437, bull $751 to $591; weighted value $544 to about $426",
+     "Margin of safety recomputed: 35.2% at $276.16 (the report said 49%); uncertainty rated high, so 40% is required",
+     "Buy zone corrected from $381–408 (which was above the value the owner's plan supports) to about $240–256; the owner's recorded plan zone of $258–277 is noted and needs a re-decision",
+     "Owner-earnings tenet moved from Pass to Mixed; return on equity updated to 26% (TTM net income $4.82B on $18.23B equity, as filed)",
+     "Added a missing data list: cash-tax amounts, the size of the R&D catch-up, D&A and capitalized software; the conclusion stays provisional until these are checked",
+     "Flagged the -59.3% fiscal-2026 shareholder return as unverified (the 58% fall is calendar 2026, and the fiscal year ended Jul 31)",
+     "Noted that TTM buybacks plus dividends ($7.4B) exceed normalized owner earnings (about $5.6B), so they were partly paid from the tax windfall and cash"
+    ],
+    "value": 426,
+    "used": false
+   }
+  ]
+ }
+}

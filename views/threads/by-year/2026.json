@@ -1,7 +1,16 @@
 {
  "v": 1,
- "basis": "20261222T185859Z-2dt42p",
+ "basis": "20261223T170130Z-aged5m",
  "threads": [
+  {
+   "id": "20261223T170130Z-aged5m",
+   "ticker": "INTU",
+   "title": "Review the latest shared report on INTU as a board: check the numbers add up, wh",
+   "started": "2026-12-23",
+   "updated": "2026-12-23",
+   "turns": 1,
+   "summary": ""
+  },
   {
    "id": "20261222T185859Z-2dt42p",
    "ticker": "ADBE",

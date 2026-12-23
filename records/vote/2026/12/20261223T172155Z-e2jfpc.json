@@ -1,0 +1,52 @@
+{
+ "v": 1,
+ "id": "20261223T172155Z-e2jfpc",
+ "type": "vote.board",
+ "at": "2026-12-23T17:21:55Z",
+ "by": "kameshkarra",
+ "subject": {
+  "ticker": "CVE"
+ },
+ "supersedes": null,
+ "body": {
+  "ticker": "CVE",
+  "date": "2026-12-23",
+  "motion": "Meets the bar for a ≈2% starter position (cyclical, 2–3% sizing)",
+  "kind": "starter",
+  "of": 5,
+  "need": 4,
+  "starter": "",
+  "proposedStarter": "≈2%",
+  "votes": [
+   {
+    "who": "W",
+    "vote": "doesnt",
+    "reason": "Competent low-cost operator, but price is in USD: ≈US$16.6 value vs US$26.41, −59% margin"
+   },
+   {
+    "who": "C",
+    "vote": "doesnt",
+    "reason": "Currency mix-up made a −59% margin look like −4%; buying at record cracks is the classic error"
+   },
+   {
+    "who": "E",
+    "vote": "doesnt",
+    "reason": "Provisional data (capex, FX, net debt unverified), but even owner earnings 60% higher leaves no margin"
+   },
+   {
+    "who": "H",
+    "vote": "doesnt",
+    "reason": "Price assumes 2026 record margins persist; FY2025 base needs ~9% growth for a decade to justify it"
+   },
+   {
+    "who": "T",
+    "vote": "doesnt",
+    "reason": "A fourth small energy name breaks grow-or-go; make COP meaningful or wait for the CNQ zone"
+   }
+  ],
+  "meets": 0,
+  "passed": false,
+  "price": 26.405,
+  "priceDate": "2026-12-23"
+ }
+}

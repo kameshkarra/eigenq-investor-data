@@ -524,7 +524,29 @@
      "record": "20261222T185830Z-bwkldw"
     }
    ]
+  },
+  "CVE": {
+   "date": "2026-12-23",
+   "motion": "Meets the bar for a ≈2% starter position (cyclical, 2–3% sizing)",
+   "kind": "starter",
+   "meets": 0,
+   "of": 5,
+   "passed": false,
+   "starter": "",
+   "record": "20261223T172155Z-e2jfpc",
+   "history": [
+    {
+     "date": "2026-12-23",
+     "motion": "Meets the bar for a ≈2% starter position (cyclical, 2–3% sizing)",
+     "kind": "starter",
+     "meets": 0,
+     "of": 5,
+     "passed": false,
+     "starter": "",
+     "record": "20261223T172155Z-e2jfpc"
+    }
+   ]
   }
  },
- "updated": "2026-12-23T17:00:26.846Z"
+ "updated": "2026-12-23T17:21:56.863Z"
 }

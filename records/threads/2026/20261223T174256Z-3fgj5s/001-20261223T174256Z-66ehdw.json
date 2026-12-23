@@ -1,0 +1,55 @@
+{
+ "v": 1,
+ "id": "20261223T174256Z-66ehdw",
+ "type": "thread.turn",
+ "at": "2026-12-23T17:42:56Z",
+ "by": "kameshkarra",
+ "subject": {
+  "thread": "20261223T174256Z-3fgj5s",
+  "ticker": "APA"
+ },
+ "supersedes": null,
+ "body": {
+  "turn": 1,
+  "question": "I just generated a new report on APA (my unshared draft). Review it as a board: check the numbers add up, whether the price is current, recompute the margin of safety from the bear, base and bull values, compare with our last shared report if there is one, and say whether it meets the bar and what would change your mind.",
+  "to": "",
+  "attachments": [],
+  "answer": "The board voted 0 of 5 that APA meets the bar for a ≈2% starter, and the vote is provisional. Your draft's DCF maths is right, but its buy zone is wrong: it uses a 25–30% margin when our rules require 40–50% for a risky cyclical. That zone ($45–48) sat above today's price, so the draft implied APA was already a buy when it isn't.\n\n**Data check** (Ed)\n- **Price:** $41.60 intraday at 12:39 PM ET today from Tiingo, and $41.61 from Finnhub a minute earlier. The two agree, so the price is current. The web search found no quote stamped today. The latest was Morningstar's $41.47 after hours on Dec 22, which is consistent.\n- **Latest filing:** the Q3 10-Q, filed Nov 5, 2026.\n- **Figures:**\n  - 6 are confirmed by two sources, including FY2025 net income, EPS, operating cash flow, diluted shares and dividends.\n  - 14 come from the SEC filing only, including TTM EPS ($6.15), shares outstanding (335.8M) and TTM operating cash flow ($4.44B).\n  - 1 comes from a secondary source only. That is FY2025 revenue of $17.84B, which looks wrong: Q3 2026 revenue was about $2.77B (web, unverified). So the draft's 17.3% operating margin isn't usable.\n  - None are in conflict.\n- **Failed checks (3):** FY2025 operating income +26%, net income +78% and operating cash flow +26%, all with no cause found.\n- **Missing:** capex, buybacks and current debt. The debt figure in our data dates from 2021.\n- **Unverified figure that drives value:** the $2.9B 2026 free cash flow is company guidance from the web. We also don't know if it is counted after payouts to Sinopec, which owns about a third of the Egypt business (unverified).\n- These gaps move value by more than 10%, so the conclusion is provisional and no director may vote \"meets\".\n- **Arithmetic:** I recomputed each case and they match: bear $33.3, base $59.1, bull $103.0. The weighted value is $63.6; the draft says $64 in one place and $63 in another.\n- **Margin of safety:** (63.6 − 41.6) ÷ 63.6 = **34.6%**.\n- **No earlier shared report on APA** to compare with.\n\n**Warren**\nIt doesn't meet the bar. APA has no moat. It sells a commodity, its reserves run down, and it needs heavy spending just to stand still. That isn't fatal; it means we need a bigger discount. At 34.6% we're short of the 40% that a high-uncertainty cyclical requires, and a 3% growth rate forever is generous for a company whose reserves deplete. With 0% long-run growth the value drops to about $53.6 and the margin to 22%. The things that would interest me are reserve life, what it costs to replace a barrel, and whether Egypt pays on time. None of that is in our data yet. A cheap price-to-earnings ratio (6.8 times) on what may be peak profits is a lesson we've already written down. The right range for us is about $32–38.\n\n**Charlie**\nIt doesn't meet the bar. Turn the problem around and ask how this goes wrong:\n- Oil falls just as 2027 spending rises to about $2.5B.\n- Egypt delays payments.\n- Management buys back stock at the wrong price.\n\nThe draft's zone was set with the wrong hurdle, which is exactly the kind of slip a written rule is meant to catch. You also already own COP and a small OXY position, and a third small oil producer is clutter, not a stake that matters. Finally, the 2026 free cash flow figure doesn't separate out Sinopec's share. Find out what you actually own.\n\n**Ed**\nIt doesn't meet the bar, and my vote is provisional. Working backwards from $41.60, the price implies about $3.50 a share of steady owner earnings, roughly $1.2B a year (est.). That is your bear case's starting point. One more oddity: trailing operating cash flow ($4.44B) is lower than FY2025's ($4.54B, verified). So the raised free cash flow forecast may come partly from spending cuts, not just higher prices. The edge here isn't measurable yet. For a commodity name, half-Kelly sizing points to 2% at most, and only inside the zone.\n\n**Howard**\nIt doesn't meet the bar, though it's closer than most names we've reviewed this month. The market isn't paying for 2026. It's paying for something like 2027: operating cash flow of about $4B, minus about $2.5B of spending, minus Sinopec's share, leaves about $1.2B (est.). That matches the $1.2B a year the price already implies. So the market isn't being foolish, and the payoff isn't lopsided in our favour yet. The lopsided chance comes when the market is pessimistic about oil, and energy sentiment isn't there now. About $32–38 gets paid for bearing Egypt and price risk.\n\n**Thaler**\nI dissent on the question itself rather than the vote. You first studied APA today, so your same-day rule rules out any trade anyway. Ask yourself why APA. If you want more oil exposure, adding to COP or buying a broad energy ETF gives you the oil price without Egypt or the exploration story. EOG ($73–78) and CNQ ($24–26) already have zones in your plans. Choose deliberately: decide how big energy should be in total first, then which name.\n\n**Board vote**\nMotion: meets the bar for a ≈2% starter at $41.60.\n\n| Director | Vote | Reason |\n|---|---|---|\n| W | Doesn't | No moat; 34.6% margin is below the 40% required |\n| C | Doesn't | Zone used the wrong hurdle; Egypt, Sinopec's share and 2027 spending unresolved |\n| E | Doesn't (provisional) | Free cash flow is guidance; spending and debt data missing |\n| H | Doesn't | Price already assumes about 2027-level cash flow; no lopsided payoff |\n| T | Doesn't | First study day; an ETF or COP does the same job with less risk |\n\nResult: 0 of 5, so the motion doesn't pass. I've recorded the vote on your screen.\n\n- **What would change our minds:** the price reaching about $32–38 with the 10-K confirming debt and Sinopec's share, or 2027 free cash flow guidance at or above $1.8B at mid-cycle oil prices. That would raise the value enough for 40% at today's price.\n- **Thesis-break triggers:**\n  - 2027 free cash flow below about $1.2B at mid-cycle prices.\n  - Egypt unpaid bills rising.\n  - Buybacks paid for with new debt.\n  - GranMorgu more than 20% over budget.\n  - New reserves replacing less than 80% of production for two years.\n- **KPIs:**\n  - 2026 free cash flow against $2.9B, and whether it's counted after Sinopec's share.\n  - The 2027 spending budget.\n  - Net debt in the 10-K.\n  - Egypt unpaid bills.\n  - The reserve replacement ratio.\n- **Review:** after the FY2026 10-K, around late February 2027.\n\nI've also proposed a revised version of your draft, which isn't saved until you adopt it. It:\n- moves the zone to $32–38;\n- fixes the $64/$63 mismatch;\n- adds a 0%-growth check and the price-implied earnings;\n- flags the revenue figure;\n- downgrades tenet 12 (buying at an attractive discount) from Pass to Mixed;\n- completes the cut-off KPI section.\n\n**Panel takeaway**\n- The DCF maths is right, but the hurdle was wrong. Cyclicals need 40–50%, which puts the zone at about $32–38, not $45–48.\n- The price already assumes roughly 2027-level cash flow (about $1.2B a year). Before calling APA cheap, verify Sinopec's share, the spending plans and the debt.\n- **Question for you:** before picking among APA, COP, EOG and CNQ, what total energy weight do you want? Would you write that cap into your plans first?",
+  "steps": [
+   "Getting the latest APA price",
+   "Getting verified figures for APA",
+   "Reading the APA report",
+   "Searching the web: APA Corporation stock price today December 23 2026",
+   "Recording the board vote on APA",
+   "Drafting a revised APA report"
+  ],
+  "deep": true,
+  "votes": [
+   {
+    "ticker": "APA",
+    "meets": 0,
+    "passed": false
+   }
+  ],
+  "revisions": [
+   {
+    "ticker": "APA",
+    "base": "draft",
+    "revises": "",
+    "changes": [
+     "Buy zone moved from $45–48 to about $32–38. The draft used a 25–30% margin, but our rules require 40–50% for a high-uncertainty cyclical. The old zone sat above today's $41.60 price.",
+     "Weighted value made consistent at $63.6. The front matter said $64 and the text said $63. Margin of safety is now stated explicitly: (63.6 − 41.6) ÷ 63.6 = 34.6%.",
+     "Added a terminal-growth sensitivity. At 0% terminal growth the weighted value is about $53.6 and the margin is 22%. Three per cent forever is generous for depleting reserves.",
+     "Added a reverse DCF: $41.60 implies about $3.50/sh of flat owner earnings (est.), which is close to the bear starting point.",
+     "Flagged the $17.84B FY2025 revenue (secondary source only) as probably wrong. Q3 2026 revenue was reported at about $2.77B (web, unverified), so the 17.3% operating margin is unreliable.",
+     "Noted that TTM operating cash flow ($4.44B) is below FY2025 ($4.54B, verified). The 2026 FCF raise therefore may come from capex and cost cuts, not only prices. Cause to be checked.",
+     "Added two items to check: whether the company's free cash flow figure is after Egypt noncontrolling-interest distributions, and whether it includes working-capital swings.",
+     "Tenet 12 (buy at an attractive discount) changed from Pass to Mixed, because 34.6% is below the 40% required. The tally is now 4 Pass · 7 Mixed · 0 Fail · 1 Unknown.",
+     "Completed the truncated KPI section and added thesis-break triggers."
+    ],
+    "value": 64,
+    "used": false
+   }
+  ]
+ }
+}

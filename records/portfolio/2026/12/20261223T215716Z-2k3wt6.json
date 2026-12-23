@@ -1,0 +1,15 @@
+{
+ "v": 1,
+ "id": "20261223T215716Z-2k3wt6",
+ "type": "portfolio.watch.set",
+ "at": "2026-12-23T21:57:16Z",
+ "by": "kameshkarra",
+ "subject": {
+  "ticker": "CNQ"
+ },
+ "supersedes": null,
+ "body": {
+  "why": "",
+  "added": "2026-12-23"
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "v": 1,
+ "id": "20261223T171515Z-ujadek",
+ "type": "portfolio.watch.set",
+ "at": "2026-12-23T17:15:15Z",
+ "by": "kameshkarra",
+ "subject": {
+  "ticker": "CVE"
+ },
+ "supersedes": null,
+ "body": {
+  "why": "",
+  "added": "2026-12-23"
+ }
+}

@@ -527,14 +527,24 @@
   },
   "CVE": {
    "date": "2026-12-23",
-   "motion": "Meets the bar for a ≈2% starter (cyclical, 2–3% sizing) at US$26.405",
+   "motion": "Meets the bar for a ≈2% starter position (cyclical, 2–3% sizing)",
    "kind": "starter",
    "meets": 0,
    "of": 5,
    "passed": false,
    "starter": "",
-   "record": "20261223T172657Z-narqkh",
+   "record": "20261223T211144Z-sscgc7",
    "history": [
+    {
+     "date": "2026-12-23",
+     "motion": "Meets the bar for a ≈2% starter position (cyclical, 2–3% sizing)",
+     "kind": "starter",
+     "meets": 0,
+     "of": 5,
+     "passed": false,
+     "starter": "",
+     "record": "20261223T211144Z-sscgc7"
+    },
     {
      "date": "2026-12-23",
      "motion": "Meets the bar for a ≈2% starter (cyclical, 2–3% sizing) at US$26.405",
@@ -602,5 +612,5 @@
    ]
   }
  },
- "updated": "2026-12-23T18:00:41.126Z"
+ "updated": "2026-12-23T21:11:46.350Z"
 }

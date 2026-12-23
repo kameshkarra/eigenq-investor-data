@@ -1,0 +1,52 @@
+{
+ "v": 1,
+ "id": "20261223T211144Z-sscgc7",
+ "type": "vote.board",
+ "at": "2026-12-23T21:11:44Z",
+ "by": "kameshkarra",
+ "subject": {
+  "ticker": "CVE"
+ },
+ "supersedes": null,
+ "body": {
+  "ticker": "CVE",
+  "date": "2026-12-23",
+  "motion": "Meets the bar for a ≈2% starter position (cyclical, 2–3% sizing)",
+  "kind": "starter",
+  "of": 5,
+  "need": 4,
+  "starter": "",
+  "proposedStarter": "≈2%",
+  "votes": [
+   {
+    "who": "W",
+    "vote": "doesnt",
+    "reason": "Good low-cost operator, but ~US$20.8 weighted value vs US$26.31 price (−26% margin)."
+   },
+   {
+    "who": "C",
+    "vote": "doesnt",
+    "reason": "Buying at record cracks with the buyback running at the top; the margin is negative even after the capex fix."
+   },
+   {
+    "who": "E",
+    "vote": "doesnt",
+    "reason": "Provisional: sustaining capex, leases and Athabasca terms unverified; a 40% margin needs ~C$4.2/sh owner earnings, which isn't plausible."
+   },
+   {
+    "who": "H",
+    "vote": "doesnt",
+    "reason": "Price implies ~6.5% a year growth for a decade on mid-cycle earnings, which is roughly the bull case."
+   },
+   {
+    "who": "T",
+    "vote": "doesnt",
+    "reason": "A fourth small energy name breaks grow-or-go; studied today, so the no-same-day rule applies anyway."
+   }
+  ],
+  "meets": 0,
+  "passed": false,
+  "price": 26.305,
+  "priceDate": "2026-12-23"
+ }
+}

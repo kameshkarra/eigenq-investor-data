@@ -1,0 +1,56 @@
+{
+ "v": 1,
+ "id": "20261223T180140Z-gnecth",
+ "type": "thread.turn",
+ "at": "2026-12-23T18:01:40Z",
+ "by": "kameshkarra",
+ "subject": {
+  "thread": "20261223T180140Z-ls5z6h",
+  "ticker": "ENB"
+ },
+ "supersedes": null,
+ "body": {
+  "turn": 1,
+  "question": "I just generated a new report on ENB (my unshared draft). Review it as a board: check the numbers add up, whether the price is current, recompute the margin of safety from the bear, base and bull values, compare with our last shared report if there is one, and say whether it meets the bar and what would change your mind.",
+  "to": "",
+  "attachments": [],
+  "answer": "I checked your ENB draft. The board voted 0 of 5 that growing ENB to about a 2% position meets the bar (provisional). The draft has one big error: it sets a value in Canadian dollars against a price in US dollars. Corrected, the weighted value is about US$18.5 against a US$48.97 price, a margin of safety of about −165%.\n\n**Data check** (Ed)\n- **Price:** US$48.965 on the NYSE, intraday Dec 23 at 12:59 PM ET. Tiingo shows $48.965 and Finnhub $48.97, so two sources agree. A web check confirms the Dec 22 close at $48.48. The Toronto price is about C$70.2, which implies about 1.434 Canadian dollars per US dollar (est., from the two quotes).\n- **Filings:** the latest is the 10-Q filed Nov 6, 2026, with figures through Sep 30, 2026.\n- **Figure status:** 8 figures are confirmed by two sources, 17 come only from the SEC filing, and 1 is in conflict. Two checks failed, and one more figure is suspect:\n  - The EPS × shares check fails by 6%. My likely explanation (est.): net income includes about CAD 0.44B for minority holders and preferred dividends that EPS leaves out.\n  - Net income rose 38% in FY2025, and the cause is unknown.\n  - Revenue conflicts: the SEC figure is CAD 29.33B, Finnhub's is CAD 65.19B. The SEC figure is probably a partial line.\n  - Operating cash flow for the last 12 months equals FY2025 exactly (CAD 12.27B). That is suspicious.\n- **Currency error:** the draft's values (10 / 23 / 29, weighted 21) and zone (15–16) are in CAD but labelled \"$\". Against a US-dollar price, that is a real error.\n- **Missing:** maintenance capex, preferred dividends, payouts to minority holders, and debt and cash on the same date. Maintenance capex moves value by far more than 10%, so **this is provisional and no director may vote \"meets the bar.\"**\n- **Arithmetic:** I recomputed the draft's cases and got CAD 10.3 / 23.4 / 29.2, weighted CAD 21.6 ≈ US$15.0. The draft never stated a margin of safety: (15.0 − 48.97) ÷ 15.0 = **−226%**.\n- **Previous report:** there is no earlier shared report on ENB to compare against.\n\n**Warren**\nIt's a wonderful business at the wrong price. Pipelines and gas utilities are toll roads: hard to copy, and they earn regulated or contracted fees. I'd own the business happily. The draft is too harsh in one place, though: it charges all CAD 11.9B of capex against owners, as if new pipelines were rent. So in the revision I gave the bull case a generous assumption. I treated depreciation as the true maintenance spend, which gives owner earnings of about CAD 2.89 a share, and let that grow 5% a year. That case is worth about CAD 49.3, or US$34.4. Weighting bear US$7.2, base US$16.3 and bull US$34.4 at 25/50/25 gives about US$18.5. The margin of safety is (18.5 − 48.97) ÷ 18.5 = **−165%**. Even the most generous case is below the price. When the bull case can't reach the quote, the quote is paying for something I can't count.\n\n**Charlie**\nI agree with Warren, and I'd add the reason. Turn it upside down: where does the CAD 8.4B dividend come from? It's larger than net income (CAD 6.7B) and many times free cash flow (CAD 0.38B). The difference is borrowed or raised by issuing new shares. Management gets paid for building, and shareholders get paid in a dividend partly funded by debt. That isn't fraud, but don't call it a cash yield. And labelling Canadian-dollar values with a \"$\" is exactly the kind of small mistake that becomes an expensive one. The revision fixes it.\n\n**Ed**\nIt doesn't meet the bar, and that holds under every assumption I tested. At our 10% discount rate, value runs from about CAD 23 if all capex is a cost up to about CAD 49 with the generous maintenance assumption. The price is C$70. Two smaller corrections:\n- **Leverage:** debt is about 5.9× EBITDA (CAD 99.5B ÷ CAD 16.8B), not the draft's \"9× operating income\". Your plan note said 6.4×. Debt and cash come from different dates, so treat it as roughly 6×.\n- **Zone:** at medium-to-high uncertainty, a 30–40% discount puts the zone at about **US$11–13**. The draft's \"15–16\" was in Canadian dollars.\n\nYour position is about $520, under 1% of the portfolio. A Kelly-style sizing rule gives zero to a negative edge.\n\n**Howard**\nIt doesn't meet the bar. My question is what the price already assumes. A 5.4% dividend yield plus about 3% growth implies roughly an 8.4% return. That is the price of something treated like a bond: a safe dividend, and capex that steadily turns into cash. Today's numbers don't yet show that. The stock is at the build-out stage of the cycle, with about 6× leverage and roughly CAD 100B to refinance. If rates rise or investors start demanding 10%, the multiple shrinks even if the business does fine. The downside is real and the upside is a coupon, so the trade-off is poor.\n\n**Thaler**\nI'm the dissenter, and my dissent is about the frame. You've held ENB because \"it pays a dividend\". That's mental accounting: treating dividend income as safe even though part of it is borrowed. Your own grow-or-go rule settles this. You wouldn't make ENB a meaningful position at this price, so the honest question is whether to keep it at all. Compare it with an index fund or your Treasuries. Don't decide today: the no-same-day-trades rule applies, and you need pre-clearance. Also confirm which account it's in (HSA, IRA or taxable). Your cost basis (~$48.84) is about the price, so tax is minor.\n\n**Board vote**\nMotion: grow ENB to about a 2% position, at US$48.965 (Dec 23, intraday). **0 of 5 meet the bar, so the motion does not pass (provisional).**\n- W: Doesn't. Even the bull case (US$34) is below the price.\n- C: Doesn't. The dividend is funded by borrowing, and incentives favour building.\n- E: Doesn't. Margin of safety is −165%, and the inputs are unverified.\n- H: Doesn't. An 8.4% implied return at 6× leverage is a poor trade-off.\n- T: Doesn't. Grow or go: the index fund and Treasuries both beat it.\n\n**What would change our minds:**\n- The price falls to about US$11–13.\n- The FY2026 10-K shows maintenance capex well below depreciation and capex falling, so that free cash flow covers the dividend.\n\n**What would break the thesis:**\n- The dividend is funded by debt for another year with no fall in capex.\n- Debt rises above about 6.5× EBITDA, or a credit downgrade.\n- A dividend freeze or cut, or an adverse ruling on Line 5 (its contested Michigan pipeline) or on its tolls.\n- Reconciling the data shows worse earnings quality.\n\n**KPIs to watch:**\n- Owner earnings per share.\n- Dividend versus free cash flow.\n- Debt to EBITDA and the interest rate on refinanced debt.\n- Share count and any new share or hybrid issuance.\n- The maintenance capex figure in the 10-K.\n\n**Review date:** after the FY2026 10-K, around mid-February 2027.\n\nThe vote is saved on your screen. I've also proposed a revised report as your draft. It isn't saved until you choose to use it. The revision converts the values to US dollars, states the margin of safety, re-bases the bull case, corrects the zone, explains the revenue conflict and the failed check, and restates leverage.\n\n**Panel takeaway**\n- The business is excellent, but the price is far above our value. At our 10% hurdle, no reasonable assumption about owner earnings reaches the price.\n- Match currencies before computing any margin of safety. Here, ignoring the currency hid the gap.\n- Question: under grow or go, do you want to write a plan to exit ENB (not today; after pre-clearance), and will you confirm which account it sits in?",
+  "steps": [
+   "Getting the latest ENB price",
+   "Getting verified figures for ENB",
+   "Reading the ENB report",
+   "Searching the web: Enbridge ENB NYSE share price today December 23 2026",
+   "Drafting a revised ENB report",
+   "Recording the board vote on ENB"
+  ],
+  "deep": true,
+  "votes": [
+   {
+    "ticker": "ENB",
+    "meets": 0,
+    "passed": false
+   }
+  ],
+  "revisions": [
+   {
+    "ticker": "ENB",
+    "base": "draft",
+    "revises": "",
+    "changes": [
+     "Currency fixed: the price is US$48.965 on the NYSE (TSX ≈ C$70.2), but the values were in CAD and labelled '$'. Values are now in USD at an implied ≈1.434 CAD/USD (est., TSX ÷ NYSE price), with CAD in the text",
+     "Margin of safety stated and recomputed: the draft never gave one. Draft values: CAD 21.6 ≈ US$15.0, so −226%. Revised: US$18.5, so −165%",
+     "Bull case re-based: all-capex owner earnings treat growth capex as a pure cost, so the bull case now uses D&A as a stand-in for maintenance capex (CAD 2.89/sh at 5%, CAD 49.3 ≈ US$34.4). Bear and base are unchanged and recomputed (CAD 10.3 and 23.4)",
+     "Zone corrected: the draft's '15–16' was CAD, labelled as USD. At medium-high uncertainty (30–40% required) the revised zone is US$11–13",
+     "Revenue conflict reframed: SEC CAD 29.33B is likely a partial revenue tag. If Finnhub's CAD 65.19B is the full figure, the operating margin is ≈17%, not 37%. Margin tenet moved from Pass to Mixed",
+     "Failed EPS×shares check explained (est.): net income includes non-controlling interests and preferred dividends that EPS excludes, a gap of ≈CAD 0.44B",
+     "Leverage restated on EBITDA (CAD 16.8B): net debt ≈5.9×, not '9× operating income'. Debt and cash are from different dates",
+     "Implied return added: dividend yield 5.4% plus ~3% growth ≈ 8.4%, below the 10% hurdle",
+     "TTM CFO exactly equals FY2025 CFO (CAD 12.27B): flagged for checking",
+     "No earlier shared report exists; this would be the first"
+    ],
+    "value": 19,
+    "used": false
+   }
+  ]
+ }
+}

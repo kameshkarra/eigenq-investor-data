@@ -1,0 +1,652 @@
+{
+ "v": 1,
+ "id": "20261223T235959Z-amz4bf",
+ "type": "valuation.day",
+ "at": "2026-12-23T23:59:59Z",
+ "by": "kameshkarra",
+ "subject": {
+  "date": "2026-12-23"
+ },
+ "supersedes": null,
+ "body": {
+  "date": "2026-12-23",
+  "kind": "intraday",
+  "total": 344436.16,
+  "byAccount": {
+   "Self-Directed …8282": 52.63,
+   "Stock Plan …9663": 46428.59,
+   "Tortoise IRA …9424": 38984.49,
+   "IRA …9687": 3257.04,
+   "Fidelity HSA …8145": 13975.71,
+   "Empower 401(k) …3850": 241737.7
+  },
+  "behind": [
+   "JPM",
+   "BRK.B",
+   "GOOGL",
+   "HEI.A",
+   "VRSN",
+   "ASML",
+   "CB",
+   "GLDM",
+   "KO",
+   "TSM",
+   "ODFL",
+   "TXN",
+   "SIEGY",
+   "AMZN",
+   "NVDA",
+   "BKNG",
+   "IAU",
+   "DHR",
+   "ALIZY",
+   "MSFT",
+   "GLW",
+   "COP",
+   "OXY",
+   "SCHW",
+   "ENB",
+   "BDX"
+  ],
+  "holdings": [
+   {
+    "ticker": "JPM",
+    "shares": 151.15845,
+    "price": 307.5,
+    "priceDate": "2026-12-22",
+    "source": "market data",
+    "value": 46481.22,
+    "accounts": [
+     {
+      "account": "8282",
+      "name": "Self-Directed",
+      "shares": 0.17115,
+      "value": 52.63
+     },
+     {
+      "account": "9663",
+      "name": "Stock Plan",
+      "shares": 150.9873,
+      "value": 46428.59
+     }
+    ]
+   },
+   {
+    "ticker": "BRK.B",
+    "shares": 9.54594,
+    "price": 584.17,
+    "priceDate": "2026-12-22",
+    "source": "market data",
+    "value": 5576.45,
+    "accounts": [
+     {
+      "account": "9424",
+      "name": "Tortoise IRA",
+      "shares": 9.54594,
+      "value": 5576.45
+     }
+    ]
+   },
+   {
+    "ticker": "GOOGL",
+    "shares": 15,
+    "price": 289.92,
+    "priceDate": "2026-12-22",
+    "source": "market data",
+    "value": 4348.8,
+    "accounts": [
+     {
+      "account": "9424",
+      "name": "Tortoise IRA",
+      "shares": 15,
+      "value": 4348.8
+     }
+    ]
+   },
+   {
+    "ticker": "HEI.A",
+    "shares": 12,
+    "price": 255.08,
+    "priceDate": "2026-12-22",
+    "source": "market data",
+    "value": 3060.96,
+    "accounts": [
+     {
+      "account": "9424",
+      "name": "Tortoise IRA",
+      "shares": 12,
+      "value": 3060.96
+     }
+    ]
+   },
+   {
+    "ticker": "VRSN",
+    "shares": 8.09352,
+    "price": 337.92,
+    "priceDate": "2026-12-22",
+    "source": "market data",
+    "value": 2734.96,
+    "accounts": [
+     {
+      "account": "9424",
+      "name": "Tortoise IRA",
+      "shares": 8.09352,
+      "value": 2734.96
+     }
+    ]
+   },
+   {
+    "ticker": "ASML",
+    "shares": 1.61682,
+    "price": 1350,
+    "priceDate": "2026-12-22",
+    "source": "market data",
+    "value": 2182.71,
+    "accounts": [
+     {
+      "account": "9424",
+      "name": "Tortoise IRA",
+      "shares": 1.61682,
+      "value": 2182.71
+     }
+    ]
+   },
+   {
+    "ticker": "CB",
+    "shares": 6.07294,
+    "price": 359.12,
+    "priceDate": "2026-12-22",
+    "source": "market data",
+    "value": 2180.91,
+    "accounts": [
+     {
+      "account": "9424",
+      "name": "Tortoise IRA",
+      "shares": 6.07294,
+      "value": 2180.91
+     }
+    ]
+   },
+   {
+    "ticker": "GLDM",
+    "shares": 29.40515,
+    "price": 71.21,
+    "priceDate": "2026-12-22",
+    "source": "market data",
+    "value": 2093.94,
+    "accounts": [
+     {
+      "account": "9687",
+      "name": "IRA",
+      "shares": 29.40515,
+      "value": 2093.94
+     }
+    ]
+   },
+   {
+    "ticker": "KO",
+    "shares": 20.65775,
+    "price": 93.28,
+    "priceDate": "2026-12-22",
+    "source": "market data",
+    "value": 1926.95,
+    "accounts": [
+     {
+      "account": "9424",
+      "name": "Tortoise IRA",
+      "shares": 20.65775,
+      "value": 1926.95
+     }
+    ]
+   },
+   {
+    "ticker": "TSM",
+    "shares": 5.02416,
+    "price": 347.09,
+    "priceDate": "2026-12-22",
+    "source": "market data",
+    "value": 1743.84,
+    "accounts": [
+     {
+      "account": "9424",
+      "name": "Tortoise IRA",
+      "shares": 5.02416,
+      "value": 1743.84
+     }
+    ]
+   },
+   {
+    "ticker": "ODFL",
+    "shares": 10.08835,
+    "price": 169.64,
+    "priceDate": "2026-12-22",
+    "source": "market data",
+    "value": 1711.39,
+    "accounts": [
+     {
+      "account": "9424",
+      "name": "Tortoise IRA",
+      "shares": 10.08835,
+      "value": 1711.39
+     }
+    ]
+   },
+   {
+    "ticker": "TXN",
+    "shares": 5.11247,
+    "price": 291.86,
+    "priceDate": "2026-12-22",
+    "source": "market data",
+    "value": 1492.13,
+    "accounts": [
+     {
+      "account": "9424",
+      "name": "Tortoise IRA",
+      "shares": 5.11247,
+      "value": 1492.13
+     }
+    ]
+   },
+   {
+    "ticker": "SIEGY",
+    "shares": 10.16672,
+    "price": 139.25,
+    "priceDate": "2026-12-22",
+    "source": "market data",
+    "value": 1415.72,
+    "accounts": [
+     {
+      "account": "9424",
+      "name": "Tortoise IRA",
+      "shares": 10.16672,
+      "value": 1415.72
+     }
+    ]
+   },
+   {
+    "ticker": "AMZN",
+    "shares": 5,
+    "price": 272.83,
+    "priceDate": "2026-12-22",
+    "source": "market data",
+    "value": 1364.15,
+    "accounts": [
+     {
+      "account": "9424",
+      "name": "Tortoise IRA",
+      "shares": 5,
+      "value": 1364.15
+     }
+    ]
+   },
+   {
+    "ticker": "NVDA",
+    "shares": 9,
+    "price": 134.93,
+    "priceDate": "2026-12-22",
+    "source": "market data",
+    "value": 1214.37,
+    "accounts": [
+     {
+      "account": "9424",
+      "name": "Tortoise IRA",
+      "shares": 9,
+      "value": 1214.37
+     }
+    ]
+   },
+   {
+    "ticker": "BKNG",
+    "shares": 8,
+    "price": 152.83,
+    "priceDate": "2026-12-22",
+    "source": "market data",
+    "value": 1222.64,
+    "accounts": [
+     {
+      "account": "9424",
+      "name": "Tortoise IRA",
+      "shares": 8,
+      "value": 1222.64
+     }
+    ]
+   },
+   {
+    "ticker": "IAU",
+    "shares": 17.20057,
+    "price": 67.62,
+    "priceDate": "2026-12-22",
+    "source": "market data",
+    "value": 1163.1,
+    "accounts": [
+     {
+      "account": "9687",
+      "name": "IRA",
+      "shares": 17.20057,
+      "value": 1163.1
+     }
+    ]
+   },
+   {
+    "ticker": "DHR",
+    "shares": 5,
+    "price": 237.43,
+    "priceDate": "2026-12-22",
+    "source": "market data",
+    "value": 1187.15,
+    "accounts": [
+     {
+      "account": "9424",
+      "name": "Tortoise IRA",
+      "shares": 5,
+      "value": 1187.15
+     }
+    ]
+   },
+   {
+    "ticker": "ALIZY",
+    "shares": 20,
+    "price": 50.97,
+    "priceDate": "2026-12-22",
+    "source": "market data",
+    "value": 1019.4,
+    "accounts": [
+     {
+      "account": "9424",
+      "name": "Tortoise IRA",
+      "shares": 20,
+      "value": 1019.4
+     }
+    ]
+   },
+   {
+    "ticker": "MSFT",
+    "shares": 2,
+    "price": 458.91,
+    "priceDate": "2026-12-22",
+    "source": "market data",
+    "value": 917.82,
+    "accounts": [
+     {
+      "account": "9424",
+      "name": "Tortoise IRA",
+      "shares": 2,
+      "value": 917.82
+     }
+    ]
+   },
+   {
+    "ticker": "GLW",
+    "shares": 7.03171,
+    "price": 106.99,
+    "priceDate": "2026-12-22",
+    "source": "market data",
+    "value": 752.32,
+    "accounts": [
+     {
+      "account": "9424",
+      "name": "Tortoise IRA",
+      "shares": 7.03171,
+      "value": 752.32
+     }
+    ]
+   },
+   {
+    "ticker": "COP",
+    "shares": 5.87511,
+    "price": 135.24,
+    "priceDate": "2026-12-22",
+    "source": "market data",
+    "value": 794.55,
+    "accounts": [
+     {
+      "account": "9424",
+      "name": "Tortoise IRA",
+      "shares": 5.87511,
+      "value": 794.55
+     }
+    ]
+   },
+   {
+    "ticker": "OXY",
+    "shares": 11.296,
+    "price": 52.37,
+    "priceDate": "2026-12-22",
+    "source": "market data",
+    "value": 591.57,
+    "accounts": [
+     {
+      "account": "9424",
+      "name": "Tortoise IRA",
+      "shares": 11.296,
+      "value": 591.57
+     }
+    ]
+   },
+   {
+    "ticker": "SCHW",
+    "shares": 6,
+    "price": 94.75,
+    "priceDate": "2026-12-22",
+    "source": "market data",
+    "value": 568.5,
+    "accounts": [
+     {
+      "account": "9424",
+      "name": "Tortoise IRA",
+      "shares": 6,
+      "value": 568.5
+     }
+    ]
+   },
+   {
+    "ticker": "ENB",
+    "shares": 10.69433,
+    "price": 48.48,
+    "priceDate": "2026-12-22",
+    "source": "market data",
+    "value": 518.46,
+    "accounts": [
+     {
+      "account": "9424",
+      "name": "Tortoise IRA",
+      "shares": 10.69433,
+      "value": 518.46
+     }
+    ]
+   },
+   {
+    "ticker": "BDX",
+    "shares": 2.2,
+    "price": 208.52,
+    "priceDate": "2026-12-22",
+    "source": "market data",
+    "value": 458.74,
+    "accounts": [
+     {
+      "account": "9424",
+      "name": "Tortoise IRA",
+      "shares": 2.2,
+      "value": 458.74
+     }
+    ]
+   },
+   {
+    "ticker": "UST-91282CRU7",
+    "shares": 7000,
+    "price": 0.99762,
+    "priceDate": "2026-11-30",
+    "source": "Fidelity statement",
+    "value": 6983.34,
+    "accounts": [
+     {
+      "account": "8145",
+      "name": "Fidelity HSA",
+      "shares": 7000,
+      "value": 6983.34
+     }
+    ]
+   },
+   {
+    "ticker": "UST-91282CRT0",
+    "shares": 7000,
+    "price": 0.99891,
+    "priceDate": "2026-11-30",
+    "source": "Fidelity statement",
+    "value": 6992.37,
+    "accounts": [
+     {
+      "account": "8145",
+      "name": "Fidelity HSA",
+      "shares": 7000,
+      "value": 6992.37
+     }
+    ]
+   },
+   {
+    "ticker": "401K-LCG",
+    "shares": 700.655251,
+    "price": 89.269,
+    "priceDate": "2026-12-18",
+    "source": "Empower balance ÷ est. units",
+    "value": 62546.79,
+    "accounts": [
+     {
+      "account": "3850",
+      "name": "Empower 401(k)",
+      "shares": 700.655251,
+      "value": 62546.79
+     }
+    ]
+   },
+   {
+    "ticker": "401K-LCV",
+    "shares": 583.571974,
+    "price": 79.1753,
+    "priceDate": "2026-12-18",
+    "source": "Empower balance ÷ est. units",
+    "value": 46204.49,
+    "accounts": [
+     {
+      "account": "3850",
+      "name": "Empower 401(k)",
+      "shares": 583.571974,
+      "value": 46204.49
+     }
+    ]
+   },
+   {
+    "ticker": "401K-STF",
+    "shares": 1388.548,
+    "price": 19.5682,
+    "priceDate": "2026-12-18",
+    "source": "Empower balance ÷ est. units",
+    "value": 27171.38,
+    "accounts": [
+     {
+      "account": "3850",
+      "name": "Empower 401(k)",
+      "shares": 1388.548,
+      "value": 27171.38
+     }
+    ]
+   },
+   {
+    "ticker": "401K-TIPS",
+    "shares": 990.352845,
+    "price": 23.6536,
+    "priceDate": "2026-12-18",
+    "source": "Empower balance ÷ est. units",
+    "value": 23425.41,
+    "accounts": [
+     {
+      "account": "3850",
+      "name": "Empower 401(k)",
+      "shares": 990.352845,
+      "value": 23425.41
+     }
+    ]
+   },
+   {
+    "ticker": "401K-ILC",
+    "shares": 641.351734,
+    "price": 35.4953,
+    "priceDate": "2026-12-18",
+    "source": "Empower balance ÷ est. units",
+    "value": 22764.97,
+    "accounts": [
+     {
+      "account": "3850",
+      "name": "Empower 401(k)",
+      "shares": 641.351734,
+      "value": 22764.97
+     }
+    ]
+   },
+   {
+    "ticker": "401K-ILCV",
+    "shares": 467.80957,
+    "price": 43.1953,
+    "priceDate": "2026-12-18",
+    "source": "Empower balance ÷ est. units",
+    "value": 20207.17,
+    "accounts": [
+     {
+      "account": "3850",
+      "name": "Empower 401(k)",
+      "shares": 467.80957,
+      "value": 20207.17
+     }
+    ]
+   },
+   {
+    "ticker": "401K-EM",
+    "shares": 1037.858087,
+    "price": 17.733,
+    "priceDate": "2026-12-18",
+    "source": "Empower balance ÷ est. units",
+    "value": 18404.34,
+    "accounts": [
+     {
+      "account": "3850",
+      "name": "Empower 401(k)",
+      "shares": 1037.858087,
+      "value": 18404.34
+     }
+    ]
+   },
+   {
+    "ticker": "401K-ISC",
+    "shares": 178.190181,
+    "price": 65.3569,
+    "priceDate": "2026-12-18",
+    "source": "Empower balance ÷ est. units",
+    "value": 11645.96,
+    "accounts": [
+     {
+      "account": "3850",
+      "name": "Empower 401(k)",
+      "shares": 178.190181,
+      "value": 11645.96
+     }
+    ]
+   },
+   {
+    "ticker": "401K-SCC",
+    "shares": 87.434343,
+    "price": 107.134,
+    "priceDate": "2026-12-18",
+    "source": "Empower balance ÷ est. units",
+    "value": 9367.19,
+    "accounts": [
+     {
+      "account": "3850",
+      "name": "Empower 401(k)",
+      "shares": 87.434343,
+      "value": 9367.19
+     }
+    ]
+   }
+  ]
+ }
+}

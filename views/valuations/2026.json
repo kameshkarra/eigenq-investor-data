@@ -48,8 +48,24 @@
    "behind": 24,
    "record": "20261222T235959Z-amz4bf",
    "at": "2026-12-23T00:10:23.904Z"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "intraday",
+   "total": 344436.16,
+   "byAccount": {
+    "Self-Directed …8282": 52.63,
+    "Stock Plan …9663": 46428.59,
+    "Tortoise IRA …9424": 38984.49,
+    "IRA …9687": 3257.04,
+    "Fidelity HSA …8145": 13975.71,
+    "Empower 401(k) …3850": 241737.7
+   },
+   "behind": 26,
+   "record": "20261223T235959Z-amz4bf",
+   "at": "2026-12-23T16:54:31.064Z"
   }
  ],
- "basis": "20261222T235959Z-amz4bf",
- "updated": "2026-12-23T00:10:23.904Z"
+ "basis": "20261223T235959Z-amz4bf",
+ "updated": "2026-12-23T16:54:31.064Z"
 }

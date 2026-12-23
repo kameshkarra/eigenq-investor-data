@@ -1,0 +1,15 @@
+{
+ "v": 1,
+ "basis": "20261223T172728Z-g7xew3",
+ "threads": [
+  {
+   "id": "20261223T172728Z-g7xew3",
+   "ticker": "CVE",
+   "title": "I just generated a new report on CVE (my unshared draft). Review it as a board: ",
+   "started": "2026-12-23",
+   "updated": "2026-12-23",
+   "turns": 2,
+   "summary": ""
+  }
+ ]
+}

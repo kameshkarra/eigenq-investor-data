@@ -1,7 +1,7 @@
 {
  "v": 1,
- "basis": "20261223T173925Z-qo6h3b",
- "updated": "2026-12-23T17:39:30.341Z",
+ "basis": "20261223T174745Z-mgqzdv",
+ "updated": "2026-12-23T17:47:50.426Z",
  "holdings": [
   {
    "ticker": "JPM",
@@ -852,6 +852,11 @@
    "why": "",
    "added": "2026-12-23",
    "ticker": "APA"
+  },
+  {
+   "why": "",
+   "added": "2026-12-23",
+   "ticker": "ENB"
   }
  ]
 }

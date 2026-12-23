@@ -1,0 +1,15 @@
+{
+ "v": 1,
+ "id": "20261223T174745Z-mgqzdv",
+ "type": "portfolio.watch.set",
+ "at": "2026-12-23T17:47:45Z",
+ "by": "kameshkarra",
+ "subject": {
+  "ticker": "ENB"
+ },
+ "supersedes": null,
+ "body": {
+  "why": "",
+  "added": "2026-12-23"
+ }
+}

@@ -1,7 +1,16 @@
 {
  "v": 1,
- "basis": "20261223T172728Z-g7xew3",
+ "basis": "20261223T220126Z-srxcxh",
  "threads": [
+  {
+   "id": "20261223T220126Z-srxcxh",
+   "ticker": "CNQ",
+   "title": "I just generated a new report on CNQ (my unshared draft). Review it as a board: ",
+   "started": "2026-12-23",
+   "updated": "2026-12-23",
+   "turns": 1,
+   "summary": ""
+  },
   {
    "id": "20261223T172728Z-g7xew3",
    "ticker": "CVE",

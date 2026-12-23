@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "id": "20261223T220126Z-sst3gx",
+ "type": "thread.turn",
+ "at": "2026-12-23T22:01:26Z",
+ "by": "kameshkarra",
+ "subject": {
+  "thread": "20261223T220126Z-srxcxh",
+  "ticker": "CNQ"
+ },
+ "supersedes": null,
+ "body": {
+  "turn": 1,
+  "question": "I just generated a new report on CNQ (my unshared draft). Review it as a board: check the numbers add up, whether the price is current, recompute the margin of safety from the bear, base and bull values, compare with our last shared report if there is one, and say whether it meets the bar and what would change your mind.",
+  "to": "",
+  "attachments": [],
+  "answer": "**Data check** (Ed)\n\n- **Price is current and in US dollars.** NYSE close on Dec 23 at 4:00 PM ET was **US$45.805** from Tiingo (IEX), and Finnhub had US$45.82, so the two agree. The web gives US$45.88 for the Dec 22 close (Yahoo) and US$45.96 at midday Dec 23 (MarketBeat). As a cross-check, the TSX quote of C$65.85 (intraday, time not confirmed) at about 1.437 CAD per USD (est., middle of the web quotes) works out to about US$45.8. So the price is USD, not CAD, which settles the draft's \"price currency is not stated\" question.\n- **Filings:** the latest annual is the FY2025 40-F, filed Mar 26, 2026. The latest quarter is Q3 FY2026, filed Nov 5, 2026.\n- **Figures:** none are confirmed by two sources. 12 are SEC as-filed only, none conflict, and one check failed.\n- **The +77% jump in net income is now explained** (web, unverified). Most of it is a non-cash gain of about C$3.8B after tax on the AOSP swap in Q4 2025. Adjusted net earnings were flat at C$7.44B, about C$3.58 a share.\n- **The capex figure is from FY2018 (C$4.17B).** FY2025 net capex was **C$6.58B** and abandonment spending was C$0.77B (web, unverified). The 2026 budget is about C$6.0–6.3B. Using the old figure overstates owner earnings by about 25%, which moves value by more than 10%.\n- **Missing:** stock-based pay, debt, equity, diluted shares, buybacks and dividends.\n- **The draft's Q3 shareholder returns don't add up.** C$1.3B of dividends plus C$1.6B of buybacks is C$2.9B, not the C$5.3B stated.\n\n**The conclusion is provisional, so no director may vote \"meets the bar\".**\n\n**Recomputed margin of safety**\n- **The draft's own values check out.** I re-ran its discounted cash flow model and get C$41.4, C$61.5 and C$83.1, weighted 25/50/25 to **C$62**. That is about US$43.1, so the margin is (43.1 − 45.805) ÷ 43.1 = **−6%**, not a 25% discount.\n- **Corrected values** use owner earnings of about C$4.20 a share (est.: CFO C$15.11B minus capex at its C$6.3B run rate, over 2.08B shares):\n\n| Case | Weight | Owner earnings | Growth | Value |\n|---|---|---|---|---|\n| Bear | 25% | C$3.00 | 0% | C$35.5 |\n| Base | 50% | C$4.20 | 1% | C$53.4 |\n| Bull | 25% | C$5.25 | 3% | C$77.3 |\n| **Weighted** | | | | **C$54.9 ≈ US$38.2** |\n\n- **Margin of safety: (38.2 − 45.805) ÷ 38.2 = −20%.** The required margin is at least 40%: it's a cyclical, the commodity price is outside our circle, and the data isn't verified.\n\n**There is no shared CNQ report to compare against and no past CNQ threads.** But your plan already sets a **CNQ zone of about $24–26**. The draft's $43–47 zone contradicts it without any new facts.\n\n**Warren**\n\nI don't think it meets the bar. It's a good business, and the price is more than fair. Long-life, low-decline oil sands assets with no need to keep finding new reserves are about as close to a moat as a price-taker gets. Management hit its net debt target and is sending free cash flow back to owners. But I own a business for what it earns through the cycle, and FY2025 was a year of about US$65 oil. That makes it a fair stand-in for mid-cycle, and on it the shares earn about C$3.58 adjusted, or about C$4.20 in owner earnings. At C$65.85 that is 18x adjusted earnings and roughly a 6.4% owner-earnings yield. The draft's 8.9x mixed a US dollar price with Canadian dollar earnings and counted a non-cash accounting gain as profit. A fine company bought at full price earns you an ordinary return at best. Your $24–26 zone still looks right to me.\n\n**Charlie**\n\nIt doesn't meet the bar. Flip it around: how do you lose money here? You pay a cycle-high price because the last quarter had US$85 oil, a diesel premium and a sulphur windfall. The draft did that three ways: a capex figure eight years out of date, a currency it never converted, and a one-off accounting gain treated as earnings. Three mistakes, all pointing the same way, is no accident. Buybacks of C$800M a month at peak prices are a second risk. Management is rewarded for the payout, not for what it pays per share.\n\n**Ed**\n\nIt doesn't meet the bar, and the result is provisional. The draft's arithmetic is fine. Its inputs are not. Swapping the 2018 capex for the current run rate takes owner earnings from C$5.25 to about C$4.20. Converting the currency moves the weighted value from \"C$62 against $45.8\" to US$38.2. If abandonment spending isn't already in CFO, owner earnings fall to about C$3.85. Even the draft's own C$62 gives only a −6% margin. The edge is negative, so the Kelly fraction is zero. To reach a 40% margin, the price would need to be about **US$23**. At 30%, it would be about US$27. That brackets your $24–26 zone. Before we revisit, I need four things checked against a second source:\n- FY2025 capex, from the 40-F cash flow statement\n- whether abandonment spending sits inside CFO\n- the share count after the 2026 buybacks\n- net debt\n\n**Howard**\n\nIt doesn't meet the bar. Ask what the price already assumes. At US$45.8 the market is paying about 13x GAAP earnings, or 18x adjusted earnings, on a US$65-oil year. That is not a pessimistic price. It assumes Q3's US$85 environment largely lasts. Sentiment on Canadian heavy oil has swung from \"stranded asset\" to \"cash machine\" since the net debt target was hit and the 100% payout was announced. If oil goes back to the mid-$60s, the payout shrinks and the multiple shrinks too. The upside is that oil stays high, which is perhaps a 25% chance of +70% from the bull value. The bear case is 22% below today. That trade-off doesn't favour us. The pendulum is past the midpoint, and the zone is where patience gets paid.\n\n**Thaler**\n\nI dissent on the question itself, not the vote. This is the fifth energy name in two days: COP, CVE, ENB, APA and now CNQ. Every one has failed, and that is information. We're shopping in a sector, not looking at a company. You already own COP, OXY and ENB, and each is small. Your own grow-or-go rule says decide those first. Also notice the draft's framing: \"if CAD, a 25% discount.\" That is an anchor waiting to be used. Here is a better default: settle the total energy weight once, then let a single zone order decide whether anything fills it.\n\n**Board vote**\n\nMotion: CNQ meets the bar for a ≈2% starter at US$45.805 (Dec 23 close).\n\n- **W: Doesn't.** It's a good business, but the margin is −20% against a 40% requirement.\n- **C: Doesn't.** All three input errors flattered the value.\n- **E: Doesn't.** The result is provisional, owner earnings are unverified, and the edge is negative.\n- **H: Doesn't.** The price assumes high oil lasts, and the trade-off is unfavourable.\n- **T: Doesn't.** Set the energy weight first and decide COP, OXY and ENB before adding a fifth name.\n\n**Result: 0 of 5, so the motion fails (provisional).** Your recorded zone of about **$24–26** stands.\n\n**What would change our minds**\n- The price falls to about US$23–27 with the data verified.\n- Or verified owner earnings come in at C$5+ a share at around US$65 WTI.\n- Or the share count falls more than 4% a year from buybacks made below our value.\n\n**Thesis-break triggers**\n- Net debt rises back above C$18B.\n- Buybacks continue above our value while oil falls.\n- An acquisition of more than C$5B.\n- A Horizon or AOSP outage lasting more than a quarter.\n- Ongoing capex above C$7.5B.\n\n**KPIs to watch**\n- Owner earnings per share at mid-cycle oil (CFO minus capex minus abandonment)\n- WCS differential and SCO premium\n- Share count\n- Net debt\n- Operating cost per barrel in oil sands mining\n\n**Review date:** Q4 2026 results and the 2027 budget, around early March 2027.\n\n**Panel takeaway**\n\n- **CNQ doesn't meet the bar: the board voted 0 of 5, and the result is provisional until capex, debt and share count are checked against a second source.** The price is current (US$45.805, Dec 23 close). The draft's arithmetic is correct, but three inputs were wrong: a 2018 capex figure, a price in US dollars set against values in Canadian dollars, and a one-off accounting gain counted as earnings. With those fixed, the weighted value is about **US$38.2**, a **−20% margin of safety** against the 40% we require. Your recorded **$24–26 zone stays**.\n- **The vote is recorded in your app, and a revised report is ready for you to use as your draft if you want it.** It has the corrected cases, the US$24–26 zone and the input fixes. There's no earlier shared CNQ report to compare against.\n- **Question for you:** before we review another energy name, what total energy weight do you want? And do COP, OXY and ENB grow to a meaningful size or go?\n\nThis is education and challenge, not personal financial advice.",
+  "steps": [
+   "Getting the latest CNQ price",
+   "Searching the web: CNQ Canadian Natural Resources NYSE share price latest close",
+   "Getting verified figures for CNQ",
+   "Reading the CNQ report",
+   "Looking through past conversations",
+   "Searching the web: Canadian Natural Resources 2025 annual results: net capital ",
+   "Searching the web: USD/CAD exchange rate December 23 2026",
+   "Recording the board vote on CNQ",
+   "Drafting a revised CNQ report"
+  ],
+  "deep": true,
+  "votes": [
+   {
+    "ticker": "CNQ",
+    "meets": 0,
+    "passed": false
+   }
+  ],
+  "revisions": [
+   {
+    "ticker": "CNQ",
+    "base": "draft",
+    "revises": "",
+    "changes": [
+     "Price confirmed as USD (NYSE close $45.805; TSX C$65.85 at ~1.437 CAD/USD est. ≈ US$45.8); removed the 'if CAD, 25% discount' branch",
+     "Capex replaced: stale FY2018 C$4.17B swapped for FY2025 net capex C$6.58B and the ~C$6.3B run rate (web, unverified); owner earnings C$5.25 → ~C$4.20 est.",
+     "Net income +77% explained by the ~C$3.8B after-tax non-cash AOSP gain; adjusted EPS ≈ C$3.58 used",
+     "P/E corrected from 8.9x (mixed currency, includes one-off) to 12.8x GAAP and 18.4x adjusted",
+     "Cases revised and converted to USD: bear US$24.7, base US$37.2, bull US$53.8; weighted US$38.2 (C$54.9)",
+     "Margin of safety recomputed at −20% (draft's own values give −6% once converted)",
+     "Required margin set at ≥40% (cyclical, outside circle, unverified data), not 25–30%",
+     "Zone changed from $43–47 to the recorded plan zone of ~$24–26",
+     "Flagged that the Q3 shareholder returns don't add up (C$1.3B + C$1.6B ≠ C$5.3B)",
+     "Verdict changed to 'Good business, wrong price'; tenet 12 set to Fail"
+    ],
+    "value": 38,
+    "used": false
+   }
+  ]
+ }
+}

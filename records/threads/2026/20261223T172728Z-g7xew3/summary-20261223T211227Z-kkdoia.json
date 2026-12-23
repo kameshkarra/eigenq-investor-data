@@ -1,0 +1,15 @@
+{
+ "v": 1,
+ "id": "20261223T211227Z-kkdoia",
+ "type": "thread.summary",
+ "at": "2026-12-23T21:12:27Z",
+ "by": "kameshkarra",
+ "subject": {
+  "thread": "20261223T172728Z-g7xew3",
+  "ticker": "CVE"
+ },
+ "supersedes": null,
+ "body": {
+  "summary": "The owner asked the board to review their unshared CVE draft: check the numbers and price, recompute the margin of safety from the bear, base and bull values, and say whether it meets the bar. The board voted 0 of 5 that it does not (provisional), correcting the draft's currency and capex to a weighted value of about US$20.8, a margin of safety of about -26% at the Dec 23 close of US$26.305, and a buy zone of US$11.5-12.5 (C$16.5-18). No trade is approved, and open questions are whether any energy stock besides COP should become a meaningful position and whether CVE should be a zone only, with"
+ }
+}

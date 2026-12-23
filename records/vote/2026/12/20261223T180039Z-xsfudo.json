@@ -1,0 +1,52 @@
+{
+ "v": 1,
+ "id": "20261223T180039Z-xsfudo",
+ "type": "vote.board",
+ "at": "2026-12-23T18:00:39Z",
+ "by": "kameshkarra",
+ "subject": {
+  "ticker": "ENB"
+ },
+ "supersedes": null,
+ "body": {
+  "ticker": "ENB",
+  "date": "2026-12-23",
+  "motion": "Meets the bar to grow ENB to a ≈2% position",
+  "kind": "starter",
+  "of": 5,
+  "need": 4,
+  "starter": "",
+  "proposedStarter": "≈2%",
+  "votes": [
+   {
+    "who": "W",
+    "vote": "doesnt",
+    "reason": "Fine toll road, but value ≈US$18.5 vs US$48.97; even the generous bull case is below the price"
+   },
+   {
+    "who": "C",
+    "vote": "doesnt",
+    "reason": "Dividend exceeds free cash flow and is funded by borrowing; the incentives favour building"
+   },
+   {
+    "who": "E",
+    "vote": "doesnt",
+    "reason": "Margin of safety −165% (provisional: maintenance capex and the revenue conflict are unverified)"
+   },
+   {
+    "who": "H",
+    "vote": "doesnt",
+    "reason": "Price assumes the bond-like case; ≈8.4% implied return at ≈5.9× leverage is poor asymmetry"
+   },
+   {
+    "who": "T",
+    "vote": "doesnt",
+    "reason": "Grow or go: a sub-1% position held for the yield is mental accounting; an index or Treasuries beat it"
+   }
+  ],
+  "meets": 0,
+  "passed": false,
+  "price": 48.965,
+  "priceDate": "2026-12-23"
+ }
+}

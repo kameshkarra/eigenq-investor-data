@@ -578,7 +578,29 @@
      "record": "20261223T174150Z-w2rkbe"
     }
    ]
+  },
+  "ENB": {
+   "date": "2026-12-23",
+   "motion": "Meets the bar to grow ENB to a ≈2% position",
+   "kind": "starter",
+   "meets": 0,
+   "of": 5,
+   "passed": false,
+   "starter": "",
+   "record": "20261223T180039Z-xsfudo",
+   "history": [
+    {
+     "date": "2026-12-23",
+     "motion": "Meets the bar to grow ENB to a ≈2% position",
+     "kind": "starter",
+     "meets": 0,
+     "of": 5,
+     "passed": false,
+     "starter": "",
+     "record": "20261223T180039Z-xsfudo"
+    }
+   ]
   }
  },
- "updated": "2026-12-23T17:41:51.879Z"
+ "updated": "2026-12-23T18:00:41.126Z"
 }

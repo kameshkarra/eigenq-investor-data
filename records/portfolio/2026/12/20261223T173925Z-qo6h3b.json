@@ -1,0 +1,15 @@
+{
+ "v": 1,
+ "id": "20261223T173925Z-qo6h3b",
+ "type": "portfolio.watch.set",
+ "at": "2026-12-23T17:39:25Z",
+ "by": "kameshkarra",
+ "subject": {
+  "ticker": "APA"
+ },
+ "supersedes": null,
+ "body": {
+  "why": "",
+  "added": "2026-12-23"
+ }
+}

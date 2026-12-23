@@ -1,7 +1,7 @@
 {
  "v": 1,
- "basis": "20261223T171515Z-ujadek",
- "updated": "2026-12-23T17:15:20.379Z",
+ "basis": "20261223T173925Z-qo6h3b",
+ "updated": "2026-12-23T17:39:30.341Z",
  "holdings": [
   {
    "ticker": "JPM",
@@ -847,6 +847,11 @@
    "why": "",
    "added": "2026-12-23",
    "ticker": "CVE"
+  },
+  {
+   "why": "",
+   "added": "2026-12-23",
+   "ticker": "APA"
   }
  ]
 }

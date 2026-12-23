@@ -10,7 +10,7 @@
  "supersedes": null,
  "body": {
   "date": "2026-12-22",
-  "kind": "intraday",
+  "kind": "close",
   "total": 344053.63,
   "byAccount": {
    "Self-Directed …8282": 52.07,

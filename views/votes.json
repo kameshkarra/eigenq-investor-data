@@ -24,15 +24,25 @@
    ]
   },
   "INTU": {
-   "date": "2026-12-14",
-   "motion": "Initiate Intuit (INTU), ≈2% in the IRA, one purchase ≤ ~$277, after Dec 20 and pre-clearance",
+   "date": "2026-12-23",
+   "motion": "Meets the bar for the planned ≈2% starter at $276.16 (plan zone $258–277)",
    "kind": "starter",
-   "meets": 3,
-   "of": 4,
-   "passed": true,
-   "starter": "≈2%",
-   "record": "20261214T180100Z-xubjvx",
+   "meets": 0,
+   "of": 5,
+   "passed": false,
+   "starter": "",
+   "record": "20261223T170024Z-n7x46m",
    "history": [
+    {
+     "date": "2026-12-23",
+     "motion": "Meets the bar for the planned ≈2% starter at $276.16 (plan zone $258–277)",
+     "kind": "starter",
+     "meets": 0,
+     "of": 5,
+     "passed": false,
+     "starter": "",
+     "record": "20261223T170024Z-n7x46m"
+    },
     {
      "date": "2026-12-14",
      "motion": "Initiate Intuit (INTU), ≈2% in the IRA, one purchase ≤ ~$277, after Dec 20 and pre-clearance",
@@ -516,5 +526,5 @@
    ]
   }
  },
- "updated": "2026-12-22T18:58:32.492Z"
+ "updated": "2026-12-23T17:00:26.846Z"
 }

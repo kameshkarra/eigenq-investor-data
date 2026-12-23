@@ -1,0 +1,52 @@
+{
+ "v": 1,
+ "id": "20261223T170024Z-n7x46m",
+ "type": "vote.board",
+ "at": "2026-12-23T17:00:24Z",
+ "by": "kameshkarra",
+ "subject": {
+  "ticker": "INTU"
+ },
+ "supersedes": null,
+ "body": {
+  "ticker": "INTU",
+  "date": "2026-12-23",
+  "motion": "Meets the bar for the planned ≈2% starter at $276.16 (plan zone $258–277)",
+  "kind": "starter",
+  "of": 5,
+  "need": 4,
+  "starter": "",
+  "proposedStarter": "≈2%",
+  "votes": [
+   {
+    "who": "W",
+    "vote": "abstain",
+    "reason": "Fine franchise; provisional until cash taxes are verified; 35% vs 40% needed"
+   },
+   {
+    "who": "C",
+    "vote": "doesnt",
+    "reason": "The headline owner earnings included a one-time tax gift; not buying a windfall"
+   },
+   {
+    "who": "E",
+    "vote": "abstain",
+    "reason": "Data gate: owner-earnings base est., moves value >10%; no 'meets' allowed"
+   },
+   {
+    "who": "H",
+    "vote": "doesnt",
+    "reason": "Price above the bear case; high uncertainty needs 40%, ceiling about $256"
+   },
+   {
+    "who": "T",
+    "vote": "doesnt",
+    "reason": "Anchored on the Dec 14 zone; wait for the 10-Q tax data and the Feb quarter"
+   }
+  ],
+  "meets": 0,
+  "passed": false,
+  "price": 276.16,
+  "priceDate": "2026-12-23"
+ }
+}

@@ -1,0 +1,52 @@
+{
+ "v": 1,
+ "id": "20261223T172657Z-narqkh",
+ "type": "vote.board",
+ "at": "2026-12-23T17:26:57Z",
+ "by": "kameshkarra",
+ "subject": {
+  "ticker": "CVE"
+ },
+ "supersedes": null,
+ "body": {
+  "ticker": "CVE",
+  "date": "2026-12-23",
+  "motion": "Meets the bar for a ≈2% starter (cyclical, 2–3% sizing) at US$26.405",
+  "kind": "starter",
+  "of": 5,
+  "need": 4,
+  "starter": "",
+  "proposedStarter": "≈2%",
+  "votes": [
+   {
+    "who": "W",
+    "vote": "doesnt",
+    "reason": "Good low-cost operator, but ≈US$16.7 of value against US$26.41"
+   },
+   {
+    "who": "C",
+    "vote": "doesnt",
+    "reason": "Buying at record cracks; mixing currencies hid a −58% margin"
+   },
+   {
+    "who": "E",
+    "vote": "doesnt",
+    "reason": "Provisional: capex/net debt unverified, but even 60% higher owner earnings give ~0% margin"
+   },
+   {
+    "who": "H",
+    "vote": "doesnt",
+    "reason": "Price implies ~9% a year growth for a decade on normal earnings"
+   },
+   {
+    "who": "T",
+    "vote": "doesnt",
+    "reason": "A fourth small energy name breaks grow-or-go; studied today"
+   }
+  ],
+  "meets": 0,
+  "passed": false,
+  "price": 26.405,
+  "priceDate": "2026-12-23"
+ }
+}

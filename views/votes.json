@@ -610,7 +610,29 @@
      "record": "20261223T180039Z-xsfudo"
     }
    ]
+  },
+  "CNQ": {
+   "date": "2026-12-23",
+   "motion": "Meets the bar for a ≈2% starter at US$45.805",
+   "kind": "starter",
+   "meets": 0,
+   "of": 5,
+   "passed": false,
+   "starter": "",
+   "record": "20261223T220054Z-3geezb",
+   "history": [
+    {
+     "date": "2026-12-23",
+     "motion": "Meets the bar for a ≈2% starter at US$45.805",
+     "kind": "starter",
+     "meets": 0,
+     "of": 5,
+     "passed": false,
+     "starter": "",
+     "record": "20261223T220054Z-3geezb"
+    }
+   ]
   }
  },
- "updated": "2026-12-23T21:11:46.350Z"
+ "updated": "2026-12-23T22:00:56.368Z"
 }

@@ -1,0 +1,52 @@
+{
+ "v": 1,
+ "id": "20261223T220054Z-3geezb",
+ "type": "vote.board",
+ "at": "2026-12-23T22:00:54Z",
+ "by": "kameshkarra",
+ "subject": {
+  "ticker": "CNQ"
+ },
+ "supersedes": null,
+ "body": {
+  "ticker": "CNQ",
+  "date": "2026-12-23",
+  "motion": "Meets the bar for a ≈2% starter at US$45.805",
+  "kind": "starter",
+  "of": 5,
+  "need": 4,
+  "starter": "",
+  "proposedStarter": "≈2%",
+  "votes": [
+   {
+    "who": "W",
+    "vote": "doesnt",
+    "reason": "Fine business at a full price; −20% margin vs 40% required"
+   },
+   {
+    "who": "C",
+    "vote": "doesnt",
+    "reason": "Stale capex, unconverted currency and a one-off gain all flattered value"
+   },
+   {
+    "who": "E",
+    "vote": "doesnt",
+    "reason": "Provisional: capex/SBC unverified; edge negative, Kelly zero"
+   },
+   {
+    "who": "H",
+    "vote": "doesnt",
+    "reason": "Price assumes high oil persists; asymmetry unfavourable"
+   },
+   {
+    "who": "T",
+    "vote": "doesnt",
+    "reason": "Set the energy weight and decide COP/OXY/ENB before a fifth name"
+   }
+  ],
+  "meets": 0,
+  "passed": false,
+  "price": 45.805,
+  "priceDate": "2026-12-23"
+ }
+}

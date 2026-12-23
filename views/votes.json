@@ -556,7 +556,29 @@
      "record": "20261223T172155Z-e2jfpc"
     }
    ]
+  },
+  "APA": {
+   "date": "2026-12-23",
+   "motion": "Meets the bar for a ≈2% starter position",
+   "kind": "starter",
+   "meets": 0,
+   "of": 5,
+   "passed": false,
+   "starter": "",
+   "record": "20261223T174150Z-w2rkbe",
+   "history": [
+    {
+     "date": "2026-12-23",
+     "motion": "Meets the bar for a ≈2% starter position",
+     "kind": "starter",
+     "meets": 0,
+     "of": 5,
+     "passed": false,
+     "starter": "",
+     "record": "20261223T174150Z-w2rkbe"
+    }
+   ]
   }
  },
- "updated": "2026-12-23T17:27:00.277Z"
+ "updated": "2026-12-23T17:41:51.879Z"
 }

@@ -1,0 +1,52 @@
+{
+ "v": 1,
+ "id": "20261223T174150Z-w2rkbe",
+ "type": "vote.board",
+ "at": "2026-12-23T17:41:50Z",
+ "by": "kameshkarra",
+ "subject": {
+  "ticker": "APA"
+ },
+ "supersedes": null,
+ "body": {
+  "ticker": "APA",
+  "date": "2026-12-23",
+  "motion": "Meets the bar for a ≈2% starter position",
+  "kind": "starter",
+  "of": 5,
+  "need": 4,
+  "starter": "",
+  "proposedStarter": "≈2%",
+  "votes": [
+   {
+    "who": "W",
+    "vote": "doesnt",
+    "reason": "No moat, depleting assets; 34.6% margin is below the 40% a high-uncertainty cyclical needs"
+   },
+   {
+    "who": "C",
+    "vote": "doesnt",
+    "reason": "Zone set with the wrong hurdle; Egypt, NCI and 2027 capex unresolved; third small E&P adds clutter"
+   },
+   {
+    "who": "E",
+    "vote": "doesnt",
+    "reason": "Provisional: FCF anchor is web guidance, capex/debt/NCI missing; MoS 34.6% (22% at 0% terminal) < 40%"
+   },
+   {
+    "who": "H",
+    "vote": "doesnt",
+    "reason": "Price implies ~$3.50/sh flat FCF, about what 2027 capex leaves; not yet asymmetric"
+   },
+   {
+    "who": "T",
+    "vote": "doesnt",
+    "reason": "First study day, and an energy ETF or adding to COP does the same job with less narrative risk"
+   }
+  ],
+  "meets": 0,
+  "passed": false,
+  "price": 41.6,
+  "priceDate": "2026-12-23"
+ }
+}

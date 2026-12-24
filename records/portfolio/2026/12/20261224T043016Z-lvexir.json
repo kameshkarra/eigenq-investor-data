@@ -1,0 +1,15 @@
+{
+ "v": 1,
+ "id": "20261224T043016Z-lvexir",
+ "type": "portfolio.watch.set",
+ "at": "2026-12-24T04:30:16Z",
+ "by": "kameshkarra",
+ "subject": {
+  "ticker": "SU"
+ },
+ "supersedes": null,
+ "body": {
+  "why": "",
+  "added": "2026-12-23"
+ }
+}

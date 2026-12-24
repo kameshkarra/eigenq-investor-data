@@ -1,7 +1,16 @@
 {
  "v": 1,
- "basis": "20261223T220126Z-srxcxh",
+ "basis": "20261224T043744Z-irx4kq",
  "threads": [
+  {
+   "id": "20261224T043744Z-irx4kq",
+   "ticker": "SU",
+   "title": "What would make you sell SU?",
+   "started": "2026-12-24",
+   "updated": "2026-12-23",
+   "turns": 1,
+   "summary": ""
+  },
   {
    "id": "20261223T220126Z-srxcxh",
    "ticker": "CNQ",

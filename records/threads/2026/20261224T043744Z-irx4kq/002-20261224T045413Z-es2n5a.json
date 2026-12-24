@@ -1,0 +1,25 @@
+{
+ "v": 1,
+ "id": "20261224T045413Z-es2n5a",
+ "type": "thread.turn",
+ "at": "2026-12-24T04:54:13Z",
+ "by": "kameshkarra",
+ "subject": {
+  "thread": "20261224T043744Z-irx4kq",
+  "ticker": "SU"
+ },
+ "supersedes": null,
+ "body": {
+  "turn": 2,
+  "question": "Is it a buy now?",
+  "to": "",
+  "attachments": [],
+  "answer": "**Data check** (Ed)\n- **Price:** US$67.59 at the NYSE close on Dec 23, 4:00 PM ET. Tiingo and Finnhub agree, and nyse.com and Kraken confirm it. The market is closed now, so this is the latest price. On the TSX, the only quote I could find was C$97.61 at 11:54 AM ET, which implies about US$0.69 per C$.\n- **Filings:** the data service has 8 figures as filed and none confirmed by a second source. Missing are operating cash flow, capex, stock pay, debt, equity and diluted shares. Revenue is from 2017, so it's stale.\n- **Value:** the report's values are C$59 / C$96 / C$135. Weighted 25/50/25, that's C$96.5. At 0.69 that's about US$66.6. Margin of safety: (66.6 − 67.59) ÷ 66.6 ≈ **−1.5%**.\n- **Provisional:** the C$7 owner-earnings base is an estimate, and it moves value by far more than 10%. So **no director may vote \"meets the bar.\"**\n- **Rules:** a C$120 analyst target arrived Dec 23, and it is still Dec 23 in Hawaii. That blocks a vote today. Today is also the day you started studying SU, which blocks a trade.\n\n**Warren**\nNo, it's not a buy. It's a decent business at a full price. You'd pay about what my own estimate says it's worth, and that estimate already gives credit for a strong cycle. For a commodity producer with unverified cash flow, I want to pay well under value, not about the same. The business may be fine. The price leaves no room for my mistakes.\n\n**Charlie**\nNo. You'd be buying a record quarter. Management is buying back C$750M of stock a month at this price, so they're already the eager buyer. You don't need to join them. And your rules block it today anyway.\n\n**Ed**\nNo. The numbers aren't close. A 40% margin, the hurdle we used this week for CNQ, CVE and APA, needs about **US$40**, roughly 41% below today's price. Even a 30% hurdle needs about US$46.6. The shared report's US$49–53 zone gives only about 20–26% margin against the corrected value, so it's too generous. Kelly logic: with an expected edge near zero, the right position size is zero.\n\n**Howard**\nNo. Ask what the price already assumes. At about C$97.6, the price only works if normalized owner earnings are around C$7 a share, which is the base case. That's well above the C$4.85 GAAP EPS for FY2025. Use C$4.85 as the anchor and the same DCF gives about C$67, or roughly US$46. So the market is paying for strong margins lasting. Sentiment is warm: record results, an activist involved, rising price targets. That's when you lose money in cyclicals, not when you make it.\n\n**Thaler**\nNo, and I'd challenge the urge behind the question. Four energy names failed this week, and SU is the fifth. When everything fails, it's tempting to lower the bar for the \"best of a bad lot.\" You also hold COP, OXY and ENB already. If you want more oil exposure, decide that as a portfolio question first. An index fund or Treasuries clears your third hurdle easily against a −1.5% margin.\n\n**Board vote**\nNot taken. Under your rules, no vote on the day an outside recommendation arrives, and the Dec 23 C$120 target arrived today. If a vote were held, every director has said \"doesn't\" (provisional). The framework conclusion is **\"decent business, wrong price; worth deeper work.\"** Nothing is recorded.\n\n**Panel takeaway**\n- At US$67.59 the margin of safety is about −1.5% against a 30–40% requirement. That's \"wait\", not a buy. A provisional zone is about **US$38–40** (40% hurdle), not the report's US$49–53.\n- Before any zone counts, verify FY2025 capex, operating cash flow, net debt and diluted shares when the FY2026 40-F comes out (around late Feb 2027).\n- Question for you: should SU be a zone-only watchlist entry, with the sell rules from my last answer written now, subject to a total energy cap you set first?",
+  "steps": [
+   "Getting the latest SU price",
+   "Searching the web: Suncor Energy SU latest share price NYSE and TSX, date and t",
+   "Getting verified figures for SU"
+  ],
+  "deep": true
+ }
+}

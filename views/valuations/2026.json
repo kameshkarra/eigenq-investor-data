@@ -64,8 +64,24 @@
    "behind": 25,
    "record": "20261223T235959Z-amz4bf",
    "at": "2026-12-23T21:08:29.769Z"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "close",
+   "total": 345467.28,
+   "byAccount": {
+    "Self-Directed …8282": 53.31,
+    "Stock Plan …9663": 47032.54,
+    "Tortoise IRA …9424": 39384.45,
+    "IRA …9687": 3283.56,
+    "Fidelity HSA …8145": 13975.71,
+    "Empower 401(k) …3850": 241737.7
+   },
+   "behind": 0,
+   "record": "20261224T235959Z-amz4bf",
+   "at": "2026-12-25T23:15:51.895Z"
   }
  ],
- "basis": "20261223T235959Z-amz4bf",
- "updated": "2026-12-23T21:08:29.769Z"
+ "basis": "20261224T235959Z-amz4bf",
+ "updated": "2026-12-25T23:15:51.895Z"
 }

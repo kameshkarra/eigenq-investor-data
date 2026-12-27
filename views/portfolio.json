@@ -1,7 +1,7 @@
 {
  "v": 1,
- "basis": "20261224T043016Z-lvexir",
- "updated": "2026-12-24T04:30:20.808Z",
+ "basis": "20261227T172819Z-kdjrgv",
+ "updated": "2026-12-27T17:28:24.328Z",
  "holdings": [
   {
    "ticker": "JPM",
@@ -867,6 +867,11 @@
    "why": "",
    "added": "2026-12-23",
    "ticker": "SU"
+  },
+  {
+   "why": "",
+   "added": "2026-12-27",
+   "ticker": "AXP"
   }
  ]
 }

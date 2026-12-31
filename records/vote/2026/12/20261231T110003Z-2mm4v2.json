@@ -1,0 +1,54 @@
+{
+ "v": 1,
+ "id": "20261231T110003Z-2mm4v2",
+ "type": "vote.board",
+ "at": "2026-12-31T11:00:03Z",
+ "by": "kameshkarra",
+ "subject": {
+  "ticker": "JEF"
+ },
+ "supersedes": null,
+ "body": {
+  "ticker": "JEF",
+  "date": "2026-12-31",
+  "motion": "JEF meets the bar for a ≈1.5% starter in the IRA (counts ≈3% under the financial double-count rule) at $40.16 (Dec 30 close)",
+  "kind": "starter",
+  "of": 5,
+  "need": 4,
+  "starter": "",
+  "proposedStarter": "≈1.5%",
+  "votes": [
+   {
+    "who": "W",
+    "vote": "doesnt",
+    "reason": "A fair price for a decent, people-dependent franchise; the margin is 16.4%, not the 30%+ required."
+   },
+   {
+    "who": "C",
+    "vote": "doesnt",
+    "reason": "7.6x leverage plus the owner's JPM and job exposure make this a doubled bet on one industry."
+   },
+   {
+    "who": "E",
+    "vote": "doesnt",
+    "reason": "Provisional (share count moves value 12.4%); the edge is too thin for any Kelly fraction after the double count."
+   },
+   {
+    "who": "H",
+    "vote": "doesnt",
+    "reason": "Priced on peak-cycle investment banking earnings; −23%/+75% asymmetry not enough for the opacity."
+   },
+   {
+    "who": "T",
+    "vote": "doesnt",
+    "reason": "Anchored on a stale buy price; familiarity, not edge; the index already owns it."
+   }
+  ],
+  "meets": 0,
+  "passed": false,
+  "price": 40.16,
+  "priceDate": "2026-12-30",
+  "via": "overnight review",
+  "thread": "20261231T110003Z-nreaz3"
+ }
+}

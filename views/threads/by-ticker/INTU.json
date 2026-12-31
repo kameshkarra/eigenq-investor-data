@@ -1,7 +1,16 @@
 {
  "v": 1,
- "basis": "20261223T170130Z-aged5m",
+ "basis": "20261231T110003Z-2dulzj",
  "threads": [
+  {
+   "id": "20261231T110003Z-2dulzj",
+   "ticker": "INTU",
+   "title": "Overnight review: INTU",
+   "started": "2026-12-31",
+   "updated": "2026-12-31",
+   "turns": 1,
+   "summary": "Wonderful business; price just above the zone. The board voted 0 of 5 (not provisional): after removing the verified FY2026 one-off $1.17B cash-tax benefit, the weighted value is $453.75, so $275.70 (close Dec 30) is a 39.2% margin of safety vs the 40% required. The proposed zone is $250–272."
+  },
   {
    "id": "20261223T170130Z-aged5m",
    "ticker": "INTU",

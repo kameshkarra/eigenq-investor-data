@@ -1,0 +1,15 @@
+{
+ "v": 1,
+ "basis": "20261231T110003Z-nreaz3",
+ "threads": [
+  {
+   "id": "20261231T110003Z-nreaz3",
+   "ticker": "JEF",
+   "title": "Overnight review: JEF",
+   "started": "2026-12-31",
+   "updated": "2026-12-31",
+   "turns": 1,
+   "summary": "Decent cyclical franchise, wrong price for its uncertainty: the board voted 0 of 5 (provisional) that a ≈1.5% starter meets the bar. At $40.16 (Dec 30 close) the margin of safety is 16.4% against a recomputed weighted value of ≈$48 (vs $58 in the Dec 18 report), short of the 30–40% required, and financial names count double next to the large JPM holding."
+  }
+ ]
+}

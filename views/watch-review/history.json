@@ -1,0 +1,151 @@
+{
+ "v": 1,
+ "runs": [
+  {
+   "v": 1,
+   "at": "2026-12-31T11:00:03.542Z",
+   "date": "2026-12-31",
+   "session": "2026-12-30",
+   "pricesReady": true,
+   "watchlist": 28,
+   "shortlist": [
+    {
+     "ticker": "INTU",
+     "reasons": [
+      "at or below the buy price"
+     ],
+     "status": "done",
+     "vote": {
+      "meets": 0,
+      "of": 5,
+      "passed": false,
+      "motion": "Meets the bar for the planned ≈2% starter at $275.70 (close Dec 30, 2026), measured against the corrected weighted value of $453.75",
+      "starter": ""
+     },
+     "thread": "20261231T110003Z-2dulzj",
+     "verdict": "Wonderful business; price just above the zone"
+    },
+    {
+     "ticker": "JEF",
+     "reasons": [
+      "at or below the buy price"
+     ],
+     "status": "done",
+     "vote": {
+      "meets": 0,
+      "of": 5,
+      "passed": false,
+      "motion": "JEF meets the bar for a ≈1.5% starter in the IRA (counts ≈3% under the financial double-count rule) at $40.16 (Dec 30 close)",
+      "starter": ""
+     },
+     "thread": "20261231T110003Z-nreaz3",
+     "verdict": "Decent cyclical franchise; not cheap enough for its uncertainty (provisional)"
+    },
+    {
+     "ticker": "ALLY",
+     "reasons": [
+      "at or below the buy price"
+     ],
+     "status": "done",
+     "vote": {
+      "meets": 0,
+      "of": 5,
+      "passed": false,
+      "motion": "ALLY meets the bar for a ≈1% starter (≈2% effective, financials count double) at $36.96 (Dec 30 close)",
+      "starter": ""
+     },
+     "thread": "20261231T110003Z-hcdfcz",
+     "verdict": "Decent franchise at a fair price; not a margin of safety"
+    }
+   ],
+   "alsoFlagged": [
+    {
+     "ticker": "SNDK",
+     "reasons": [
+      "at or below the buy price"
+     ]
+    },
+    {
+     "ticker": "RIG",
+     "reasons": [
+      "at or below the buy price"
+     ]
+    },
+    {
+     "ticker": "BKNG",
+     "reasons": [
+      "at or below the buy price"
+     ]
+    },
+    {
+     "ticker": "ADBE",
+     "reasons": [
+      "at or below the buy price"
+     ]
+    },
+    {
+     "ticker": "APA",
+     "reasons": [
+      "at or below the buy price"
+     ]
+    },
+    {
+     "ticker": "CNQ",
+     "reasons": [
+      "at or below the buy price"
+     ]
+    },
+    {
+     "ticker": "DBMF",
+     "reasons": [
+      "moved -5.1% on 2026-12-30",
+      "no shared report yet"
+     ]
+    },
+    {
+     "ticker": "ZTS",
+     "reasons": [
+      "no shared report yet"
+     ]
+    },
+    {
+     "ticker": "OC",
+     "reasons": [
+      "no shared report yet"
+     ]
+    },
+    {
+     "ticker": "HD",
+     "reasons": [
+      "no shared report yet"
+     ]
+    },
+    {
+     "ticker": "ZS",
+     "reasons": [
+      "no shared report yet"
+     ]
+    },
+    {
+     "ticker": "COP",
+     "reasons": [
+      "no shared report yet"
+     ]
+    },
+    {
+     "ticker": "RELX",
+     "reasons": [
+      "no shared report yet"
+     ]
+    },
+    {
+     "ticker": "CRM",
+     "reasons": [
+      "no shared report yet"
+     ]
+    }
+   ],
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "v": 1,
+ "id": "20261231T110003Z-guu73j",
+ "type": "vote.board",
+ "at": "2026-12-31T11:00:03Z",
+ "by": "kameshkarra",
+ "subject": {
+  "ticker": "INTU"
+ },
+ "supersedes": null,
+ "body": {
+  "ticker": "INTU",
+  "date": "2026-12-31",
+  "motion": "Meets the bar for the planned ≈2% starter at $275.70 (close Dec 30, 2026), measured against the corrected weighted value of $453.75",
+  "kind": "starter",
+  "of": 5,
+  "need": 4,
+  "starter": "",
+  "proposedStarter": "≈2%",
+  "votes": [
+   {
+    "who": "W",
+    "vote": "doesnt",
+    "reason": "A 39.2% margin is short of the 40% required; I'd look again at $272 or below."
+   },
+   {
+    "who": "C",
+    "vote": "doesnt",
+    "reason": "High uncertainty means 40%, not 39; the company's own $321 buybacks show the cost of loosening a rule."
+   },
+   {
+    "who": "E",
+    "vote": "doesnt",
+    "reason": "The edge is real, but the 0.8-point shortfall sits inside model error; size is zero above the zone and ≈1.5–2% in it, because the name counts double."
+   },
+   {
+    "who": "H",
+    "vote": "doesnt",
+    "reason": "The asymmetry is attractive and the price is below the bear-case value, but the written zone starts at $272; prepare, don't chase $4."
+   },
+   {
+    "who": "T",
+    "vote": "doesnt",
+    "reason": "It sits inside the old anchor and the scanner triggered the review; the cooling-off is part of the process."
+   }
+  ],
+  "meets": 0,
+  "passed": false,
+  "price": 275.7,
+  "priceDate": "2026-12-30",
+  "via": "overnight review",
+  "thread": "20261231T110003Z-2dulzj"
+ }
+}

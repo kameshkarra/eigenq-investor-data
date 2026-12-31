@@ -1,0 +1,54 @@
+{
+ "v": 1,
+ "id": "20261231T110003Z-54ehea",
+ "type": "vote.board",
+ "at": "2026-12-31T11:00:03Z",
+ "by": "kameshkarra",
+ "subject": {
+  "ticker": "ALLY"
+ },
+ "supersedes": null,
+ "body": {
+  "ticker": "ALLY",
+  "date": "2026-12-31",
+  "motion": "ALLY meets the bar for a ≈1% starter (≈2% effective, financials count double) at $36.96 (Dec 30 close)",
+  "kind": "starter",
+  "of": 5,
+  "need": 4,
+  "starter": "",
+  "proposedStarter": "≈1%",
+  "votes": [
+   {
+    "who": "W",
+    "vote": "doesnt",
+    "reason": "Good franchise at a fair price; 16% off $44 is not a margin of safety for a lender."
+   },
+   {
+    "who": "C",
+    "vote": "doesnt",
+    "reason": "Levered consumer lender stacked on the owner's job and JPM stock; correlation he doesn't need."
+   },
+   {
+    "who": "E",
+    "vote": "doesnt",
+    "reason": "16.1% margin vs ≥30–40% required; 25% odds of −42%; half-Kelly size too small to matter."
+   },
+   {
+    "who": "H",
+    "vote": "doesnt",
+    "reason": "Price assumes ~9% ROTCE (fair, not pessimistic) late in the credit cycle with delinquencies drifting up."
+   },
+   {
+    "who": "T",
+    "vote": "doesnt",
+    "reason": "Alert came from an anchored zone; second financial in two days; doesn't clear the index-fund hurdle."
+   }
+  ],
+  "meets": 0,
+  "passed": false,
+  "price": 36.96,
+  "priceDate": "2026-12-30",
+  "via": "overnight review",
+  "thread": "20261231T110003Z-hcdfcz"
+ }
+}

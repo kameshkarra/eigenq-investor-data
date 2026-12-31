@@ -1,0 +1,15 @@
+{
+ "v": 1,
+ "basis": "20261231T110003Z-hcdfcz",
+ "threads": [
+  {
+   "id": "20261231T110003Z-hcdfcz",
+   "ticker": "ALLY",
+   "title": "Overnight review: ALLY",
+   "started": "2026-12-31",
+   "updated": "2026-12-31",
+   "turns": 1,
+   "summary": "Decent franchise at a fair price, not a margin of safety: the board voted 0 of 5 against a ≈1% starter (counts double as a financial) at $36.96 (Dec 30 close), because the corrected weighted value is $44.04 (bear $21 / base $48 / bull $59), a 16.1% margin vs the ≥30–40% required for a cyclical lender. The Dec 18 report's $36–38 zone used preferred-inclusive book and no retention, so the working zo"
+  }
+ ]
+}

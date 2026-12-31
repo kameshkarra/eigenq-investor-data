@@ -1,7 +1,16 @@
 {
  "v": 1,
- "basis": "20261224T043744Z-irx4kq",
+ "basis": "20261231T043742Z-aqtapg",
  "threads": [
+  {
+   "id": "20261231T043742Z-aqtapg",
+   "ticker": "AXP",
+   "title": "I just generated a new report on AXP (my unshared draft). Review it as a board: ",
+   "started": "2026-12-31",
+   "updated": "2026-12-30",
+   "turns": 1,
+   "summary": ""
+  },
   {
    "id": "20261224T043744Z-irx4kq",
    "ticker": "SU",

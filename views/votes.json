@@ -632,7 +632,29 @@
      "record": "20261223T220054Z-3geezb"
     }
    ]
+  },
+  "AXP": {
+   "date": "2026-12-30",
+   "motion": "Meets the bar for a ≈1–1.5% starter (financials count double)",
+   "kind": "starter",
+   "meets": 0,
+   "of": 5,
+   "passed": false,
+   "starter": "",
+   "record": "20261231T043713Z-qa2war",
+   "history": [
+    {
+     "date": "2026-12-30",
+     "motion": "Meets the bar for a ≈1–1.5% starter (financials count double)",
+     "kind": "starter",
+     "meets": 0,
+     "of": 5,
+     "passed": false,
+     "starter": "",
+     "record": "20261231T043713Z-qa2war"
+    }
+   ]
   }
  },
- "updated": "2026-12-23T22:00:56.368Z"
+ "updated": "2026-12-31T04:37:15.419Z"
 }

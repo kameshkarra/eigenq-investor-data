@@ -1,0 +1,52 @@
+{
+ "v": 1,
+ "id": "20261231T043713Z-qa2war",
+ "type": "vote.board",
+ "at": "2026-12-31T04:37:13Z",
+ "by": "kameshkarra",
+ "subject": {
+  "ticker": "AXP"
+ },
+ "supersedes": null,
+ "body": {
+  "ticker": "AXP",
+  "date": "2026-12-30",
+  "motion": "Meets the bar for a ≈1–1.5% starter (financials count double)",
+  "kind": "starter",
+  "of": 5,
+  "need": 4,
+  "starter": "",
+  "proposedStarter": "≈1–1.5%",
+  "votes": [
+   {
+    "who": "W",
+    "vote": "doesnt",
+    "reason": "Wonderful franchise at a fair price; a 4.9% margin vs 30% required (provisional)"
+   },
+   {
+    "who": "C",
+    "vote": "doesnt",
+    "reason": "The draft's zone put the price inside it by using CFO for a lender; the corrected value leaves no margin"
+   },
+   {
+    "who": "E",
+    "vote": "doesnt",
+    "reason": "Provisional: the value base is an estimate and EPS quality is unverified; no measurable edge at 5%"
+   },
+   {
+    "who": "H",
+    "vote": "doesnt",
+    "reason": "Benign credit plus a reserve release means paying a full price for near-peak earnings"
+   },
+   {
+    "who": "T",
+    "vote": "doesnt",
+    "reason": "Financial concentration (job, JPM, SCHW, BRK look-through); 13F origin; wait"
+   }
+  ],
+  "meets": 0,
+  "passed": false,
+  "price": 301.47,
+  "priceDate": "2026-12-30"
+ }
+}

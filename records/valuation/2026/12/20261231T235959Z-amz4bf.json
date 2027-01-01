@@ -10,464 +10,437 @@
  "supersedes": null,
  "body": {
   "date": "2026-12-31",
-  "kind": "intraday",
-  "total": 344571.4,
+  "kind": "close",
+  "total": 343807.94,
   "byAccount": {
-   "Self-Directed …8282": 52.75,
-   "Stock Plan …9663": 46537.31,
-   "Tortoise IRA …9424": 39084.67,
-   "IRA …9687": 3183.26,
+   "Self-Directed …8282": 52.25,
+   "Stock Plan …9663": 46094.91,
+   "Tortoise IRA …9424": 38718.02,
+   "IRA …9687": 3229.35,
    "Fidelity HSA …8145": 13975.71,
    "Empower 401(k) …3850": 241737.7
   },
-  "behind": [
-   "JPM",
-   "BRK.B",
-   "GOOGL",
-   "HEI.A",
-   "VRSN",
-   "ASML",
-   "CB",
-   "GLDM",
-   "KO",
-   "TSM",
-   "ODFL",
-   "TXN",
-   "SIEGY",
-   "AMZN",
-   "NVDA",
-   "BKNG",
-   "IAU",
-   "DHR",
-   "ALIZY",
-   "MSFT",
-   "GLW",
-   "COP",
-   "OXY",
-   "SCHW",
-   "ENB",
-   "BDX"
-  ],
+  "behind": [],
   "holdings": [
    {
     "ticker": "JPM",
     "shares": 151.15845,
-    "price": 308.22,
-    "priceDate": "2026-12-30",
+    "price": 305.29,
+    "priceDate": "2026-12-31",
     "source": "market data",
-    "value": 46590.06,
+    "value": 46147.16,
     "accounts": [
      {
       "account": "8282",
       "name": "Self-Directed",
       "shares": 0.17115,
-      "value": 52.75
+      "value": 52.25
      },
      {
       "account": "9663",
       "name": "Stock Plan",
       "shares": 150.9873,
-      "value": 46537.31
+      "value": 46094.91
      }
     ]
    },
    {
     "ticker": "BRK.B",
     "shares": 9.54594,
-    "price": 591.36,
-    "priceDate": "2026-12-30",
+    "price": 587.01,
+    "priceDate": "2026-12-31",
     "source": "market data",
-    "value": 5645.09,
+    "value": 5603.56,
     "accounts": [
      {
       "account": "9424",
       "name": "Tortoise IRA",
       "shares": 9.54594,
-      "value": 5645.09
+      "value": 5603.56
      }
     ]
    },
    {
     "ticker": "GOOGL",
     "shares": 15,
-    "price": 282.05,
-    "priceDate": "2026-12-30",
+    "price": 281.25,
+    "priceDate": "2026-12-31",
     "source": "market data",
-    "value": 4230.75,
+    "value": 4218.75,
     "accounts": [
      {
       "account": "9424",
       "name": "Tortoise IRA",
       "shares": 15,
-      "value": 4230.75
+      "value": 4218.75
      }
     ]
    },
    {
     "ticker": "HEI.A",
     "shares": 12,
-    "price": 254.13,
-    "priceDate": "2026-12-30",
+    "price": 247,
+    "priceDate": "2026-12-31",
     "source": "market data",
-    "value": 3049.56,
+    "value": 2964,
     "accounts": [
      {
       "account": "9424",
       "name": "Tortoise IRA",
       "shares": 12,
-      "value": 3049.56
+      "value": 2964
      }
     ]
    },
    {
     "ticker": "VRSN",
     "shares": 8.09352,
-    "price": 351.45,
-    "priceDate": "2026-12-30",
+    "price": 349.98,
+    "priceDate": "2026-12-31",
     "source": "market data",
-    "value": 2844.47,
+    "value": 2832.57,
     "accounts": [
      {
       "account": "9424",
       "name": "Tortoise IRA",
       "shares": 8.09352,
-      "value": 2844.47
+      "value": 2832.57
      }
     ]
    },
    {
     "ticker": "ASML",
     "shares": 1.61682,
-    "price": 1367.67,
-    "priceDate": "2026-12-30",
+    "price": 1354.29,
+    "priceDate": "2026-12-31",
     "source": "market data",
-    "value": 2211.28,
+    "value": 2189.64,
     "accounts": [
      {
       "account": "9424",
       "name": "Tortoise IRA",
       "shares": 1.61682,
-      "value": 2211.28
+      "value": 2189.64
      }
     ]
    },
    {
     "ticker": "CB",
     "shares": 6.07294,
-    "price": 364.23,
-    "priceDate": "2026-12-30",
+    "price": 363.74,
+    "priceDate": "2026-12-31",
     "source": "market data",
-    "value": 2211.95,
+    "value": 2208.97,
     "accounts": [
      {
       "account": "9424",
       "name": "Tortoise IRA",
       "shares": 6.07294,
-      "value": 2211.95
+      "value": 2208.97
      }
     ]
    },
    {
     "ticker": "GLDM",
     "shares": 29.40515,
-    "price": 69.59,
-    "priceDate": "2026-12-30",
+    "price": 70.59,
+    "priceDate": "2026-12-31",
     "source": "market data",
-    "value": 2046.3,
+    "value": 2075.71,
     "accounts": [
      {
       "account": "9687",
       "name": "IRA",
       "shares": 29.40515,
-      "value": 2046.3
+      "value": 2075.71
      }
     ]
    },
    {
     "ticker": "KO",
     "shares": 20.65775,
-    "price": 94.11,
-    "priceDate": "2026-12-30",
+    "price": 93.24,
+    "priceDate": "2026-12-31",
     "source": "market data",
-    "value": 1944.1,
+    "value": 1926.13,
     "accounts": [
      {
       "account": "9424",
       "name": "Tortoise IRA",
       "shares": 20.65775,
-      "value": 1944.1
+      "value": 1926.13
      }
     ]
    },
    {
     "ticker": "TSM",
     "shares": 5.02416,
-    "price": 341.38,
-    "priceDate": "2026-12-30",
+    "price": 339.09,
+    "priceDate": "2026-12-31",
     "source": "market data",
-    "value": 1715.15,
+    "value": 1703.64,
     "accounts": [
      {
       "account": "9424",
       "name": "Tortoise IRA",
       "shares": 5.02416,
-      "value": 1715.15
+      "value": 1703.64
      }
     ]
    },
    {
     "ticker": "ODFL",
     "shares": 10.08835,
-    "price": 170.94,
-    "priceDate": "2026-12-30",
+    "price": 168.6,
+    "priceDate": "2026-12-31",
     "source": "market data",
-    "value": 1724.5,
+    "value": 1700.9,
     "accounts": [
      {
       "account": "9424",
       "name": "Tortoise IRA",
       "shares": 10.08835,
-      "value": 1724.5
+      "value": 1700.9
      }
     ]
    },
    {
     "ticker": "TXN",
     "shares": 5.11247,
-    "price": 287.08,
-    "priceDate": "2026-12-30",
+    "price": 283.62,
+    "priceDate": "2026-12-31",
     "source": "market data",
-    "value": 1467.69,
+    "value": 1450,
     "accounts": [
      {
       "account": "9424",
       "name": "Tortoise IRA",
       "shares": 5.11247,
-      "value": 1467.69
+      "value": 1450
      }
     ]
    },
    {
     "ticker": "SIEGY",
     "shares": 10.16672,
-    "price": 140.7099,
-    "priceDate": "2026-12-30",
+    "price": 137.97,
+    "priceDate": "2026-12-31",
     "source": "market data",
-    "value": 1430.56,
+    "value": 1402.7,
     "accounts": [
      {
       "account": "9424",
       "name": "Tortoise IRA",
       "shares": 10.16672,
-      "value": 1430.56
+      "value": 1402.7
      }
     ]
    },
    {
     "ticker": "AMZN",
     "shares": 5,
-    "price": 271.84,
-    "priceDate": "2026-12-30",
+    "price": 270.02,
+    "priceDate": "2026-12-31",
     "source": "market data",
-    "value": 1359.2,
+    "value": 1350.1,
     "accounts": [
      {
       "account": "9424",
       "name": "Tortoise IRA",
       "shares": 5,
-      "value": 1359.2
+      "value": 1350.1
      }
     ]
    },
    {
     "ticker": "NVDA",
     "shares": 9,
-    "price": 136.67,
-    "priceDate": "2026-12-30",
+    "price": 134.85,
+    "priceDate": "2026-12-31",
     "source": "market data",
-    "value": 1230.03,
+    "value": 1213.65,
     "accounts": [
      {
       "account": "9424",
       "name": "Tortoise IRA",
       "shares": 9,
-      "value": 1230.03
+      "value": 1213.65
      }
     ]
    },
    {
     "ticker": "BKNG",
     "shares": 8,
-    "price": 146.78,
-    "priceDate": "2026-12-30",
+    "price": 145.33,
+    "priceDate": "2026-12-31",
     "source": "market data",
-    "value": 1174.24,
+    "value": 1162.64,
     "accounts": [
      {
       "account": "9424",
       "name": "Tortoise IRA",
       "shares": 8,
-      "value": 1174.24
+      "value": 1162.64
      }
     ]
    },
    {
     "ticker": "IAU",
     "shares": 17.20057,
-    "price": 66.1,
-    "priceDate": "2026-12-30",
+    "price": 67.07,
+    "priceDate": "2026-12-31",
     "source": "market data",
-    "value": 1136.96,
+    "value": 1153.64,
     "accounts": [
      {
       "account": "9687",
       "name": "IRA",
       "shares": 17.20057,
-      "value": 1136.96
+      "value": 1153.64
      }
     ]
    },
    {
     "ticker": "DHR",
     "shares": 5,
-    "price": 237.23,
-    "priceDate": "2026-12-30",
+    "price": 236.33,
+    "priceDate": "2026-12-31",
     "source": "market data",
-    "value": 1186.15,
+    "value": 1181.65,
     "accounts": [
      {
       "account": "9424",
       "name": "Tortoise IRA",
       "shares": 5,
-      "value": 1186.15
+      "value": 1181.65
      }
     ]
    },
    {
     "ticker": "ALIZY",
     "shares": 20,
-    "price": 51.65,
-    "priceDate": "2026-12-30",
+    "price": 50.84,
+    "priceDate": "2026-12-31",
     "source": "market data",
-    "value": 1033,
+    "value": 1016.8,
     "accounts": [
      {
       "account": "9424",
       "name": "Tortoise IRA",
       "shares": 20,
-      "value": 1033
+      "value": 1016.8
      }
     ]
    },
    {
     "ticker": "MSFT",
     "shares": 2,
-    "price": 462.17,
-    "priceDate": "2026-12-30",
+    "price": 457.31,
+    "priceDate": "2026-12-31",
     "source": "market data",
-    "value": 924.34,
+    "value": 914.62,
     "accounts": [
      {
       "account": "9424",
       "name": "Tortoise IRA",
       "shares": 2,
-      "value": 924.34
+      "value": 914.62
      }
     ]
    },
    {
     "ticker": "GLW",
     "shares": 7.03171,
-    "price": 104.44,
-    "priceDate": "2026-12-30",
+    "price": 102.44,
+    "priceDate": "2026-12-31",
     "source": "market data",
-    "value": 734.39,
+    "value": 720.33,
     "accounts": [
      {
       "account": "9424",
       "name": "Tortoise IRA",
       "shares": 7.03171,
-      "value": 734.39
+      "value": 720.33
      }
     ]
    },
    {
     "ticker": "COP",
     "shares": 5.87511,
-    "price": 138.39,
-    "priceDate": "2026-12-30",
+    "price": 139.42,
+    "priceDate": "2026-12-31",
     "source": "market data",
-    "value": 813.06,
+    "value": 819.11,
     "accounts": [
      {
       "account": "9424",
       "name": "Tortoise IRA",
       "shares": 5.87511,
-      "value": 813.06
+      "value": 819.11
      }
     ]
    },
    {
     "ticker": "OXY",
     "shares": 11.296,
-    "price": 52.84,
-    "priceDate": "2026-12-30",
+    "price": 53.13,
+    "priceDate": "2026-12-31",
     "source": "market data",
-    "value": 596.88,
+    "value": 600.16,
     "accounts": [
      {
       "account": "9424",
       "name": "Tortoise IRA",
       "shares": 11.296,
-      "value": 596.88
+      "value": 600.16
      }
     ]
    },
    {
     "ticker": "SCHW",
     "shares": 6,
-    "price": 93.47,
-    "priceDate": "2026-12-30",
+    "price": 92.25,
+    "priceDate": "2026-12-31",
     "source": "market data",
-    "value": 560.82,
+    "value": 553.5,
     "accounts": [
      {
       "account": "9424",
       "name": "Tortoise IRA",
       "shares": 6,
-      "value": 560.82
+      "value": 553.5
      }
     ]
    },
    {
     "ticker": "ENB",
     "shares": 10.69433,
-    "price": 49.3,
-    "priceDate": "2026-12-30",
+    "price": 48.62,
+    "priceDate": "2026-12-31",
     "source": "market data",
-    "value": 527.23,
+    "value": 519.96,
     "accounts": [
      {
       "account": "9424",
       "name": "Tortoise IRA",
       "shares": 10.69433,
-      "value": 527.23
+      "value": 519.96
      }
     ]
    },
    {
     "ticker": "BDX",
     "shares": 2.2,
-    "price": 213.74,
-    "priceDate": "2026-12-30",
+    "price": 211.2,
+    "priceDate": "2026-12-31",
     "source": "market data",
-    "value": 470.23,
+    "value": 464.64,
     "accounts": [
      {
       "account": "9424",
       "name": "Tortoise IRA",
       "shares": 2.2,
-      "value": 470.23
+      "value": 464.64
      }
     ]
    },

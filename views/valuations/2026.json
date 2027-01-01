@@ -99,21 +99,21 @@
   },
   {
    "date": "2026-12-31",
-   "kind": "intraday",
-   "total": 344571.4,
+   "kind": "close",
+   "total": 343807.94,
    "byAccount": {
-    "Self-Directed …8282": 52.75,
-    "Stock Plan …9663": 46537.31,
-    "Tortoise IRA …9424": 39084.67,
-    "IRA …9687": 3183.26,
+    "Self-Directed …8282": 52.25,
+    "Stock Plan …9663": 46094.91,
+    "Tortoise IRA …9424": 38718.02,
+    "IRA …9687": 3229.35,
     "Fidelity HSA …8145": 13975.71,
     "Empower 401(k) …3850": 241737.7
    },
-   "behind": 26,
+   "behind": 0,
    "record": "20261231T235959Z-amz4bf",
-   "at": "2026-12-31T14:49:19.961Z"
+   "at": "2027-01-01T03:38:58.190Z"
   }
  ],
  "basis": "20261231T235959Z-amz4bf",
- "updated": "2026-12-31T14:49:19.961Z"
+ "updated": "2027-01-01T03:38:58.190Z"
 }

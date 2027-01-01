@@ -1,0 +1,58 @@
+{
+ "v": 1,
+ "id": "20270101T050640Z-lkpmgo",
+ "type": "thread.turn",
+ "at": "2027-01-01T05:06:40Z",
+ "by": "kameshkarra",
+ "subject": {
+  "thread": "20270101T050031Z-xd52dh",
+  "ticker": "DVN"
+ },
+ "supersedes": null,
+ "body": {
+  "turn": 2,
+  "question": "Review my unshared draft report on DVN as a board: check the numbers add up, whether the price is current, recompute the margin of safety from the bear, base and bull values, compare with our last shared report if there is one, and say whether it meets the bar and what would change your mind. If the report has errors or its analysis should change, call propose_report_revision with the complete corrected report (base \"draft\") and the list of changes, so I can use it.",
+  "to": "",
+  "attachments": [],
+  "answer": "**Data check**\n- **Price:** $44.02 at the Dec 31 close, 4:00 PM ET, from Tiingo. Devon's investor-relations site shows the same close at 4:00 PM EST, and Yahoo and Morningstar agree. That's the latest close, with two independent sources giving a time, so the price is current. (My earlier answer in this thread said only one source had a time. That's now fixed.)\n- **Latest filing:** the 10-Q filed Nov 6, 2026, covering the twelve months to Sep 2026. None of the 24 figures is confirmed by a second source, and 2 checks failed. There's no shared DVN report to compare against.\n- **Share count:** it rose from 633M to 1,146M because of the all-stock Coterra merger (closed May 7, 2026, 0.70 Devon shares per Coterra share; web, unverified). It wasn't a split, as the data service guessed. The twelve-month figures include only about five months of Coterra.\n- **Capex, the biggest problem:** the draft's $572M is from 2021. Devon guides about $4.8–5.0B of total 2026 capital, and Q3 alone was $1,496M (web, unverified). I estimate $4.4–4.9B for the twelve months to Sep 2026. That one input moves value by more than 20%, so **the conclusion is provisional and no director may vote \"meets the bar\".**\n- **Other problems:**\n  - The operating-income figures are from 2016–17 and can't be used.\n  - FY2025 dividends of $319M are sourced to a 10-Q and FY2025 net income to a proxy statement. Both should be checked against the 10-K.\n  - The current portion of debt is missing.\n- **Draft arithmetic:** the draft's values do add up. 25% × $35 + 50% × $66 + 25% × $103 = **$67.5**. At $44.02 that is a **34.8%** margin of safety, short of the 40% a high-uncertainty cyclical needs even before fixing capex.\n- **Draft buy price:** the $48–51 buy price uses a 25–30% discount, which is the wrong hurdle. It also contradicts the draft's own \"near $45\".\n\n**Warren**\nIt doesn't meet the bar. Devon sells a commodity at the market price, and its return on equity is about 8.6% ($3.60B of profit on $42.0B of equity), which is below a 10% cost of capital.\n\nOwner earnings, done properly: $9.67B of operating cash flow, minus $4.4–4.9B of capex, minus $0.17B of stock pay, is about $4.6–5.1B. That's **≈$4.25 a share (est.)**, not $7.79. Reserves run down over time, so I give the base case no growth.\n\n| Case | Owner earnings | Growth | Value |\n|---|---|---|---|\n| Bear | $2.75 | 0% | $32.5 |\n| Base | $4.25 | 0% | $50.2 |\n| Bull | $5.50 | 3% | $80.9 |\n\nWeighted 25/50/25, that's **$53.4**. Margin of safety: (53.4 − 44.02) ÷ 53.4 = **17.6%**, against 40% required. The buy price is about **$30–32**.\n\n(My earlier $51 in this thread set full-year 2026 capex against twelve-month cash flow. The like-for-like estimate is slightly higher.)\n\nWhat would change my mind: the FY2026 10-K showing the combined company earns $5 or more a share at middle-of-the-cycle prices.\n\n**Charlie**\nIt doesn't meet the bar. A valuation built on 2021 capex is exactly the kind of error your Dec 16 lesson warns about: \"a valuation built on a typo.\" Add a large merger paid in stock, where management gets a bigger company whether or not owners get more per share. Pass until the savings show up in per-share cash flow.\n\n**Ed**\nIt doesn't meet the bar, and the result is provisional. The price is now solid. But the capex figure that drives value is web-sourced guidance, not a filed number. A 17.6% margin is within the error of the owner-earnings estimate alone (±$0.20 a share moves value by about ±$2.40). There's no measurable edge, so even a half-Kelly position would be about zero. I'll re-run this when the 10-K gives filed capex and the current portion of debt.\n\n**Howard**\nIt doesn't meet the bar. The price already assumes flat owner earnings of about $3.80 a share, which is roughly the base case. Nothing is priced in for a downturn. The trade-off is about −26% to the bear case against +14% to the base case, with $10.3B of net debt in a business exposed to commodity prices. Most of the rise in cash flow came from the merger, not a better cycle. I haven't checked the oil and gas prices behind it, so whether this is mid-cycle is unknown.\n\n**Thaler**\nIt doesn't meet the bar, and I'm asking the bigger question again. You already hold COP, OXY and ENB, and your memory flags OXY and ENB as grow-or-go. In ten days you've reviewed DVN, APA, CVE, CNQ and SU with no total energy weight set. That's collecting, not choosing. Today is also a first-study day for DVN, so the no-same-day rule blocks any trade regardless.\n\n**Board vote:** the motion is that DVN meets the bar for a ≈2% starter at $44.02 (Dec 31 close, two sources), provisional.\n- **W: Doesn't.** No pricing power; 17.6% margin against 40% required.\n- **C: Doesn't.** The draft's value rested on 2021 capex, and the stock merger is unproven.\n- **E: Doesn't.** Provisional: capex is web-only and moves value by more than 10%.\n- **H: Doesn't.** About −26% to the bear case against +14% to the base case.\n- **T: Doesn't.** It would be a fourth energy name with no energy cap set.\n- **Result: 0 of 5. The motion fails (provisional).**\n\n**Thesis-break triggers:**\n- Owner earnings below about $3 a share at middle-of-the-cycle prices\n- Net debt above about 2× middle-of-the-cycle operating cash flow\n- Another large acquisition paid in stock\n- Dividends or buybacks funded with debt\n\n**KPIs:**\n- Filed FY2026 capex and the capex needed to hold production flat\n- Full-year operating cash flow for the combined company, and the oil and gas prices behind it\n- Net debt, including the current portion\n- Diluted share count\n- Delivery of the merger savings\n\n**Review:** after the FY2026 10-K, around late February 2027.\n\nI've recorded the vote on your screen. I've also proposed a revised report as your draft: weighted value $68 → $53, buy price $48–51 → $30–32, with the merger explained and capex re-estimated. Nothing is saved unless you choose to use it.\n\n**Panel takeaway**\n- The draft's sums were right, but its inputs weren't. Using real capex halves owner earnings, and the margin of safety falls from 34.8% to 17.6%.\n- The share jump is the Coterra merger, not a split. Wait for the 10-K, whose figures will cover a full year of the combined company.\n- Question for you: before the next energy report, what total weight do you want in energy, and which of COP, OXY or ENB would you make meaningful at today's prices?\n\nThis is education and challenge, not personal financial advice.",
+  "steps": [
+   "Getting the latest DVN price",
+   "Reading your DVN draft",
+   "Listing DVN reports",
+   "Getting verified figures for DVN",
+   "Searching the web: Devon Energy DVN share price close December 31 2026",
+   "Searching the web: Devon Energy Coterra merger closing date exchange ratio and ",
+   "Drafting a revised DVN report",
+   "Recording the board vote on DVN"
+  ],
+  "deep": true,
+  "votes": [
+   {
+    "ticker": "DVN",
+    "meets": 0,
+    "passed": false
+   }
+  ],
+  "revisions": [
+   {
+    "ticker": "DVN",
+    "base": "draft",
+    "revises": "",
+    "changes": [
+     "Share count: the rise from 633M to 1,146M came from the all-stock Coterra merger (closed May 7, 2026; 0.70 DVN per CTRA share) (web, unverified), not a split. So 'restated' per-share history can't be compared with today's shares.",
+     "Capex: replaced the stale 2021 figure ($572M) with a TTM estimate of $4.4–4.9B. Method: the 2026 total-capital guidance midpoint of $4.9B is the upper bound; the lower bound allows for the TTM period holding fewer Coterra months. Q3 2026 actual capex was $1,496M (web, unverified).",
+     "Owner earnings: cut from $7.79 to ≈$4.25 a share (est.): CFO $9.67B − capex $4.4–4.9B − stock pay $0.17B = $4.6–5.1B, divided by 1,146M shares = $4.02–4.45.",
+     "Cases: bear $2.75 at 0% = $32.5; base $4.25 at 0% = $50.2 (reserves deplete, so no 3% growth); bull $5.50 at 3% = $80.9. Weights 25/50/25 give $53.4 weighted (was $67.5).",
+     "Margin of safety: at $44.02 it is (53.4 − 44.02) ÷ 53.4 = 17.6%. The draft's own figures gave 34.8%.",
+     "Buy price: changed from $48–51 to $30–32. The draft used a 25–30% hurdle, but a high-uncertainty cyclical needs ≥40%. This also fixes the draft's verdict saying 'near $45', which didn't match its own buy price.",
+     "Price: the $44.02 Dec 31 close now has two sources with times (Tiingo 4:00 PM ET; Devon investor relations 4:00 PM EST).",
+     "Flagged unusual sources: FY2025 dividends of $319M come from a 10-Q, and FY2025 net income from a DEF 14A. Both need checking. The current portion of debt is missing from net debt.",
+     "Tenets: owner earnings moved from Fail to Mixed (re-estimated, not verified). Resists the institutional imperative moved from Unknown to Mixed, because a large stock merger was done. Value and discount-to-value updated.",
+     "Verdict: the revised weighted value leaves a 17.6% margin against the 40% required, so the price is wrong for the uncertainty. Provisional until the FY2026 10-K confirms capex."
+    ],
+    "value": 53,
+    "used": false
+   }
+  ]
+ }
+}

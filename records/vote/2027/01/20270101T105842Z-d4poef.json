@@ -1,0 +1,54 @@
+{
+ "v": 1,
+ "id": "20270101T105842Z-d4poef",
+ "type": "vote.board",
+ "at": "2027-01-01T10:58:42Z",
+ "by": "kameshkarra",
+ "subject": {
+  "ticker": "HD"
+ },
+ "supersedes": null,
+ "body": {
+  "ticker": "HD",
+  "date": "2027-01-01",
+  "motion": "HD meets the bar for a ≈2% starter (within the 4–5% housing-cluster cap) at $319.86",
+  "kind": "starter",
+  "of": 5,
+  "need": 4,
+  "starter": "",
+  "proposedStarter": "≈2%",
+  "votes": [
+   {
+    "who": "W",
+    "vote": "doesnt",
+    "reason": "Wonderful business, but $319.86 vs about $246 of value is a −30% margin of safety."
+   },
+   {
+    "who": "C",
+    "vote": "doesnt",
+    "reason": "22× trough earnings plus $52.5B debt, a new CEO and an acquisition spree; invert it and the loss path is clear."
+   },
+   {
+    "who": "E",
+    "vote": "doesnt",
+    "reason": "Negative expected value vs an index fund, so Kelly says zero; provisional (price has one source, figures not in facts file)."
+   },
+   {
+    "who": "H",
+    "vote": "doesnt",
+    "reason": "The price already assumes the housing recovery; poor asymmetry (−40% bear / −6% bull)."
+   },
+   {
+    "who": "T",
+    "vote": "doesnt",
+    "reason": "Familiarity and anchoring, no edge over the index fund that already owns it; cooling-off rule applies."
+   }
+  ],
+  "meets": 0,
+  "passed": false,
+  "price": 319.86,
+  "priceDate": "2026-12-31",
+  "via": "overnight review",
+  "thread": "20270101T105842Z-nkvybp"
+ }
+}

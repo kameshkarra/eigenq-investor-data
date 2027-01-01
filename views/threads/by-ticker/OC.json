@@ -1,0 +1,15 @@
+{
+ "v": 1,
+ "basis": "20270101T105842Z-yy6gdq",
+ "threads": [
+  {
+   "id": "20270101T105842Z-yy6gdq",
+   "ticker": "OC",
+   "title": "Overnight review: OC",
+   "started": "2027-01-01",
+   "updated": "2027-01-01",
+   "turns": 1,
+   "summary": "Wonderful parts, wrong price: with capex of $880M TTM from company releases (not the assumed ~$800M), owner earnings fall to $8.91 and the weighted value to ~$150, so $126.01 is a 15.9% margin of safety against the 30% required for a cyclical (buy price ≈ $105). Board voted 0 of 5 (provisional)."
+  }
+ ]
+}

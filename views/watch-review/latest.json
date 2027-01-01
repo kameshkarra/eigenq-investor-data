@@ -1,124 +1,79 @@
 {
  "v": 1,
- "at": "2026-12-31T11:00:03.542Z",
- "date": "2026-12-31",
- "session": "2026-12-30",
+ "at": "2027-01-01T10:58:42.816Z",
+ "date": "2027-01-01",
+ "session": "2026-12-31",
  "pricesReady": true,
- "watchlist": 28,
+ "watchlist": 29,
  "shortlist": [
   {
-   "ticker": "INTU",
+   "ticker": "OC",
    "reasons": [
-    "at or below the buy price"
+    "within 0% of the buy price ($126.01 vs $126 in the 2026-12-31 report)"
    ],
    "status": "done",
    "vote": {
     "meets": 0,
     "of": 5,
     "passed": false,
-    "motion": "Meets the bar for the planned ≈2% starter at $275.70 (close Dec 30, 2026), measured against the corrected weighted value of $453.75",
+    "motion": "Owens Corning meets the bar for a ≈2% starter (cyclical, inside the housing cluster cap) at $126.01",
     "starter": ""
    },
-   "thread": "20261231T110003Z-2dulzj",
-   "verdict": "Wonderful business; price just above the zone"
-  },
-  {
-   "ticker": "JEF",
-   "reasons": [
-    "at or below the buy price"
-   ],
-   "status": "done",
-   "vote": {
-    "meets": 0,
-    "of": 5,
-    "passed": false,
-    "motion": "JEF meets the bar for a ≈1.5% starter in the IRA (counts ≈3% under the financial double-count rule) at $40.16 (Dec 30 close)",
-    "starter": ""
-   },
-   "thread": "20261231T110003Z-nreaz3",
-   "verdict": "Decent cyclical franchise; not cheap enough for its uncertainty (provisional)"
-  },
-  {
-   "ticker": "ALLY",
-   "reasons": [
-    "at or below the buy price"
-   ],
-   "status": "done",
-   "vote": {
-    "meets": 0,
-    "of": 5,
-    "passed": false,
-    "motion": "ALLY meets the bar for a ≈1% starter (≈2% effective, financials count double) at $36.96 (Dec 30 close)",
-    "starter": ""
-   },
-   "thread": "20261231T110003Z-hcdfcz",
-   "verdict": "Decent franchise at a fair price; not a margin of safety"
-  }
- ],
- "alsoFlagged": [
-  {
-   "ticker": "SNDK",
-   "reasons": [
-    "at or below the buy price"
-   ]
-  },
-  {
-   "ticker": "RIG",
-   "reasons": [
-    "at or below the buy price"
-   ]
-  },
-  {
-   "ticker": "BKNG",
-   "reasons": [
-    "at or below the buy price"
-   ]
-  },
-  {
-   "ticker": "ADBE",
-   "reasons": [
-    "at or below the buy price"
-   ]
-  },
-  {
-   "ticker": "APA",
-   "reasons": [
-    "at or below the buy price"
-   ]
-  },
-  {
-   "ticker": "CNQ",
-   "reasons": [
-    "at or below the buy price"
-   ]
-  },
-  {
-   "ticker": "DBMF",
-   "reasons": [
-    "moved -5.1% on 2026-12-30",
-    "no shared report yet"
-   ]
+   "thread": "20270101T105842Z-yy6gdq",
+   "verdict": "Worth deeper work; price is above the buy price once capex is counted",
+   "price": 126.01,
+   "value": 150,
+   "buy": 113,
+   "oldBuy": 126
   },
   {
    "ticker": "ZTS",
    "reasons": [
     "no shared report yet"
-   ]
-  },
-  {
-   "ticker": "OC",
-   "reasons": [
-    "no shared report yet"
-   ]
+   ],
+   "status": "done",
+   "vote": {
+    "meets": 0,
+    "of": 5,
+    "passed": false,
+    "motion": "The ZTS draft meets the bar for a ≈2% starter at $82.14 (close Dec 31, 2026)",
+    "starter": ""
+   },
+   "thread": "20270101T105842Z-xgd5n3",
+   "verdict": "Wonderful franchise under attack; fair price at best, no margin of safety (provisional)",
+   "price": 82.14,
+   "value": 81,
+   "buy": 61
   },
   {
    "ticker": "HD",
    "reasons": [
     "no shared report yet"
+   ],
+   "status": "done",
+   "vote": {
+    "meets": 0,
+    "of": 5,
+    "passed": false,
+    "motion": "HD meets the bar for a ≈2% starter (within the 4–5% housing-cluster cap) at $319.86",
+    "starter": ""
+   },
+   "thread": "20270101T105842Z-nkvybp",
+   "verdict": "Wonderful business; wrong price (provisional valuation)",
+   "price": 319.86,
+   "value": 247,
+   "buy": 185
+  }
+ ],
+ "alsoFlagged": [
+  {
+   "ticker": "ZS",
+   "reasons": [
+    "no shared report yet"
    ]
   },
   {
-   "ticker": "ZS",
+   "ticker": "DBMF",
    "reasons": [
     "no shared report yet"
    ]
@@ -137,6 +92,12 @@
   },
   {
    "ticker": "CRM",
+   "reasons": [
+    "no shared report yet"
+   ]
+  },
+  {
+   "ticker": "DVN",
    "reasons": [
     "no shared report yet"
    ]

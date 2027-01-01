@@ -1,0 +1,54 @@
+{
+ "v": 1,
+ "id": "20270101T105842Z-4yy7b4",
+ "type": "vote.board",
+ "at": "2027-01-01T10:58:42Z",
+ "by": "kameshkarra",
+ "subject": {
+  "ticker": "OC"
+ },
+ "supersedes": null,
+ "body": {
+  "ticker": "OC",
+  "date": "2027-01-01",
+  "motion": "Owens Corning meets the bar for a ≈2% starter (cyclical, inside the housing cluster cap) at $126.01",
+  "kind": "starter",
+  "of": 5,
+  "need": 4,
+  "starter": "",
+  "proposedStarter": "≈2%",
+  "votes": [
+   {
+    "who": "W",
+    "vote": "doesnt",
+    "reason": "Good core, wrong price: 16% margin of safety vs 30% required."
+   },
+   {
+    "who": "C",
+    "vote": "doesnt",
+    "reason": "Old buy price rested on a guessed input; leverage plus Doors write-downs make a long downturn risky."
+   },
+   {
+    "who": "E",
+    "vote": "abstain",
+    "reason": "Provisional on the capex second reading and mid-cycle owner earnings; edge vs an index fund is about zero at this price."
+   },
+   {
+    "who": "H",
+    "vote": "doesnt",
+    "reason": "Q4 FY2026 guide means trailing earnings fall again; $4.6B net debt raises the risk of permanent loss."
+   },
+   {
+    "who": "T",
+    "vote": "doesnt",
+    "reason": "The trigger is an anchored alert; the index fund clears the hurdle better."
+   }
+  ],
+  "meets": 0,
+  "passed": false,
+  "price": 126.01,
+  "priceDate": "2026-12-31",
+  "via": "overnight review",
+  "thread": "20270101T105842Z-yy6gdq"
+ }
+}

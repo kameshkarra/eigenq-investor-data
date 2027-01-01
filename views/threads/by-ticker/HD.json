@@ -1,0 +1,15 @@
+{
+ "v": 1,
+ "basis": "20270101T105842Z-nkvybp",
+ "threads": [
+  {
+   "id": "20270101T105842Z-nkvybp",
+   "ticker": "HD",
+   "title": "Overnight review: HD",
+   "started": "2027-01-01",
+   "updated": "2027-01-01",
+   "turns": 1,
+   "summary": "Wonderful business, wrong price: the board voted 0 of 5 (provisional) that a ≈2% starter meets the bar. At $319.86 (Dec 31 close, one source) the price is about 30% above the weighted value of $246.50 (bear $192 / base $246 / bull $302), so the margin of safety is −29.8%. The recorded buy price of ≈$188–201 is kept until the FY2026 10-K."
+  }
+ ]
+}

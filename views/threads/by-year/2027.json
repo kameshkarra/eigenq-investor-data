@@ -1,7 +1,34 @@
 {
  "v": 1,
- "basis": "20270101T050031Z-xd52dh",
+ "basis": "20270101T105842Z-nkvybp",
  "threads": [
+  {
+   "id": "20270101T105842Z-nkvybp",
+   "ticker": "HD",
+   "title": "Overnight review: HD",
+   "started": "2027-01-01",
+   "updated": "2027-01-01",
+   "turns": 1,
+   "summary": "Wonderful business, wrong price: the board voted 0 of 5 (provisional) that a ≈2% starter meets the bar. At $319.86 (Dec 31 close, one source) the price is about 30% above the weighted value of $246.50 (bear $192 / base $246 / bull $302), so the margin of safety is −29.8%. The recorded buy price of ≈$188–201 is kept until the FY2026 10-K."
+  },
+  {
+   "id": "20270101T105842Z-xgd5n3",
+   "ticker": "ZTS",
+   "title": "Overnight review: ZTS",
+   "started": "2027-01-01",
+   "updated": "2027-01-01",
+   "turns": 1,
+   "summary": "Wonderful franchise under attack, wrong price: the board voted 0 of 5 (provisional) that a ≈2% starter meets the bar. At the $82.14 Dec 31 close, the weighted value is ≈$81 (bear $57 / base $82 / bull $103), a −1.4% margin of safety against the ≥30% required. The draft's buy price of ≈$57–61 sits below the recorded $68–73 plan, to be reconciled after the FY2026 10-K."
+  },
+  {
+   "id": "20270101T105842Z-yy6gdq",
+   "ticker": "OC",
+   "title": "Overnight review: OC",
+   "started": "2027-01-01",
+   "updated": "2027-01-01",
+   "turns": 1,
+   "summary": "Wonderful parts, wrong price: with capex of $880M TTM from company releases (not the assumed ~$800M), owner earnings fall to $8.91 and the weighted value to ~$150, so $126.01 is a 15.9% margin of safety against the 30% required for a cyclical (buy price ≈ $105). Board voted 0 of 5 (provisional)."
+  },
   {
    "id": "20270101T050031Z-xd52dh",
    "ticker": "DVN",

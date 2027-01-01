@@ -772,7 +772,73 @@
      "record": "20270101T050004Z-ihcl46"
     }
    ]
+  },
+  "OC": {
+   "date": "2027-01-01",
+   "motion": "Owens Corning meets the bar for a ≈2% starter (cyclical, inside the housing cluster cap) at $126.01",
+   "kind": "starter",
+   "meets": 0,
+   "of": 5,
+   "passed": false,
+   "starter": "",
+   "record": "20270101T105842Z-4yy7b4",
+   "history": [
+    {
+     "date": "2027-01-01",
+     "motion": "Owens Corning meets the bar for a ≈2% starter (cyclical, inside the housing cluster cap) at $126.01",
+     "kind": "starter",
+     "meets": 0,
+     "of": 5,
+     "passed": false,
+     "starter": "",
+     "record": "20270101T105842Z-4yy7b4"
+    }
+   ]
+  },
+  "ZTS": {
+   "date": "2027-01-01",
+   "motion": "The ZTS draft meets the bar for a ≈2% starter at $82.14 (close Dec 31, 2026)",
+   "kind": "starter",
+   "meets": 0,
+   "of": 5,
+   "passed": false,
+   "starter": "",
+   "record": "20270101T105842Z-wgihba",
+   "history": [
+    {
+     "date": "2027-01-01",
+     "motion": "The ZTS draft meets the bar for a ≈2% starter at $82.14 (close Dec 31, 2026)",
+     "kind": "starter",
+     "meets": 0,
+     "of": 5,
+     "passed": false,
+     "starter": "",
+     "record": "20270101T105842Z-wgihba"
+    }
+   ]
+  },
+  "HD": {
+   "date": "2027-01-01",
+   "motion": "HD meets the bar for a ≈2% starter (within the 4–5% housing-cluster cap) at $319.86",
+   "kind": "starter",
+   "meets": 0,
+   "of": 5,
+   "passed": false,
+   "starter": "",
+   "record": "20270101T105842Z-d4poef",
+   "history": [
+    {
+     "date": "2027-01-01",
+     "motion": "HD meets the bar for a ≈2% starter (within the 4–5% housing-cluster cap) at $319.86",
+     "kind": "starter",
+     "meets": 0,
+     "of": 5,
+     "passed": false,
+     "starter": "",
+     "record": "20270101T105842Z-d4poef"
+    }
+   ]
   }
  },
- "updated": "2027-01-01T05:06:15.863Z"
+ "updated": "2027-01-01T10:58:42.816Z"
 }

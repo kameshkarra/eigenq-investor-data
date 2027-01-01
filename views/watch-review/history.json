@@ -3,6 +3,113 @@
  "runs": [
   {
    "v": 1,
+   "at": "2027-01-01T10:58:42.816Z",
+   "date": "2027-01-01",
+   "session": "2026-12-31",
+   "pricesReady": true,
+   "watchlist": 29,
+   "shortlist": [
+    {
+     "ticker": "OC",
+     "reasons": [
+      "within 0% of the buy price ($126.01 vs $126 in the 2026-12-31 report)"
+     ],
+     "status": "done",
+     "vote": {
+      "meets": 0,
+      "of": 5,
+      "passed": false,
+      "motion": "Owens Corning meets the bar for a ≈2% starter (cyclical, inside the housing cluster cap) at $126.01",
+      "starter": ""
+     },
+     "thread": "20270101T105842Z-yy6gdq",
+     "verdict": "Worth deeper work; price is above the buy price once capex is counted",
+     "price": 126.01,
+     "value": 150,
+     "buy": 113,
+     "oldBuy": 126
+    },
+    {
+     "ticker": "ZTS",
+     "reasons": [
+      "no shared report yet"
+     ],
+     "status": "done",
+     "vote": {
+      "meets": 0,
+      "of": 5,
+      "passed": false,
+      "motion": "The ZTS draft meets the bar for a ≈2% starter at $82.14 (close Dec 31, 2026)",
+      "starter": ""
+     },
+     "thread": "20270101T105842Z-xgd5n3",
+     "verdict": "Wonderful franchise under attack; fair price at best, no margin of safety (provisional)",
+     "price": 82.14,
+     "value": 81,
+     "buy": 61
+    },
+    {
+     "ticker": "HD",
+     "reasons": [
+      "no shared report yet"
+     ],
+     "status": "done",
+     "vote": {
+      "meets": 0,
+      "of": 5,
+      "passed": false,
+      "motion": "HD meets the bar for a ≈2% starter (within the 4–5% housing-cluster cap) at $319.86",
+      "starter": ""
+     },
+     "thread": "20270101T105842Z-nkvybp",
+     "verdict": "Wonderful business; wrong price (provisional valuation)",
+     "price": 319.86,
+     "value": 247,
+     "buy": 185
+    }
+   ],
+   "alsoFlagged": [
+    {
+     "ticker": "ZS",
+     "reasons": [
+      "no shared report yet"
+     ]
+    },
+    {
+     "ticker": "DBMF",
+     "reasons": [
+      "no shared report yet"
+     ]
+    },
+    {
+     "ticker": "COP",
+     "reasons": [
+      "no shared report yet"
+     ]
+    },
+    {
+     "ticker": "RELX",
+     "reasons": [
+      "no shared report yet"
+     ]
+    },
+    {
+     "ticker": "CRM",
+     "reasons": [
+      "no shared report yet"
+     ]
+    },
+    {
+     "ticker": "DVN",
+     "reasons": [
+      "no shared report yet"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "v": 1,
    "at": "2026-12-31T11:00:03.542Z",
    "date": "2026-12-31",
    "session": "2026-12-30",

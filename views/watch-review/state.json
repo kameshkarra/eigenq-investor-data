@@ -1,1 +1,159 @@
-{"v":1,"session":"2026-12-30","at":"2026-12-31T10:48:22+00:00","tickers":{"LEN":{"nearBuyPrice":false,"close":60.63,"closeDate":"2026-12-30"},"ZTS":{"nearBuyPrice":false,"close":82.85,"closeDate":"2026-12-30"},"BSX":{"nearBuyPrice":false,"close":45.33,"closeDate":"2026-12-30"},"OC":{"nearBuyPrice":false,"close":128.07,"closeDate":"2026-12-30"},"HD":{"nearBuyPrice":false,"close":324.49,"closeDate":"2026-12-30"},"ZS":{"nearBuyPrice":false,"close":304.39,"closeDate":"2026-12-30"},"DBMF":{"nearBuyPrice":false,"close":30.5,"closeDate":"2026-12-30"},"TEL":{"nearBuyPrice":false,"close":216.72,"closeDate":"2026-12-30"},"INTU":{"nearBuyPrice":true,"close":275.7,"closeDate":"2026-12-30","reviewed":"2026-12-31"},"JEF":{"nearBuyPrice":true,"close":40.16,"closeDate":"2026-12-30","reviewed":"2026-12-31"},"ALLY":{"nearBuyPrice":true,"close":36.96,"closeDate":"2026-12-30","reviewed":"2026-12-31"},"TRMD":{"nearBuyPrice":false,"close":40.28,"closeDate":"2026-12-30"},"SNDK":{"nearBuyPrice":true,"close":85.55,"closeDate":"2026-12-30"},"RIG":{"nearBuyPrice":true,"close":4.64,"closeDate":"2026-12-30"},"COP":{"nearBuyPrice":false,"close":138.39,"closeDate":"2026-12-30"},"COF":{"nearBuyPrice":false,"close":166.79,"closeDate":"2026-12-30"},"CVX":{"nearBuyPrice":false,"close":213.12,"closeDate":"2026-12-30"},"RELX":{"nearBuyPrice":false,"close":42.83,"closeDate":"2026-12-30"},"BKNG":{"nearBuyPrice":true,"close":146.78,"closeDate":"2026-12-30"},"CRM":{"nearBuyPrice":false,"close":152.95,"closeDate":"2026-12-30"},"ADBE":{"nearBuyPrice":true,"close":201.79,"closeDate":"2026-12-30"},"CDNS":{"nearBuyPrice":false,"close":272.15,"closeDate":"2026-12-30"},"CVE":{"nearBuyPrice":false,"close":26.36,"closeDate":"2026-12-30"},"APA":{"nearBuyPrice":true,"close":42.95,"closeDate":"2026-12-30"},"ENB":{"nearBuyPrice":false,"close":49.3,"closeDate":"2026-12-30"},"CNQ":{"nearBuyPrice":true,"close":46.29,"closeDate":"2026-12-30"},"SU":{"nearBuyPrice":false,"close":68.48,"closeDate":"2026-12-30"},"AXP":{"nearBuyPrice":false,"close":301.47,"closeDate":"2026-12-30"}},"done":true}
+{
+ "v": 1,
+ "session": "2026-12-31",
+ "at": "2027-01-01T10:48:31+00:00",
+ "tickers": {
+  "LEN": {
+   "nearBuyPrice": false,
+   "close": 60.54,
+   "closeDate": "2026-12-31"
+  },
+  "ZTS": {
+   "nearBuyPrice": false,
+   "close": 82.14,
+   "closeDate": "2026-12-31",
+   "reviewed": "2027-01-01"
+  },
+  "BSX": {
+   "nearBuyPrice": false,
+   "close": 45.9,
+   "closeDate": "2026-12-31"
+  },
+  "OC": {
+   "nearBuyPrice": true,
+   "close": 126.01,
+   "closeDate": "2026-12-31",
+   "reviewed": "2027-01-01"
+  },
+  "HD": {
+   "nearBuyPrice": false,
+   "close": 319.86,
+   "closeDate": "2026-12-31",
+   "reviewed": "2027-01-01"
+  },
+  "ZS": {
+   "nearBuyPrice": false,
+   "close": 301.12,
+   "closeDate": "2026-12-31"
+  },
+  "DBMF": {
+   "nearBuyPrice": false,
+   "close": 30.73,
+   "closeDate": "2026-12-31"
+  },
+  "TEL": {
+   "nearBuyPrice": false,
+   "close": 211.1,
+   "closeDate": "2026-12-31"
+  },
+  "INTU": {
+   "nearBuyPrice": true,
+   "close": 274.99,
+   "closeDate": "2026-12-31",
+   "reviewed": "2026-12-31"
+  },
+  "JEF": {
+   "nearBuyPrice": false,
+   "close": 39.88,
+   "closeDate": "2026-12-31",
+   "reviewed": "2026-12-31"
+  },
+  "ALLY": {
+   "nearBuyPrice": false,
+   "close": 36.83,
+   "closeDate": "2026-12-31",
+   "reviewed": "2026-12-31"
+  },
+  "TRMD": {
+   "nearBuyPrice": false,
+   "close": 40.23,
+   "closeDate": "2026-12-31"
+  },
+  "SNDK": {
+   "nearBuyPrice": true,
+   "close": 83.77,
+   "closeDate": "2026-12-31"
+  },
+  "RIG": {
+   "nearBuyPrice": true,
+   "close": 4.71,
+   "closeDate": "2026-12-31"
+  },
+  "COP": {
+   "nearBuyPrice": false,
+   "close": 139.42,
+   "closeDate": "2026-12-31"
+  },
+  "COF": {
+   "nearBuyPrice": false,
+   "close": 166.28,
+   "closeDate": "2026-12-31"
+  },
+  "CVX": {
+   "nearBuyPrice": false,
+   "close": 215.87,
+   "closeDate": "2026-12-31"
+  },
+  "RELX": {
+   "nearBuyPrice": false,
+   "close": 42.54,
+   "closeDate": "2026-12-31"
+  },
+  "BKNG": {
+   "nearBuyPrice": true,
+   "close": 145.33,
+   "closeDate": "2026-12-31"
+  },
+  "CRM": {
+   "nearBuyPrice": false,
+   "close": 152.53,
+   "closeDate": "2026-12-31"
+  },
+  "ADBE": {
+   "nearBuyPrice": true,
+   "close": 202.2,
+   "closeDate": "2026-12-31"
+  },
+  "CDNS": {
+   "nearBuyPrice": false,
+   "close": 268.19,
+   "closeDate": "2026-12-31"
+  },
+  "CVE": {
+   "nearBuyPrice": false,
+   "close": 26.67,
+   "closeDate": "2026-12-31"
+  },
+  "APA": {
+   "nearBuyPrice": true,
+   "close": 42.64,
+   "closeDate": "2026-12-31"
+  },
+  "ENB": {
+   "nearBuyPrice": false,
+   "close": 48.62,
+   "closeDate": "2026-12-31"
+  },
+  "CNQ": {
+   "nearBuyPrice": true,
+   "close": 46.62,
+   "closeDate": "2026-12-31"
+  },
+  "SU": {
+   "nearBuyPrice": false,
+   "close": 68.85,
+   "closeDate": "2026-12-31"
+  },
+  "AXP": {
+   "nearBuyPrice": false,
+   "close": 298.79,
+   "closeDate": "2026-12-31"
+  },
+  "DVN": {
+   "nearBuyPrice": false,
+   "close": 44.02,
+   "closeDate": "2026-12-31"
+  }
+ },
+ "done": true
+}

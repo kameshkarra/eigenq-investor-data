@@ -838,7 +838,29 @@
      "record": "20270101T105842Z-d4poef"
     }
    ]
+  },
+  "SOFI": {
+   "date": "2027-01-01",
+   "motion": "Meets the bar for a ≈1% starter (financial/wealth-tech, counts double)",
+   "kind": "starter",
+   "meets": 0,
+   "of": 5,
+   "passed": false,
+   "starter": "",
+   "record": "20270101T213430Z-teudeh",
+   "history": [
+    {
+     "date": "2027-01-01",
+     "motion": "Meets the bar for a ≈1% starter (financial/wealth-tech, counts double)",
+     "kind": "starter",
+     "meets": 0,
+     "of": 5,
+     "passed": false,
+     "starter": "",
+     "record": "20270101T213430Z-teudeh"
+    }
+   ]
   }
  },
- "updated": "2027-01-01T10:58:42.816Z"
+ "updated": "2027-01-01T21:34:32.199Z"
 }

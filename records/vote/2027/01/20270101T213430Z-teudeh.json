@@ -1,0 +1,52 @@
+{
+ "v": 1,
+ "id": "20270101T213430Z-teudeh",
+ "type": "vote.board",
+ "at": "2027-01-01T21:34:30Z",
+ "by": "kameshkarra",
+ "subject": {
+  "ticker": "SOFI"
+ },
+ "supersedes": null,
+ "body": {
+  "ticker": "SOFI",
+  "date": "2027-01-01",
+  "motion": "Meets the bar for a ≈1% starter (financial/wealth-tech, counts double)",
+  "kind": "starter",
+  "of": 5,
+  "need": 4,
+  "starter": "",
+  "proposedStarter": "≈1%",
+  "votes": [
+   {
+    "who": "W",
+    "vote": "doesnt",
+    "reason": "ROTE ~8% below a 10% cost of equity, yet priced at 1.69x tangible book; weighted value ≈$10.4 is below the price"
+   },
+   {
+    "who": "C",
+    "vote": "doesnt",
+    "reason": "Lender plus a long record of dilution and heavy stock pay; the draft's value is built on a double count; too hard"
+   },
+   {
+    "who": "E",
+    "vote": "doesnt",
+    "reason": "Margin of safety −22% against 50% required; TBV and ROTE are web-only, so provisional; no edge means no Kelly size"
+   },
+   {
+    "who": "H",
+    "vote": "doesnt",
+    "reason": "Stock has halved from the $27.50 raise, but the price still assumes ROTE rises to ~13%, with credit untested"
+   },
+   {
+    "who": "T",
+    "vote": "doesnt",
+    "reason": "The $27.50 anchor makes it feel cheap; it counts double next to your job; the index fund wins"
+   }
+  ],
+  "meets": 0,
+  "passed": false,
+  "price": 12.65,
+  "priceDate": "2026-12-31"
+ }
+}

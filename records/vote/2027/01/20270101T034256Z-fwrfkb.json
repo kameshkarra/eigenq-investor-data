@@ -1,0 +1,52 @@
+{
+ "v": 1,
+ "id": "20270101T034256Z-fwrfkb",
+ "type": "vote.board",
+ "at": "2027-01-01T03:42:56Z",
+ "by": "kameshkarra",
+ "subject": {
+  "ticker": "DBMF"
+ },
+ "supersedes": null,
+ "body": {
+  "ticker": "DBMF",
+  "date": "2026-12-31",
+  "motion": "DBMF meets the bar for a ≈2% diversifier position at $30.73",
+  "kind": "starter",
+  "of": 5,
+  "need": 4,
+  "starter": "",
+  "proposedStarter": "≈2%",
+  "votes": [
+   {
+    "who": "W",
+    "vote": "doesnt",
+    "reason": "No owner earnings, no intrinsic value, no margin of safety; outside the circle"
+   },
+   {
+    "who": "C",
+    "vote": "doesnt",
+    "reason": "Buying a hedge after a good year, with no written job for it, is how hedges get sold at the bottom"
+   },
+   {
+    "who": "E",
+    "vote": "doesnt",
+    "reason": "Provisional: price single-source, distributions in conflict, no verified NAV; data gate fails"
+   },
+   {
+    "who": "H",
+    "vote": "doesnt",
+    "reason": "Inflows after strong returns; overlaps the gold crash reserve; decide role before price"
+   },
+   {
+    "who": "T",
+    "vote": "abstain",
+    "reason": "Right question is allocation policy, not stock selection; write the policy first"
+   }
+  ],
+  "meets": 0,
+  "passed": false,
+  "price": 30.73,
+  "priceDate": "2026-12-31"
+ }
+}

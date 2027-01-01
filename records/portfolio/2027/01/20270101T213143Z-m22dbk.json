@@ -1,0 +1,15 @@
+{
+ "v": 1,
+ "id": "20270101T213143Z-m22dbk",
+ "type": "portfolio.watch.set",
+ "at": "2027-01-01T21:31:43Z",
+ "by": "kameshkarra",
+ "subject": {
+  "ticker": "SOFI"
+ },
+ "supersedes": null,
+ "body": {
+  "why": "",
+  "added": "2027-01-01"
+ }
+}

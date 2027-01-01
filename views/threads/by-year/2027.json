@@ -1,7 +1,16 @@
 {
  "v": 1,
- "basis": "20270101T034330Z-6zzh2n",
+ "basis": "20270101T050031Z-xd52dh",
  "threads": [
+  {
+   "id": "20270101T050031Z-xd52dh",
+   "ticker": "DVN",
+   "title": "I just generated a new report on DVN (my unshared draft). Review it as a board: ",
+   "started": "2027-01-01",
+   "updated": "2027-01-01",
+   "turns": 1,
+   "summary": ""
+  },
   {
    "id": "20270101T034330Z-6zzh2n",
    "ticker": "DBMF",

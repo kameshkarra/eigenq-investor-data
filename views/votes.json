@@ -730,7 +730,29 @@
      "record": "20270101T034256Z-fwrfkb"
     }
    ]
+  },
+  "DVN": {
+   "date": "2027-01-01",
+   "motion": "Meets the bar for a ≈2% starter position (provisional)",
+   "kind": "starter",
+   "meets": 0,
+   "of": 5,
+   "passed": false,
+   "starter": "",
+   "record": "20270101T050004Z-ihcl46",
+   "history": [
+    {
+     "date": "2027-01-01",
+     "motion": "Meets the bar for a ≈2% starter position (provisional)",
+     "kind": "starter",
+     "meets": 0,
+     "of": 5,
+     "passed": false,
+     "starter": "",
+     "record": "20270101T050004Z-ihcl46"
+    }
+   ]
   }
  },
- "updated": "2027-01-01T03:42:58.427Z"
+ "updated": "2027-01-01T05:00:05.873Z"
 }

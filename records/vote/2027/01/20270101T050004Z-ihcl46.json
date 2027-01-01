@@ -1,0 +1,52 @@
+{
+ "v": 1,
+ "id": "20270101T050004Z-ihcl46",
+ "type": "vote.board",
+ "at": "2027-01-01T05:00:04Z",
+ "by": "kameshkarra",
+ "subject": {
+  "ticker": "DVN"
+ },
+ "supersedes": null,
+ "body": {
+  "ticker": "DVN",
+  "date": "2027-01-01",
+  "motion": "Meets the bar for a ≈2% starter position (provisional)",
+  "kind": "starter",
+  "of": 5,
+  "need": 4,
+  "starter": "",
+  "proposedStarter": "≈2%",
+  "votes": [
+   {
+    "who": "W",
+    "vote": "doesnt",
+    "reason": "Commodity business with no pricing power; corrected ≈$51 value leaves only ≈14% margin vs 40% required"
+   },
+   {
+    "who": "C",
+    "vote": "doesnt",
+    "reason": "Draft's owner earnings used 2021 capex; a merger of equals near a cycle high is not a margin of safety"
+   },
+   {
+    "who": "E",
+    "vote": "doesnt",
+    "reason": "Provisional: capex is web-only, price has one timed source; no measurable edge at 14% margin"
+   },
+   {
+    "who": "H",
+    "vote": "doesnt",
+    "reason": "Price assumes today's cash flow lasts; bear ≈$30 vs base ≈$47 is a poor trade-off at $44"
+   },
+   {
+    "who": "T",
+    "vote": "doesnt",
+    "reason": "Already own COP, OXY, ENB; a fourth energy name is collecting, not a decision"
+   }
+  ],
+  "meets": 0,
+  "passed": false,
+  "price": 44.02,
+  "priceDate": "2026-12-31"
+ }
+}

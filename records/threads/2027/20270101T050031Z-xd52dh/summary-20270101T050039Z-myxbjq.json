@@ -1,0 +1,15 @@
+{
+ "v": 1,
+ "id": "20270101T050039Z-myxbjq",
+ "type": "thread.summary",
+ "at": "2027-01-01T05:00:39Z",
+ "by": "kameshkarra",
+ "subject": {
+  "thread": "20270101T050031Z-xd52dh",
+  "ticker": "DVN"
+ },
+ "supersedes": null,
+ "body": {
+  "summary": "Owner asked the board to review their unshared DVN draft for price currency, arithmetic, margin of safety, and whether it meets the bar; the board voted 0 of 5 to start a ≈2% position at $44.02 (Dec 31 close), because the draft's 2021 capex was wrong. With corrected capex, the weighted value falls from $68 to about $51, the margin of safety at $44.02 drops from 34.8% to 14% against a 40% requirement, and the buy zone moves from $48–51 to $29–31, with the conclusion provisional until the FY2026 10-K (around late February 2027) confirms capex, operating cash flow, net debt and share count. Open "
+ }
+}

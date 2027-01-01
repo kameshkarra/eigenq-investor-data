@@ -733,14 +733,24 @@
   },
   "DVN": {
    "date": "2027-01-01",
-   "motion": "Meets the bar for a ≈2% starter position (provisional: capex from company guidance, not yet in the data service)",
+   "motion": "Meets the bar for a ≈2% starter position (provisional)",
    "kind": "starter",
    "meets": 0,
    "of": 5,
    "passed": false,
    "starter": "",
-   "record": "20270101T050312Z-sc5ahc",
+   "record": "20270101T050614Z-6sc33l",
    "history": [
+    {
+     "date": "2027-01-01",
+     "motion": "Meets the bar for a ≈2% starter position (provisional)",
+     "kind": "starter",
+     "meets": 0,
+     "of": 5,
+     "passed": false,
+     "starter": "",
+     "record": "20270101T050614Z-6sc33l"
+    },
     {
      "date": "2027-01-01",
      "motion": "Meets the bar for a ≈2% starter position (provisional: capex from company guidance, not yet in the data service)",
@@ -764,5 +774,5 @@
    ]
   }
  },
- "updated": "2027-01-01T05:03:14.280Z"
+ "updated": "2027-01-01T05:06:15.863Z"
 }

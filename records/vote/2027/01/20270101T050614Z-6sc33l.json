@@ -1,0 +1,52 @@
+{
+ "v": 1,
+ "id": "20270101T050614Z-6sc33l",
+ "type": "vote.board",
+ "at": "2027-01-01T05:06:14Z",
+ "by": "kameshkarra",
+ "subject": {
+  "ticker": "DVN"
+ },
+ "supersedes": null,
+ "body": {
+  "ticker": "DVN",
+  "date": "2027-01-01",
+  "motion": "Meets the bar for a ≈2% starter position (provisional)",
+  "kind": "starter",
+  "of": 5,
+  "need": 4,
+  "starter": "",
+  "proposedStarter": "≈2%",
+  "votes": [
+   {
+    "who": "W",
+    "vote": "doesnt",
+    "reason": "No pricing power; 17.6% margin vs 40% required"
+   },
+   {
+    "who": "C",
+    "vote": "doesnt",
+    "reason": "The draft's value rested on 2021 capex; large stock merger unproven"
+   },
+   {
+    "who": "E",
+    "vote": "doesnt",
+    "reason": "Provisional: capex is web-only and moves value >10%; edge within estimation error"
+   },
+   {
+    "who": "H",
+    "vote": "doesnt",
+    "reason": "About −26% to bear vs +14% to base; commodity prices unchecked"
+   },
+   {
+    "who": "T",
+    "vote": "doesnt",
+    "reason": "A fourth energy name with no energy cap set; first-study-day rule"
+   }
+  ],
+  "meets": 0,
+  "passed": false,
+  "price": 44.02,
+  "priceDate": "2026-12-31"
+ }
+}

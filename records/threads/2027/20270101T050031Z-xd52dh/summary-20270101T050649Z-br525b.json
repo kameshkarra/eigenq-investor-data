@@ -1,0 +1,15 @@
+{
+ "v": 1,
+ "id": "20270101T050649Z-br525b",
+ "type": "thread.summary",
+ "at": "2027-01-01T05:06:49Z",
+ "by": "kameshkarra",
+ "subject": {
+  "thread": "20270101T050031Z-xd52dh",
+  "ticker": "DVN"
+ },
+ "supersedes": null,
+ "body": {
+  "summary": "Board reviewed the unshared DVN draft at the $44.02 Dec 31 close (two sources confirm the time) and voted 0 of 5 that it does not meet the bar, provisionally. Correcting the 2021 capex cut the weighted value from $67.5 to about $53.4, a 17.6% margin against the 40% required, with a buy zone of $30–32. Open items: confirm FY2026 capex and current debt in the 10-K (expected late Feb 2027), set your total energy weight before the next energy report, and decide whether to use the proposed revision, which is not saved."
+ }
+}

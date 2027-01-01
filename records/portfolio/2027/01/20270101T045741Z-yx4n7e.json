@@ -1,0 +1,15 @@
+{
+ "v": 1,
+ "id": "20270101T045741Z-yx4n7e",
+ "type": "portfolio.watch.set",
+ "at": "2027-01-01T04:57:41Z",
+ "by": "kameshkarra",
+ "subject": {
+  "ticker": "DVN"
+ },
+ "supersedes": null,
+ "body": {
+  "why": "",
+  "added": "2026-12-31"
+ }
+}

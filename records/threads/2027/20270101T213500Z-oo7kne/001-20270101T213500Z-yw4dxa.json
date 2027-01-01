@@ -1,0 +1,56 @@
+{
+ "v": 1,
+ "id": "20270101T213500Z-yw4dxa",
+ "type": "thread.turn",
+ "at": "2027-01-01T21:35:00Z",
+ "by": "kameshkarra",
+ "subject": {
+  "thread": "20270101T213500Z-oo7kne",
+  "ticker": "SOFI"
+ },
+ "supersedes": null,
+ "body": {
+  "turn": 1,
+  "question": "I just generated a new report on SOFI (my unshared draft). Review it as a board: check the numbers add up, whether the price is current, recompute the margin of safety from the bear, base and bull values, compare with our last shared report if there is one, and say whether it meets the bar and what would change your mind.",
+  "to": "",
+  "attachments": [],
+  "answer": "**Data check** (Ed)\n- **Price:** $12.65 at the Dec 31 close (4:00 PM ET). Tiingo and Finnhub agree, and Yahoo, Google and CNBC confirm it. Markets are shut on Jan 1, so this is the latest close and it's current. The $12.43–12.58 figures you may see elsewhere are intraday or after-hours prices.\n- **Latest filing:** the 10-Q filed Nov 5, 2026 (the TTM period runs to Sep 30). The FY2026 10-K should arrive around late February.\n- **Verified by two sources (6):** FY2025 net income $481.3M, EPS $0.39, diluted shares 1.25B, operating cash flow −$3.74B, stock pay $262.1M, depreciation $234.2M.\n- **SEC filing only, not cross-checked (10):** the TTM figures, including net income $737.9M, EPS $0.55, stock pay $288.3M, diluted shares 1.36B, equity $11.30B.\n- **Single-source (2):** capex $242.4M and operating income $525.9M.\n- **In conflict (1):** FY2025 revenue, $619.4M as filed versus $4.77B from a secondary source. The $619.4M is almost certainly a narrow accounting tag: Q3 adjusted net revenue alone was $1.37B (web, unverified). So the data service's 84.9% \"operating margin\" is meaningless.\n- **Failed checks (2):** year-over-year revenue and operating cash flow.\n- **Missing:** buybacks, dividends, debt.\n- **Web figures (unverified):** tangible book of $7.48 a share, goodwill of $1.43B, and the Dec 2025 sale of 57.8M new shares at $27.50.\n- **Arithmetic:** the draft's cases recompute correctly. The weighted value is $10.2, so the margin of safety is (10.2 − 12.65) ÷ 10.2 = **−24%**.\n- **Earlier report:** there is no shared SoFi report to compare with.\n- **Errors found:** two (see Warren).\n- **Status:** tangible book moves value by more than 10% and comes only from the web, so the conclusion is **provisional**. No director may vote \"meets the bar\".\n\n**Warren**\nThe verdict stands, but the draft gets there by the wrong road. It doesn't meet the bar. First error: it subtracts stock pay from net income, but GAAP profit already deducts stock pay. That counts it twice and cuts earnings from about $0.54 a share to $0.33. Second error: it values a lender as if all its profit could be paid out. A growing bank has to keep capital to make more loans, so the right yardstick is return on tangible equity against tangible book.\n- SoFi earned about $738M on roughly $9.7B of tangible equity. That's a return of about 7.6–8%, below a 10% cost of capital.\n- Yet the price is 1.69 times tangible book.\n- With value = book × (return − 3%) ÷ (10% − 3%), I get:\n  - Bear: $5.3 (return stays at 8%)\n  - Base: $10.7 (13%)\n  - Bull: $15.0 (17%)\n  - Weighted: about $10.4\n\nAt $12.65 the margin of safety is −22%, and the buy price at the 50% margin we require is about $5. Wrong method, similar answer, and the answer is no.\n\n**Charlie**\nToo hard, and that's fine. A lender that sells its loans reports cash flow you can't read. Its headline revenue figure was off by a factor of seven, and it has kept issuing shares. Stock pay runs close to $290M a year against about $738M of profit. When a valuation quietly depends on a double count, the real lesson is how easy it was to miss. Pass.\n\n**Ed**\nThe numbers point the same way whichever method you use:\n- Draft's method as written: $10.2.\n- Tangible-book method: $10.4.\n- Earnings DCF with no capital retained: $16.8, which even then is only a 25% margin and still short of 50%.\n\nSo no sensible input gets us to 50%. To clear the bar, the value would need to be about $25, which means a sustained return of about 27% on tangible equity. No deposit-funded consumer lender sustains that. With no measurable edge, Kelly sizing says zero. If that ever changes, it's a financial name, so it counts double: 1% at most.\n\n**Howard**\nThe second-level point: the stock is down about 54% from the $27.50 SoFi raised new shares at in Dec 2025, so sentiment has clearly swung against it. Yet $12.65 still assumes the return on tangible equity climbs to about 13%. Credit looks benign on the headline charge-off rate of 2.26%, but the company's own figure without its sales of delinquent loans is about 3.4%. That gap is where a recession would bite. The downside to the bear case is about −58% and the upside to the bull is about +19%. That's a poor trade.\n\n**Thaler**\nWatch the anchor. \"It was $27.50 a year ago\" is what makes $12.65 feel like a bargain, and that's not evidence. SoFi Invest is wealth-tech, right next to your job. So it counts double, needs your employer's pre-clearance, and may raise a conflict question. Your three-hurdle rule asks whether this beats an index fund. On these numbers it doesn't, so leave SoFi on the watchlist as a buy price only.\n\n**Board vote:** Motion: \"SoFi meets the bar for a ≈1% starter (counts double as a financial).\"\n- W: Doesn't. Return below the cost of capital, at 1.69 times tangible book.\n- C: Doesn't. Too hard, plus dilution.\n- E: Doesn't. −22% margin versus 50% required (provisional).\n- H: Doesn't. The price still assumes the return rises to about 13%.\n- T: Doesn't. The $27.50 anchor, the double count next to your job, and the index fund wins.\n\n**Result: 0 of 5. Doesn't meet the bar (provisional).** Recorded on your screen.\n\nWhat would change our minds:\n- Tangible book verified in the 10-K.\n- Return on tangible equity at or above 12% for two years.\n- The all-in charge-off rate stable through a slowdown.\n- A price near $5.\n\nWhat would break the thesis:\n- All-in personal-loan charge-offs above about 5%.\n- A new share sale at a low price, or diluted shares above about 1.45B without tangible book per share keeping pace.\n- Return on tangible equity below 8% for four quarters.\n\nKPIs to watch:\n- Return on tangible equity.\n- All-in charge-off rate.\n- Tangible book per share versus share count.\n- Premiums on loan sales and the cost of deposits.\n- Verified total revenue.\n\nReview when the FY2026 10-K is out (about late February 2027).\n\n**Panel takeaway**\n- Too hard, with no margin of safety: weighted value about $10.4 against a $12.65 price, a −22% margin versus the 50% required. The buy price would be about $5.\n- I've proposed a revised report: it removes the stock-pay double count, switches to the tangible-book method, flags the revenue tag and completes the cut-off tenet scorecard. It isn't saved; you decide whether to use it as your draft.\n- Lesson: for a lender, owner earnings are profit minus the capital it must keep to grow, and net income already includes stock pay. Check what a number already contains before you subtract from it.\n\nThis is education and challenge, not personal financial advice.",
+  "steps": [
+   "Getting the latest SOFI price",
+   "Getting verified figures for SOFI",
+   "Reading the SOFI report",
+   "Searching the web: SoFi Technologies SOFI stock closing price December 31 2026",
+   "Searching the web: SoFi Q3 2026 results adjusted net revenue, tangible book val",
+   "Recording the board vote on SOFI",
+   "Drafting a revised SOFI report"
+  ],
+  "deep": true,
+  "votes": [
+   {
+    "ticker": "SOFI",
+    "meets": 0,
+    "passed": false
+   }
+  ],
+  "revisions": [
+   {
+    "ticker": "SOFI",
+    "base": "draft",
+    "revises": "",
+    "changes": [
+     "Removed the double count: GAAP net income already deducts stock pay, so 'net income − SBC' ($0.33/sh) understated earnings. The correct figure is ~$0.54/sh (TTM EPS $0.55)",
+     "Changed the valuation method from a DCF on earnings to residual income on tangible book, because a growing lender must retain capital and a DCF with no retention overstates value (~$16.8 weighted if run on $0.54)",
+     "New cases: bear $5.3 (ROTE stays 8%) / base $10.7 (13%) / bull $15.0 (17%) on TBV $7.48 (web, unverified). Weighted ≈$10.4; margin of safety −21.6%; buy price ≈$5.2 at 50%",
+     "Flagged the filed $619.4M revenue as a narrow XBRL tag: the 84.9% 'operating margin' is meaningless, and Q3 adjusted net revenue alone was $1.37B (web, unverified)",
+     "Added ROTE ≈7.6–8% (TTM NI $737.9M ÷ tangible equity $9.7B, est.), below the 10% cost of equity. Return-on-equity tenet set to Fail",
+     "Added context: Dec 2025 equity raise of 57.8M shares at $27.50 (~$1.6B) explains much of the share and equity increase; price has since fallen ~54%",
+     "Added credit context: personal-loan NCO 2.26%, or ~3.4% all-in excluding delinquent-loan sales (web, unverified)",
+     "Corrected the margin ladder in the method line to 20/30/40/50 to match the owner's rules; removed the duplicate source; completed the truncated tenet scorecard",
+     "Added financials-count-double sizing and an employer pre-clearance/conflict check (SoFi Invest is wealth-tech)"
+    ],
+    "value": 10,
+    "used": false
+   }
+  ]
+ }
+}

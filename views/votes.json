@@ -860,7 +860,29 @@
      "record": "20270101T213430Z-teudeh"
     }
    ]
+  },
+  "SMFG": {
+   "date": "2027-01-02",
+   "motion": "Meets the bar for a ≈1% starter position (financials count double)",
+   "kind": "starter",
+   "meets": 0,
+   "of": 5,
+   "passed": false,
+   "starter": "",
+   "record": "20270102T160630Z-pdkrf2",
+   "history": [
+    {
+     "date": "2027-01-02",
+     "motion": "Meets the bar for a ≈1% starter position (financials count double)",
+     "kind": "starter",
+     "meets": 0,
+     "of": 5,
+     "passed": false,
+     "starter": "",
+     "record": "20270102T160630Z-pdkrf2"
+    }
+   ]
   }
  },
- "updated": "2027-01-01T21:34:32.199Z"
+ "updated": "2027-01-02T16:06:32.407Z"
 }

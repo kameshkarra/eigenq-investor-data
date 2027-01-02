@@ -1,0 +1,52 @@
+{
+ "v": 1,
+ "id": "20270102T160630Z-pdkrf2",
+ "type": "vote.board",
+ "at": "2027-01-02T16:06:30Z",
+ "by": "kameshkarra",
+ "subject": {
+  "ticker": "SMFG"
+ },
+ "supersedes": null,
+ "body": {
+  "ticker": "SMFG",
+  "date": "2027-01-02",
+  "motion": "Meets the bar for a ≈1% starter position (financials count double)",
+  "kind": "starter",
+  "of": 5,
+  "need": 4,
+  "starter": "",
+  "proposedStarter": "≈1%",
+  "votes": [
+   {
+    "who": "W",
+    "vote": "doesnt",
+    "reason": "Decent franchise at ~1.45x book; with the ADR and split fixed, the margin is ~14% vs 40% required"
+   },
+   {
+    "who": "C",
+    "vote": "doesnt",
+    "reason": "The cheapness came from a units error; once it's fixed, the discount is gone"
+   },
+   {
+    "who": "E",
+    "vote": "doesnt",
+    "reason": "Provisional: earnings base and post-split ADR ratio unverified; even so the edge is too small to size"
+   },
+   {
+    "who": "H",
+    "vote": "doesnt",
+    "reason": "Record profits, consensus view on BoJ normalization; the price assumes the good times hold"
+   },
+   {
+    "who": "T",
+    "vote": "doesnt",
+    "reason": "Another financial on top of job, JPM and SCHW; an index fund already owns Japan banks"
+   }
+  ],
+  "meets": 0,
+  "passed": false,
+  "price": 21.8,
+  "priceDate": "2026-12-31"
+ }
+}

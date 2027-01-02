@@ -1,0 +1,52 @@
+{
+ "v": 1,
+ "id": "20270102T162410Z-7uzwpk",
+ "type": "vote.board",
+ "at": "2027-01-02T16:24:10Z",
+ "by": "kameshkarra",
+ "subject": {
+  "ticker": "TKOMY"
+ },
+ "supersedes": null,
+ "body": {
+  "ticker": "TKOMY",
+  "date": "2027-01-02",
+  "motion": "Meets the bar for a ≈2% starter position",
+  "kind": "starter",
+  "of": 5,
+  "need": 4,
+  "starter": "",
+  "proposedStarter": "≈2%",
+  "votes": [
+   {
+    "who": "W",
+    "vote": "doesnt",
+    "reason": "Fine franchise, but ¥597 is ~1.4× our ¥427 est. weighted value: −40% margin vs 40–50% required"
+   },
+   {
+    "who": "C",
+    "vote": "doesnt",
+    "reason": "Paying 2.1× book for a cat-exposed insurer with an acquisition habit, on top of a full insurance sleeve"
+   },
+   {
+    "who": "E",
+    "vote": "doesnt",
+    "reason": "Provisional: book value per share and share count unverified (single-source, pre-split), and they move value >10%"
+   },
+   {
+    "who": "H",
+    "vote": "doesnt",
+    "reason": "Price needs ~7% perpetual growth at a 10% discount rate, or an 8% discount rate; good news is priced in"
+   },
+   {
+    "who": "T",
+    "vote": "doesnt",
+    "reason": "Adds a fourth insurer, counts double as a financial, first-day study; an index fund already owns it"
+   }
+  ],
+  "meets": 0,
+  "passed": false,
+  "price": 3.62,
+  "priceDate": "2026-12-31"
+ }
+}

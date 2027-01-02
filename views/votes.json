@@ -882,7 +882,29 @@
      "record": "20270102T160630Z-pdkrf2"
     }
    ]
+  },
+  "TKOMY": {
+   "date": "2027-01-02",
+   "motion": "Meets the bar for a ≈2% starter position",
+   "kind": "starter",
+   "meets": 0,
+   "of": 5,
+   "passed": false,
+   "starter": "",
+   "record": "20270102T162410Z-7uzwpk",
+   "history": [
+    {
+     "date": "2027-01-02",
+     "motion": "Meets the bar for a ≈2% starter position",
+     "kind": "starter",
+     "meets": 0,
+     "of": 5,
+     "passed": false,
+     "starter": "",
+     "record": "20270102T162410Z-7uzwpk"
+    }
+   ]
   }
  },
- "updated": "2027-01-02T16:06:32.407Z"
+ "updated": "2027-01-02T16:24:12.431Z"
 }

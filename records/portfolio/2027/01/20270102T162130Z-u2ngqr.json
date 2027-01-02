@@ -1,0 +1,15 @@
+{
+ "v": 1,
+ "id": "20270102T162130Z-u2ngqr",
+ "type": "portfolio.watch.set",
+ "at": "2027-01-02T16:21:30Z",
+ "by": "kameshkarra",
+ "subject": {
+  "ticker": "TKOMY"
+ },
+ "supersedes": null,
+ "body": {
+  "why": "",
+  "added": "2027-01-02"
+ }
+}

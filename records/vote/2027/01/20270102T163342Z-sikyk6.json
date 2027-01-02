@@ -1,0 +1,52 @@
+{
+ "v": 1,
+ "id": "20270102T163342Z-sikyk6",
+ "type": "vote.board",
+ "at": "2027-01-02T16:33:42Z",
+ "by": "kameshkarra",
+ "subject": {
+  "ticker": "CB"
+ },
+ "supersedes": null,
+ "body": {
+  "ticker": "CB",
+  "date": "2027-01-02",
+  "motion": "CB meets the bar for adding to the existing ≈5.2% position at $363.74",
+  "kind": "add",
+  "of": 5,
+  "need": 4,
+  "starter": "",
+  "proposedStarter": "",
+  "votes": [
+   {
+    "who": "W",
+    "vote": "doesnt",
+    "reason": "Wonderful insurer, but corrected value ≈$346 puts price ~5% above value; plan says full, no adds"
+   },
+   {
+    "who": "C",
+    "vote": "doesnt",
+    "reason": "Draft paid out all earnings and grew them 6% too; correcting that removes the margin"
+   },
+   {
+    "who": "E",
+    "vote": "doesnt",
+    "reason": "MoS −5% (DCF) to +5% (P/B) vs 30% required; no measurable edge; position already ≈5.2%"
+   },
+   {
+    "who": "H",
+    "vote": "doesnt",
+    "reason": "12.8× near-peak earnings in a softening market with 84% combined ratio: priced for things to stay good"
+   },
+   {
+    "who": "T",
+    "vote": "doesnt",
+    "reason": "Draft's $478 is anchoring bait; being full is a fine answer, no action needed"
+   }
+  ],
+  "meets": 0,
+  "passed": false,
+  "price": 363.74,
+  "priceDate": "2026-12-31"
+ }
+}

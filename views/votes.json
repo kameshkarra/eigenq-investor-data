@@ -904,7 +904,29 @@
      "record": "20270102T162410Z-7uzwpk"
     }
    ]
+  },
+  "CB": {
+   "date": "2027-01-02",
+   "motion": "CB meets the bar for adding to the existing ≈5.2% position at $363.74",
+   "kind": "add",
+   "meets": 0,
+   "of": 5,
+   "passed": false,
+   "starter": "",
+   "record": "20270102T163342Z-sikyk6",
+   "history": [
+    {
+     "date": "2027-01-02",
+     "motion": "CB meets the bar for adding to the existing ≈5.2% position at $363.74",
+     "kind": "add",
+     "meets": 0,
+     "of": 5,
+     "passed": false,
+     "starter": "",
+     "record": "20270102T163342Z-sikyk6"
+    }
+   ]
   }
  },
- "updated": "2027-01-02T16:24:12.431Z"
+ "updated": "2027-01-02T16:33:43.634Z"
 }

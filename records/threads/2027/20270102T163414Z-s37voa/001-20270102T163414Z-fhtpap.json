@@ -1,0 +1,57 @@
+{
+ "v": 1,
+ "id": "20270102T163414Z-fhtpap",
+ "type": "thread.turn",
+ "at": "2027-01-02T16:34:14Z",
+ "by": "kameshkarra",
+ "subject": {
+  "thread": "20270102T163414Z-s37voa",
+  "ticker": "CB"
+ },
+ "supersedes": null,
+ "body": {
+  "turn": 1,
+  "question": "Review my unshared draft report on CB as a board: check the numbers add up, whether the price is current, recompute the margin of safety from the bear, base and bull values, compare with our last shared report if there is one, and say whether it meets the bar and what would change your mind. If the report has errors or its analysis should change, call propose_report_revision with the complete corrected report (base \"draft\") and the list of changes, so I can use it.",
+  "to": "",
+  "attachments": [],
+  "answer": "**Data check** (Ed)\n- **Price:** $363.74, the official close on Dec 31, 2026 at 4:00 PM ET. Tiingo and Finnhub agree, and Yahoo, StockAnalysis and Morningstar confirm it (MarketBeat's $363.60 is the 3:59 PM last trade). Markets were shut on Jan 1, so this is the latest price and it's current.\n- **Filings:** the latest is the 10-Q filed Oct 28, 2026 (Q3). Six figures are confirmed by two sources (the FY2025 numbers). Twelve come only from the SEC filing, which is the primary source. None conflict.\n- **Failed check:** operating cash flow fell 21% in FY2025 with no explained cause. The draft was right not to use it.\n- **Missing:** capex, stock-based pay, operating income, D&A.\n- **From the web, unverified:** Q3 book value $191.43 a share, tangible book $126.96, combined ratio 84.1%, favourable reserve release of $511M, Q3 core EPS $7.66. Q4 results are expected around Feb 2–4 (an estimate), not \"late January\" as the draft says.\n- **Arithmetic:** I re-ran the draft's DCF and it adds up: $300 / $496 / $620, weighted $478, margin of safety 23.9%, buy price $335.\n- **The real problem is the input, not the sums.** The $27 \"owner earnings\" figure moves value by well over 10% and is wrong in concept (Warren explains below). The corrected conclusion is firm in direction: it doesn't meet the bar. But the exact value is still provisional until Q4 and the 10-K.\n\n**Warren**\nIt's a wonderful business at roughly a fair price, and the draft flatters it. An insurer can't hand you all its earnings and also grow 6% a year. Every extra dollar of premium needs capital behind it. At a 14% return on equity and 6% growth, Chubb has to keep about 43% of earnings. So the owner's real share is about $17 a share, not $27. The draft paid out nearly everything and grew it anyway, which counts the same dollars twice.\n\nI redid the same 10%/3% DCF using what can actually be paid out, on a 14% return on equity rather than the peak 15.3%:\n- Bear $259, base $340, bull $443\n- Weighted value about **$346**\n- Margin of safety: (346 − 363.74) ÷ 346 = **−5.1%**\n- Buy price at 30%: about **$242**\n\nA price-to-book cross-check gives about $382, matching our Dec 16 shared report ($381). Either way we're somewhere between 5% above and 5% below value, not 24% below. Your plan already says CB is full at about 5.2%, with no adds. This review supports that.\n\n**Charlie**\nI agree it doesn't meet the bar, and the lesson matters more than the stock. The draft made a mistake a careful person makes: it used a number the software produced and asked a spreadsheet to agree with it. $478 against a $381 report two weeks old, with no new facts in between, should have set off the alarm. Value doesn't jump 25% in 16 days. When a new number disagrees with an old one, find out why before you trust either. This is your Dec 16 lesson again: check that the numbers add up before using them. Nothing to do here.\n\n**Ed**\nThe conclusion doesn't meet the bar, and it's firm. The margin of safety runs from −5% (DCF) to +5% (price-to-book) against 30% required, so no reasonable assumption closes a 25-point gap. To reach $242, the 30% buy price, you'd need roughly a 12% return on equity priced as permanent, or a market scare. Sizing: at 5.2% you're already at the top of the single-stock range for a modest edge. Kelly says add nothing when there's no measured edge, and there isn't one. Watch direct insurance too. CB 5.2% plus Allianz 2.3% plus Berkshire's insurance businesses sits near your roughly 15% cap. Once the 10-K gives stock-based pay, I'll recompute owner earnings properly.\n\n**Howard**\nIt doesn't meet the bar, and the cycle argues for patience. An 84% combined ratio and steady reserve releases are what good times look like. The market is paying 12.8 times earnings that are probably near their peak, with property pricing softening. Second-level thinking: the low P/E looks cheap only if you assume margins hold. If the accident-year ex-catastrophe combined ratio drifts toward 88–90%, earnings fall 15–20% and 1.9 times book becomes 1.5 times. The asymmetry from here is roughly balanced, not in our favour. The pitch to wait for is a catastrophe year or a reserve scare that pushes the price toward $250–270 while the business stays intact.\n\n**Thaler**\nI dissent on emphasis, not on the vote. The real risk is anchoring. You saw $478, and now $346 will feel like a loss even though nothing happened to Chubb. Don't let the draft's number sit in your head as a future \"cheap\" reference. Second, mental accounting: you already own a full position, so this review changes nothing in the portfolio. Still, the same mistake (paying out all of an insurer's or bank's earnings while also growing them) may sit inside other drafts. JEF, ALLY, AXP and SMFG all had value cut on review. An index fund never makes this error. That's worth remembering at scorecard time.\n\n**Board vote**\nMotion: CB meets the bar for adding to the existing ≈5.2% position at $363.74 (Dec 31 close).\n- **W:** Doesn't. Wonderful insurer, but the price is about 5% above the corrected value, and the plan says full.\n- **C:** Doesn't. Correcting the double-counted earnings removes the margin.\n- **E:** Doesn't. Margin of safety is −5% to +5% against 30% required, and there's no edge to size.\n- **H:** Doesn't. It's priced for peak underwriting to last.\n- **T:** Doesn't. Being full is the answer, and the draft's $478 shouldn't become an anchor.\n\nResult: **0 of 5. It doesn't meet the bar.** The direction is firm; the exact value is provisional until the 10-K.\n\nWhat would break the thesis:\n- Accident-year ex-catastrophe combined ratio above about 88% for three or more quarters\n- Adverse reserve development in two or more quarters\n- Growth well ahead of peers while margins worsen\n- Buybacks above about 2.5 times book, or a rich acquisition\n- A disorderly CEO succession\n\nKPIs:\n- Accident-year ex-catastrophe combined ratio\n- Prior-year reserve development\n- North America commercial pricing against the trend in claims costs\n- Book and tangible book per share growth, excluding unrealised bond gains and losses\n- Price paid for buybacks relative to book\n\nReview date: Q4 results (about Feb 2–4, 2027), then the FY2026 10-K (late Feb).\n\nWhat would change our minds: a price near $242–267 with no thesis break, or a verified normalised return on equity of 16% or more that lasts through a soft market.\n\nI've recorded the vote on your screen and proposed a revised report (base: your draft). It changes the weighted value from $478 to $346, the margin of safety from +24% to −5%, and the buy price from $335 to about $242, adds the price-to-book cross-check, updates the tenets and fixes the Q4 date. Nothing is saved until you choose to use it. Your plan's recorded value of $381 stays as it is: the difference is a choice of method, not a new fact.\n\n**Panel takeaway**\n- The draft's sums are right but its owner-earnings input is wrong. An insurer has to retain capital to grow, and correcting for that takes the value from $478 to about $346–382.\n- At $363.74 Chubb is about fairly priced, and your \"full, no adds\" plan holds.\n- Lesson to remember: for any insurer or bank, owner earnings = earnings × (1 − growth ÷ return on equity). If a new value jumps far from the last report with no new facts, find the cause before trusting it.",
+  "steps": [
+   "Getting the latest CB price",
+   "Searching the web: Chubb CB stock closing price December 31 2026",
+   "Getting verified figures for CB",
+   "Reading your CB draft",
+   "Searching the web: Chubb Q4 2026 earnings release date; Chubb Q3 2026 core oper",
+   "Recording the board vote on CB",
+   "Drafting a revised CB report"
+  ],
+  "deep": true,
+  "votes": [
+   {
+    "ticker": "CB",
+    "meets": 0,
+    "passed": false
+   }
+  ],
+  "revisions": [
+   {
+    "ticker": "CB",
+    "base": "draft",
+    "revises": "",
+    "changes": [
+     "Owner earnings: replaced the $27 EPS-minus-5% proxy with distributable earnings (EPS × (1 − g/ROE)). An insurer has to hold back capital to grow, so the draft counted the same dollars twice by paying out ~95% of earnings while also growing them 6–9%",
+     "Normalised ROE to 12/14/16% (bear/base/bull) on Q3 2026 book of $191.43/share rather than the TTM 15.3%, because earnings are near the top of the cycle (84.1% combined ratio)",
+     "Recomputed values with the same two-stage DCF (10%/3%): bear $259 / base $340 / bull $443, weighted ≈ $346 (was $478)",
+     "Margin of safety recomputed: (346 − 363.74) ÷ 346 = −5.1% (was +24%); buy price ≈ $242 at 30% (was $335); low end ≈ $225",
+     "Added a justified P/B cross-check (≈ $382, same as the Dec 16 shared report) and reconciled with the shared report and the plan value of $381",
+     "Verdict changed from 'price is above my buy price' to 'Wonderful business, wrong price; position already full'",
+     "Tenets: Candid, Institutional imperative and One-dollar premise moved from Unknown to Pass using the group's Dec 16 evidence; Simple and Prospects moved to Mixed for reserve risk and the pricing cycle; Owner earnings stays Mixed",
+     "Q4 results date corrected to about Feb 2–4, 2027 (estimate; last year's was Feb 3), not late January",
+     "Added Q3 2026 web figures (unverified): core EPS $7.66, combined ratio 84.1%, favourable PPD $511M, tangible book $126.96",
+     "Fixed the duplicated '(CB) (CB)' in the title and the duplicate source link"
+    ],
+    "value": 346,
+    "used": false
+   }
+  ]
+ }
+}

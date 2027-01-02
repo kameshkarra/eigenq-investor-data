@@ -1,7 +1,16 @@
 {
  "v": 1,
- "basis": "20270101T213500Z-oo7kne",
+ "basis": "20270102T160703Z-hd2owd",
  "threads": [
+  {
+   "id": "20270102T160703Z-hd2owd",
+   "ticker": "SMFG",
+   "title": "I just generated a new report on SMFG (my unshared draft). Review it as a board:",
+   "started": "2027-01-02",
+   "updated": "2027-01-02",
+   "turns": 1,
+   "summary": ""
+  },
   {
    "id": "20270101T213500Z-oo7kne",
    "ticker": "SOFI",

@@ -1,0 +1,15 @@
+{
+ "v": 1,
+ "id": "20270102T160150Z-j6qtsv",
+ "type": "portfolio.watch.set",
+ "at": "2027-01-02T16:01:50Z",
+ "by": "kameshkarra",
+ "subject": {
+  "ticker": "SMFG"
+ },
+ "supersedes": null,
+ "body": {
+  "why": "",
+  "added": "2027-01-02"
+ }
+}

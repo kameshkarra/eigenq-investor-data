@@ -1,7 +1,7 @@
 {
  "v": 1,
- "basis": "20270101T213143Z-m22dbk",
- "updated": "2027-01-01T21:31:50.298Z",
+ "basis": "20270102T160150Z-j6qtsv",
+ "updated": "2027-01-02T16:01:56.851Z",
  "holdings": [
   {
    "ticker": "JPM",
@@ -882,6 +882,11 @@
    "why": "",
    "added": "2027-01-01",
    "ticker": "SOFI"
+  },
+  {
+   "why": "",
+   "added": "2027-01-02",
+   "ticker": "SMFG"
   }
  ]
 }
